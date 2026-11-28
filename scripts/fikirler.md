@@ -34,3 +34,25 @@
 5. **Şut benzetmesi (en fazla 2 cümle).**
 6. **Bu yüzden:** Önce iki kısa cümleyi birleştir, sonra yavaş yavaş uzat.
 7. **CTA:** Yorumlara ŞUT yaz, oyunu göndereyim.
+
+---
+
+## İngilizce anlıyorum ama konuşamıyorum
+
+**Kullanıcının fikri:** "Anlıyorum ama konuşamıyorum" diyenlerin çoğu kelimelerin bir kısmını yakalayıp gerisini tahmin ediyor; dil kafalarında henüz canlanmamış. Ayrıca anlama ile üretme arasında hep fark olur (Türkçe roman okuruz ama yazamayız). Mesaj: "neden konuşamıyorum" diye dertlenme, dinlemeye ve okumaya devam et.
+
+**Kararlar:** Hook'ta "sandığın kadar anlamıyorsun" ters köşesi, body'de "anlamak ile üretmek arasında fark olması normal" (roman benzetmesi, tek cümle). İskelet kullanıcı tarafından beğenildi.
+
+**İskelet (cümleleri kullanıcı yazacak):**
+1. **Ekran:** Neden İngilizce anlıyorsun ama konuşamıyorsun?
+2. **Hook:** "Anlıyorum ama konuşamıyorum" diyorsan, büyük ihtimalle sandığın kadar anlamıyorsun (ya da daha yumuşak bir hali).
+3. **Canlı test:** (aşağıda, karar bekliyor)
+4. **Ama:** Bu bir sorun değil. Türkçe roman okuyabiliyorsun ama yazamıyorsun. Anlamak ile üretmek arasında hep fark vardır.
+5. **Bu yüzden:** Dertlenme, dinlemeye ve okumaya devam et; dil kafanda canlandıkça konuşma da gelir.
+6. **CTA:** KANAL
+
+**Canlı test (karar bekliyor):** İzleyicinin anladığını sandığı ama aslında tahmin ettiği bir an olmalı.
+- Öneri 1: Kelimeleri tanıdık ama anlamı yanlış tahmin edilen kalıplar: "Come again?" (Efendim?), "I'll pass." (Ben almayayım), "It's on me." (Benden).
+- Öneri 2: Altyazısız 5 saniyelik doğal konuşma kesiti, "kelime kelime yazabilir misin?", sonra altyazı.
+
+**Notlar:** "10 kelimeden 4'ü" gibi sayılar verme, testle göster. Video A1–A2'yi de çekecek; bilerek seçilmeli.
