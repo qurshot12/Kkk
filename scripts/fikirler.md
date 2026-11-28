@@ -19,3 +19,18 @@
 - Öğrencinin adını ve tanınabilir ayrıntıları verme. Kişisel konuyu (mültecilik) anlatmadan önce öğrencinin onayını al; onay yoksa "hayatındaki zor bir konu" de.
 - Kulüp kapasitesini önceden planla (video tutarsa katılım bir anda artabilir).
 - Ölç: yorum sayısı, kulübe gelen sayısı, 1-1 ders butonuna basan sayısı. KANAL CTA'lı videolarla karşılaştır.
+
+---
+
+## Uzun cümle: Uzaktan Şut
+
+**Kararlar:** Erken daraltma yok. Yemek benzetmesi yok, yerine şut benzetmesi (yakından rahat atamayan uzaktan atamaz, yavaş yavaş uzaklaşmak lazım). CTA: ŞUT (Uzaktan Şut oyunu, https://claude.ai/artifact/QRD9qN4j1m7s3iMqtMzsg6; ManyChat'te oyun linkinden 2 dk sonra kulüp + 1-1 ders teklifi).
+
+**İskelet (cümleleri kullanıcı yazacak):**
+1. **Ekran:** Neden İngilizce uzun cümle kuramıyorsun?
+2. **Hook:** "Sebebi az kelime bilmen değil" tarzı bir ters köşe.
+3. **Canlı test:** "Geçen hafta tanıştığım adam bizim şirkette çalışıyormuş." → "I met a guy last week." / "He works at our company." → "Şimdi tek cümlede söyle." → "The guy I met last week works at our company."
+4. **Rehook:** Parçaları biliyorsun, ama niye birleştiremiyorsun?
+5. **Şut benzetmesi (en fazla 2 cümle).**
+6. **Bu yüzden:** Önce iki kısa cümleyi birleştir, sonra yavaş yavaş uzat.
+7. **CTA:** Yorumlara ŞUT yaz, oyunu göndereyim.
