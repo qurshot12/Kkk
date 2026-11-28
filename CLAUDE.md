@@ -7,7 +7,7 @@ Kullanıcı Türk B1 ve B2 İngilizce öğrencileri için Instagram'da kısa vid
 2. **Konuşurken risk almak:** Kullanıcıya göre bir beceri geliştirmenin önündeki en büyük engel bu, çoğu insanın asıl sorunu. Çoğu kişi yeterince risk almıyor. Batırmayı kabul edip içselleştirdiği kalıpları konuşmada kullanmalı. Bu şekilde o cümleleri kurabilen birine dönüşür. (Kulüp ve birebir ders bu aşamaya hizmet ediyor.)
 
 ## Gerçek öğrenci hikayeleri (kullanıcının kendi anlattığı, videoda kullanılabilir)
-- Amerika'da yaşayan, İngilizcesi çok iyi bir öğrencisi derin sohbette zorlanıyordu. Kullanıcı derste hiç risk almadığını fark etti. Öğrenci yavaş yavaş risk aldı ve potansiyelini ortaya çıkardı. (Videoda isim verme.)
+- Amerika'da yaşayan, İngilizcesi çok iyi bir öğrencisi derin sohbette zorlanıyordu. Kullanıcı derste hiç risk almadığını fark etti. Her soruya alışkın olduğu kısa kalıplarla cevap veriyordu. Günlük hayatın koşuşturmasında risk almak gerekmiyor, ama derste derin sorulara bir noktada derin cevap vermek zorunda kaldı (kullanıcının benzetmesi: terapide açılmak gibi). Sonunda kişisel ve zor bir konuyu İngilizce anlatabildi. (Videoda isim ve kimliğini belli edecek ayrıntı verme; kişisel konuyu anlatmadan önce öğrencinin onayını al.)
 
 ## Script yazarken
 - Her script çalışmasında `references/kallaway/ozet.md` dosyasındaki kurallara uy. Ayrıntı gerekirse aynı klasördeki PDF'lere bak.
