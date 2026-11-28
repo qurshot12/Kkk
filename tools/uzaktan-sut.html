@@ -109,7 +109,7 @@ button:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
   min-height: 64px; border-radius: 12px; padding: 10px;
   border: 2px dashed var(--tile-line); display: flex; flex-wrap: wrap; gap: 8px; align-content: flex-start;
 }
-.answer.empty::before { content: "Kelimelere dokunarak cümleyi buraya kur"; color: var(--muted); font-size: 0.9rem; padding: 6px; }
+.answer.empty::before { content: "Bloklara dokunarak cümleyi buraya kur"; color: var(--muted); font-size: 0.9rem; padding: 6px; }
 .answer.right { border-style: solid; border-color: var(--ok); background: var(--ok-soft); }
 .answer.wrong { border-style: solid; border-color: var(--bad); background: var(--bad-soft); }
 .bank { display: flex; flex-wrap: wrap; gap: 8px; }
@@ -224,7 +224,7 @@ const LEVELS = [
   },
   {
     id: "b2", cefr: "B2", name: "Uzak mesafe",
-    blurb: "Üç parçayı birleştir. Arada tuzak kelimeler de var.",
+    blurb: "Daha uzun kalıpları birleştir. Her şutta bir tuzak blok var.",
     items: [
       { tr: "Dün izlediğim film beklediğim kadar iyi değildi.", parts: ["I watched a movie yesterday.", "I expected a good movie.", "It wasn't that good."],
         answer: "The movie I watched yesterday wasn't as good as I expected", alts: [],
@@ -262,6 +262,39 @@ const LEVELS = [
   }
 ];
 
+// Each sentence is built from blocks (chunks), not single words. Second list = trap blocks.
+const CHUNKS = {
+  "I was tired but I went out": [["I was tired", "but", "I went out"]],
+  "I was very tired so I went to bed early": [["I was very tired", "so", "I went to bed early"]],
+  "I will call you when I get home": [["I will call you", "when I get home"], ["when I will get home"]],
+  "I couldn't come because I was sick": [["I couldn't come", "because", "I was sick"]],
+  "Wash your hands before you eat": [["wash your hands", "before you eat"]],
+  "I go to the gym after work": [["I go to the gym", "after work"], ["after the work"]],
+  "If it rains we will stay home": [["if it rains", "we will stay home"], ["if it will rain"]],
+  "He was watching TV while I was cooking": [["he was watching TV", "while I was cooking"]],
+  "The guy I met last week works at our company": [["the guy", "I met last week", "works at our company"], ["I met him last week"]],
+  "I started watching the show you recommended": [["I started watching", "the show", "you recommended"], ["you recommended it"]],
+  "I can't stop thinking about what you said": [["I can't stop thinking about", "what you said"], ["the thing what you said"]],
+  "The house I moved into is very close to my work": [["the house", "I moved into", "is very close to my work"], ["I moved"]],
+  "I didn't understand what you meant": [["I didn't understand", "what you meant"], ["what did you mean"]],
+  "The woman who helped me is my neighbor": [["the woman", "who helped me", "is my neighbor"], ["helped me"]],
+  "The man whose car was stolen went to the police": [["the man", "whose car was stolen", "went to the police"], ["who his car was stolen"]],
+  "I don't know where she lives": [["I don't know", "where she lives"], ["where does she live"]],
+  "The movie I watched yesterday wasn't as good as I expected": [["the movie I watched yesterday", "wasn't as good", "as I expected"], ["than I expected"]],
+  "He might be right but the way he said it was wrong": [["he might be right", "but", "the way he said it", "was wrong"], ["the way how he said it"]],
+  "What you said made me think about why I actually do this job": [["what you said", "made me think about", "why I actually do this job"], ["why do I actually do this job"]],
+  "I wish I had told him earlier": [["I wish", "I had told him", "earlier"], ["I would tell him"]],
+  "The more you practice the better you get": [["the more you practice", "the better you get"], ["more you practice"]],
+  "Even though I was late for the meeting nobody noticed": [["even though", "I was late for the meeting", "nobody noticed"], ["despite"]],
+  "This was the hardest decision I have ever made": [["this was", "the hardest decision", "I have ever made"], ["I have ever done"]],
+  "If I had known this I would have told you": [["if I had known this", "I would have told you"], ["if I knew this"]]
+};
+LEVELS.forEach(l => l.items.forEach(it => {
+  const c = CHUNKS[it.answer];
+  it.chunks = c[0];
+  it.extra = c[1] || [];
+}));
+
 const STORE_KEY = "uzaktan-sut-v1";
 function loadProgress() {
   try { const raw = localStorage.getItem(STORE_KEY); return raw ? JSON.parse(raw) : {}; } catch (e) { return {}; }
@@ -274,7 +307,8 @@ function solvedSet(levelId) { return new Set(progress[levelId] || []); }
 
 const state = { screen: "home", level: null, index: 0, tiles: [], built: [], bank: [], tries: 0, status: "idle", showHint: false };
 
-function low(w) { return /^I('|$)/.test(w) ? w : w.toLowerCase(); }
+function low(w) { return /^I('|$)/.test(w) || /^[A-Z]{2,}$/.test(w) ? w : w.toLowerCase(); }
+function lowChunk(c) { return c.split(/\s+/).map(low).join(" "); }
 function words(s) { return s.split(/\s+/).filter(Boolean).map(low); }
 function norm(arr) { return arr.join(" ").toLowerCase().replace(/[.,!?]/g, "").replace(/\s+/g, " ").trim(); }
 function sentence(arr) {
@@ -294,11 +328,11 @@ function currentItem() { return currentLevel().items[state.index]; }
 
 function setupItem() {
   const item = currentItem();
-  const ans = words(item.answer);
-  const all = ans.concat((item.extra || []).map(low));
+  const all = item.chunks.concat(item.extra).map(lowChunk);
   state.tiles = all.map((text, id) => ({ id, text }));
+  const correct = norm(item.chunks.map(lowChunk));
   let order = shuffle(state.tiles.map(t => t.id));
-  for (let k = 0; k < 5 && norm(order.map(id => state.tiles[id].text)) === norm(ans); k++) order = shuffle(order);
+  for (let k = 0; k < 8 && norm(order.filter(id => id < item.chunks.length).map(id => state.tiles[id].text)) === correct; k++) order = shuffle(order);
   state.bank = order;
   state.built = [];
   state.tries = 0;
@@ -330,7 +364,7 @@ function check() {
   const item = currentItem();
   const built = state.built.map(id => state.tiles[id].text);
   const targets = [item.answer].concat(item.alts || []).map(s => norm(words(s)));
-  if (targets.includes(norm(built))) {
+  if (targets.includes(norm(words(built.join(" "))))) {
     state.status = "right";
     const set = solvedSet(state.level); set.add(state.index);
     progress[state.level] = Array.from(set);
@@ -348,9 +382,8 @@ function check() {
 
 function reveal() {
   const item = currentItem();
-  const ans = words(item.answer);
   const used = new Set();
-  state.built = ans.map(w => { const t = state.tiles.find(t => t.text === w && !used.has(t.id)); used.add(t.id); return t.id; });
+  state.built = item.chunks.map((_, i) => { used.add(i); return i; });
   state.bank = state.tiles.map(t => t.id).filter(id => !used.has(id));
   state.status = "revealed";
   render();
@@ -386,7 +419,7 @@ function homeView() {
     <div class="meter" aria-hidden="true">${marks}</div>
     <div class="levels">${cards}</div>
     <div class="how">
-      <p><b>Nasıl oynanır?</b> Her şutta Türkçe bir cümle ve onun kısa İngilizce parçalarını görürsün. Kelimelere dokunup parçaları tek, uzun bir İngilizce cümlede birleştir.</p>
+      <p><b>Nasıl oynanır?</b> Her şutta Türkçe bir cümle ve onun kısa İngilizce parçalarını görürsün. Hazır kalıp bloklarına dokunup onları tek, uzun bir İngilizce cümlede birleştir.</p>
       <p>Takılırsan <b>İpucu</b> kalıbı gösterir. İlerlemen bu cihazda saklanır.</p>
     </div>
     <footer>Kendi seviyenden başla. Bir mesafeyi bitirince bir adım geri çekil.</footer>`;
@@ -411,7 +444,7 @@ function playView() {
   } else if (state.status === "revealed") {
     fb = `<div class="feedback hint" role="status"><span class="label">Doğru cümle</span><p class="final">${esc(sentence(words(item.answer)))}</p><p>${esc(item.note)}</p></div>`;
   } else if (state.status === "wrong") {
-    fb = `<div class="feedback bad" role="status"><span class="label">Direkten döndü</span><p>${state.tries >= 2 ? "Sırayı tekrar dene ya da doğru cümleyi gör." : "Kelimelerin yerini değiştirip tekrar dene."}${item.extra ? " Tuzak kelimeye dikkat: hepsini kullanman gerekmiyor." : ""}</p></div>`;
+    fb = `<div class="feedback bad" role="status"><span class="label">Direkten döndü</span><p>${state.tries >= 2 ? "Sırayı tekrar dene ya da doğru cümleyi gör." : "Blokların yerini değiştirip tekrar dene."}${item.extra.length ? " Tuzak bloğa dikkat: hepsini kullanman gerekmiyor." : ""}</p></div>`;
   }
   const hint = state.showHint && !finished ? `<div class="feedback hint"><span class="label">İpucu</span><p>${esc(item.hint)}</p></div>` : "";
 
@@ -431,8 +464,8 @@ function playView() {
     <section class="card">
       <div style="display:grid;gap:6px"><span class="label">Bunu söylemek istiyorsun</span><p class="tr">${esc(item.tr)}</p></div>
       <div style="display:grid;gap:8px"><span class="label">Kısa parçalar</span><ul class="parts">${item.parts.map(p => `<li><span>${esc(p)}</span></li>`).join("")}</ul></div>
-      <div style="display:grid;gap:8px"><span class="label">Tek cümlede birleştir</span><div class="${answerCls}" id="answer">${builtTiles}</div></div>
-      <div class="bank" aria-label="Kelimeler">${bankTiles}</div>
+      <div style="display:grid;gap:8px"><span class="label">Tek cümlede birleştir${item.extra.length ? " · bir blok tuzak" : ""}</span><div class="${answerCls}" id="answer">${builtTiles}</div></div>
+      <div class="bank" aria-label="Bloklar">${bankTiles}</div>
       ${hint}${fb}
       <div class="actions">${buttons}</div>
     </section>`;
