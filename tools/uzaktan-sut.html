@@ -1,0 +1,484 @@
+<title>Uzaktan Şut</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column, a court-line distance meter on top, tile board below. */
+:root {
+  --bg: #f4f6f2;
+  --surface: #ffffff;
+  --ink: #17212b;
+  --muted: #5a6672;
+  --line: #d9dfd8;
+  --accent: #d9622b;
+  --accent-ink: #ffffff;
+  --accent-soft: #f8e3d8;
+  --ok: #1d8656;
+  --ok-soft: #dcf1e6;
+  --bad: #b93b28;
+  --bad-soft: #f7e0dc;
+  --tile: #ffffff;
+  --tile-line: #c9d1c8;
+  --font-display: "Bricolage Grotesque", "Avenir Next", "Segoe UI", system-ui, sans-serif;
+  --font-body: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #10161c; --surface: #18212a; --ink: #edf1ee; --muted: #9aa6b1; --line: #2a3541;
+    --accent: #f07a40; --accent-ink: #1a0f08; --accent-soft: #3a2418;
+    --ok: #45c088; --ok-soft: #173326; --bad: #f06d58; --bad-soft: #3a1d18;
+    --tile: #202b36; --tile-line: #364350;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #10161c; --surface: #18212a; --ink: #edf1ee; --muted: #9aa6b1; --line: #2a3541;
+  --accent: #f07a40; --accent-ink: #1a0f08; --accent-soft: #3a2418;
+  --ok: #45c088; --ok-soft: #173326; --bad: #f06d58; --bad-soft: #3a1d18;
+  --tile: #202b36; --tile-line: #364350;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  background: var(--bg); color: var(--ink);
+  font-family: var(--font-body); font-size: 16px; line-height: 1.5;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 48px;
+}
+.wrap { max-width: 640px; margin: 0 auto; display: grid; gap: 24px; }
+h1, h2 { font-family: var(--font-display); text-wrap: balance; margin: 0; letter-spacing: -0.01em; }
+h1 { font-size: clamp(2.2rem, 7vw, 3rem); font-weight: 800; line-height: 1.02; }
+h2 { font-size: 1.35rem; font-weight: 800; }
+p { margin: 0; }
+.lede { color: var(--muted); max-width: 52ch; }
+.eyebrow { font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+button { font: inherit; color: inherit; cursor: pointer; }
+button:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+
+/* Distance meter */
+.meter { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; position: relative; padding-top: 18px; }
+.meter::before { content: ""; position: absolute; left: 8%; right: 8%; top: 25px; border-top: 2px dashed var(--tile-line); }
+.mark { display: grid; justify-items: center; gap: 6px; position: relative; z-index: 1; }
+.dot { width: 16px; height: 16px; border-radius: 50%; background: var(--bg); border: 2px solid var(--tile-line); }
+.mark.done .dot { background: var(--ok); border-color: var(--ok); }
+.mark.here .dot { background: var(--accent); border-color: var(--accent); box-shadow: 0 0 0 5px var(--accent-soft); }
+.mark span { font-family: var(--font-mono); font-size: 0.72rem; color: var(--muted); text-align: center; }
+
+/* Level list */
+.levels { display: grid; gap: 12px; }
+.level {
+  display: grid; grid-template-columns: auto 1fr auto; gap: 14px; align-items: center;
+  text-align: left; padding: 16px; border-radius: 14px;
+  background: var(--surface); border: 1px solid var(--line);
+}
+.level:hover { border-color: var(--accent); }
+.badge {
+  font-family: var(--font-mono); font-size: 0.85rem; font-weight: 500;
+  width: 52px; height: 52px; border-radius: 50%; display: grid; place-items: center;
+  border: 2px solid var(--accent); color: var(--accent);
+}
+.level.complete .badge { background: var(--ok); border-color: var(--ok); color: var(--accent-ink); }
+.level-text { min-width: 0; display: grid; gap: 2px; }
+.level-text strong { font-family: var(--font-display); font-size: 1.15rem; }
+.level-text small { color: var(--muted); font-size: 0.88rem; }
+.count { font-family: var(--font-mono); font-size: 0.8rem; color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+.how { display: grid; gap: 8px; padding: 16px; border-radius: 14px; border: 1px dashed var(--tile-line); color: var(--muted); font-size: 0.92rem; }
+.how b { color: var(--ink); font-weight: 600; }
+
+/* Play screen */
+.topbar { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.back { background: none; border: none; padding: 6px 0; color: var(--muted); font-size: 0.92rem; }
+.back:hover { color: var(--ink); }
+.shots { display: flex; gap: 6px; flex-wrap: wrap; }
+.shot { width: 12px; height: 12px; border-radius: 50%; border: 2px solid var(--tile-line); }
+.shot.ok { background: var(--ok); border-color: var(--ok); }
+.shot.now { border-color: var(--accent); background: var(--accent-soft); }
+
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 20px; display: grid; gap: 18px; }
+.tr { font-family: var(--font-display); font-size: clamp(1.3rem, 4.6vw, 1.6rem); font-weight: 600; line-height: 1.25; text-wrap: balance; }
+.parts { display: grid; gap: 6px; padding: 0; margin: 0; list-style: none; }
+.parts li { display: flex; gap: 10px; align-items: baseline; color: var(--muted); }
+.parts li::before { content: "→"; color: var(--accent); font-family: var(--font-mono); }
+.parts li span { color: var(--ink); }
+
+.answer {
+  min-height: 64px; border-radius: 12px; padding: 10px;
+  border: 2px dashed var(--tile-line); display: flex; flex-wrap: wrap; gap: 8px; align-content: flex-start;
+}
+.answer.empty::before { content: "Kelimelere dokunarak cümleyi buraya kur"; color: var(--muted); font-size: 0.9rem; padding: 6px; }
+.answer.right { border-style: solid; border-color: var(--ok); background: var(--ok-soft); }
+.answer.wrong { border-style: solid; border-color: var(--bad); background: var(--bad-soft); }
+.bank { display: flex; flex-wrap: wrap; gap: 8px; }
+.tile {
+  padding: 8px 12px; border-radius: 10px; background: var(--tile);
+  border: 1px solid var(--tile-line); border-bottom-width: 3px;
+  font-weight: 500; font-size: 1rem; line-height: 1.2;
+}
+.tile:hover { border-color: var(--accent); }
+.tile:active { transform: translateY(1px); }
+
+.actions { display: flex; gap: 10px; flex-wrap: wrap; }
+.btn { padding: 11px 18px; border-radius: 10px; border: 1px solid var(--tile-line); background: var(--surface); font-weight: 600; }
+.btn.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.btn.primary:disabled { opacity: 0.45; cursor: not-allowed; }
+.btn.ghost { background: none; }
+
+.feedback { border-radius: 12px; padding: 14px 16px; display: grid; gap: 6px; font-size: 0.95rem; }
+.feedback.hint { background: var(--accent-soft); }
+.feedback.bad { background: var(--bad-soft); }
+.feedback.good { background: var(--ok-soft); }
+.feedback .final { font-family: var(--font-display); font-weight: 600; font-size: 1.15rem; }
+.label { font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+
+.done-card { text-align: left; }
+
+.shake { animation: shake 0.35s; }
+@keyframes shake { 0%,100% { transform: translateX(0); } 25% { transform: translateX(-6px); } 75% { transform: translateX(6px); } }
+@media (prefers-reduced-motion: reduce) { .shake { animation: none; } }
+footer { color: var(--muted); font-size: 0.82rem; }
+</style>
+
+<div class="wrap" id="app"></div>
+
+<script>
+const LEVELS = [
+  {
+    id: "a2", cefr: "A2", name: "Yakın mesafe",
+    blurb: "and, but, so, because, when, if, while ile iki cümleyi bağla.",
+    items: [
+      { tr: "Yorgundum ama dışarı çıktım.", parts: ["I was tired.", "I went out."],
+        answer: "I was tired but I went out", alts: [],
+        hint: "Türkçedeki \"ama\" iki cümlenin arasına girer.",
+        note: "ama → but. İki cümleyi olduğu gibi bırakıp araya \"but\" koyman yeterli." },
+      { tr: "Çok yorgundum, o yüzden erken yattım.", parts: ["I was very tired.", "I went to bed early."],
+        answer: "I was very tired so I went to bed early", alts: [],
+        hint: "\"O yüzden\" sonucu bağlar.",
+        note: "o yüzden → so. Sebep önce, \"so\" ve sonuç sonra gelir." },
+      { tr: "Eve gelince seni ararım.", parts: ["I will get home.", "I will call you."],
+        answer: "I will call you when I get home", alts: ["When I get home I will call you"],
+        hint: "\"-ince\" eki \"when\" olur. Dikkat: when'den sonra will gelmez.",
+        note: "gelince → when I get home. \"When\"den sonra gelecek zaman için bile düz şimdiki zaman kullanılır." },
+      { tr: "Hasta olduğum için gelemedim.", parts: ["I was sick.", "I couldn't come."],
+        answer: "I couldn't come because I was sick", alts: ["Because I was sick I couldn't come"],
+        hint: "\"-dığım için\" sebep bildirir.",
+        note: "olduğum için → because I was. İngilizcede genelde sonuç önce, \"because\" ile sebep sonra gelir." },
+      { tr: "Yemekten önce ellerini yıka.", parts: ["You will eat soon.", "Wash your hands first."],
+        answer: "Wash your hands before you eat", alts: ["Before you eat wash your hands"],
+        hint: "\"-den önce\" için tek kelime yeter.",
+        note: "yemekten önce → before you eat. \"Before\"dan sonra yine özne ve fiil gelir." },
+      { tr: "İşten sonra spor salonuna gidiyorum.", parts: ["I finish work.", "Then I go to the gym."],
+        answer: "I go to the gym after work", alts: ["After work I go to the gym"],
+        hint: "\"-den sonra\" tek kelimeyle söylenir.",
+        note: "işten sonra → after work. Kısa ve doğal: \"after\" + isim." },
+      { tr: "Yağmur yağarsa evde kalırız.", parts: ["Maybe it will rain.", "Then we will stay home."],
+        answer: "If it rains we will stay home", alts: ["We will stay home if it rains"],
+        hint: "\"-rsa\" eki \"if\" olur. If'ten sonra will gelmez.",
+        note: "yağarsa → if it rains. Şart kısmında düz şimdiki zaman, sonuç kısmında will." },
+      { tr: "Ben yemek yaparken o televizyon izliyordu.", parts: ["I was cooking.", "He was watching TV."],
+        answer: "He was watching TV while I was cooking", alts: ["While I was cooking he was watching TV"],
+        hint: "\"-ırken\" aynı anda olan iki şeyi bağlar.",
+        note: "yaparken → while I was cooking. İki eylem aynı anda sürüyorsa \"while\"." }
+    ]
+  },
+  {
+    id: "b1", cefr: "B1", name: "Orta mesafe",
+    blurb: "Türkçedeki -dığım, -an eklerini İngilizce kalıplara çevir.",
+    items: [
+      { tr: "Geçen hafta tanıştığım adam bizim şirkette çalışıyormuş.", parts: ["I met a guy last week.", "He works at our company."],
+        answer: "The guy I met last week works at our company", alts: [],
+        hint: "\"Tanıştığım adam\" İngilizcede \"the + isim + ben + fiil\" sırasıyla kurulur.",
+        note: "tanıştığım adam → the guy I met. Türkçede ek ismin önündeki fiile gelir, İngilizcede ise isim önce, \"I met\" sonra gelir." },
+      { tr: "Önerdiğin diziyi izlemeye başladım.", parts: ["You recommended a show.", "I started watching it."],
+        answer: "I started watching the show you recommended", alts: [],
+        hint: "\"Önerdiğin dizi\" = the show + you + recommended.",
+        note: "önerdiğin dizi → the show you recommended. Aynı kalıp: isim + özne + fiil." },
+      { tr: "Söylediğin şey aklımdan çıkmıyor.", parts: ["You said something.", "I can't stop thinking about it."],
+        answer: "I can't stop thinking about what you said", alts: [],
+        hint: "\"Söylediğin şey\" için \"thing\" kullanmana gerek yok.",
+        note: "söylediğin şey → what you said. \"The thing\" yerine tek kelime: \"what\"." },
+      { tr: "Taşındığım ev işime çok yakın.", parts: ["I moved into a new house.", "It is very close to my work."],
+        answer: "The house I moved into is very close to my work", alts: [],
+        hint: "\"Moved into\" kalıbındaki \"into\" cümlenin ortasında yalnız kalır.",
+        note: "taşındığım ev → the house I moved into. Edat (into) fiilin peşinden gelir ve yerinde kalır." },
+      { tr: "Ne demek istediğini anlamadım.", parts: ["You meant something.", "I didn't understand it."],
+        answer: "I didn't understand what you meant", alts: [],
+        hint: "\"Ne demek istediğin\" = what + you + meant.",
+        note: "ne demek istediğini → what you meant. Kısa ve günlük bir kalıp." },
+      { tr: "Bana yardım eden kadın komşum.", parts: ["A woman helped me.", "She is my neighbor."],
+        answer: "The woman who helped me is my neighbor", alts: [],
+        hint: "Yardım eden kişi özne. Bu yüzden araya \"who\" girer.",
+        note: "yardım eden kadın → the woman who helped me. İşi yapan kişiyi anlatırken \"who\" şart, \"the guy I met\"te ise gerekmez." },
+      { tr: "Arabası çalınan adam polise gitti.", parts: ["A man's car was stolen.", "He went to the police."],
+        answer: "The man whose car was stolen went to the police", alts: [],
+        hint: "\"Arabası\" sahiplik bildiriyor.",
+        note: "arabası çalınan adam → the man whose car was stolen. Sahiplik için \"whose\"." },
+      { tr: "Nerede oturduğunu bilmiyorum.", parts: ["Where does she live?", "I don't know."],
+        answer: "I don't know where she lives", alts: [],
+        hint: "Soru cümlenin içine girince artık soru gibi kurulmaz. \"Does\" gerekmez.",
+        note: "nerede oturduğunu → where she lives. Cümle içindeki soru düz cümle sırasıyla kurulur: \"where does she live\" değil.", extra: ["does"] }
+    ]
+  },
+  {
+    id: "b2", cefr: "B2", name: "Uzak mesafe",
+    blurb: "Üç parçayı birleştir. Arada tuzak kelimeler de var.",
+    items: [
+      { tr: "Dün izlediğim film beklediğim kadar iyi değildi.", parts: ["I watched a movie yesterday.", "I expected a good movie.", "It wasn't that good."],
+        answer: "The movie I watched yesterday wasn't as good as I expected", alts: [],
+        hint: "\"Beklediğim kadar\" için \"as ... as\" kalıbı var.",
+        note: "beklediğim kadar iyi → as good as I expected. \"Than\" karşılaştırma içindir, burada \"as ... as\".", extra: ["than"] },
+      { tr: "Haklı olabilir ama söyleme şekli yanlıştı.", parts: ["He might be right.", "He said it in a certain way.", "That way was wrong."],
+        answer: "He might be right but the way he said it was wrong", alts: [],
+        hint: "\"Söyleme şekli\" = the way + he said it.",
+        note: "söyleme şekli → the way he said it. \"How he said it\" de duyulur, ama bu cümlede doğal olan \"the way\".", extra: ["how"] },
+      { tr: "Söylediğin şey, aslında bu işi neden yaptığımı düşündürdü.", parts: ["You said something.", "It made me think.", "Why do I actually do this job?"],
+        answer: "What you said made me think about why I actually do this job", alts: [],
+        hint: "Cümle \"What you said\" ile başlıyor. İçerideki soru düz sırayla kurulur.",
+        note: "söylediğin şey → what you said (cümlenin öznesi). neden yaptığımı → why I do (\"why do I\" değil).", extra: ["do"] },
+      { tr: "Keşke ona daha önce söyleseydim.", parts: ["I didn't tell him earlier.", "I regret it."],
+        answer: "I wish I had told him earlier", alts: [],
+        hint: "Geçmişteki bir pişmanlık: wish + had + fiilin 3. hali.",
+        note: "keşke söyleseydim → I wish I had told. Geçmiş için \"would\" değil, \"had told\".", extra: ["would"] },
+      { tr: "Ne kadar çok pratik yaparsan o kadar iyi olursun.", parts: ["You practice more.", "You get better."],
+        answer: "The more you practice the better you get", alts: [],
+        hint: "\"Ne kadar ... o kadar\" için iki tane \"the\" kullanılır.",
+        note: "ne kadar çok ... o kadar iyi → the more ..., the better ... Kalıp iki yarıda da aynı şekilde başlar.", extra: ["most"] },
+      { tr: "Toplantıya geç kalmama rağmen kimse fark etmedi.", parts: ["I was late for the meeting.", "Nobody noticed."],
+        answer: "Even though I was late for the meeting nobody noticed", alts: ["Nobody noticed even though I was late for the meeting"],
+        hint: "\"-masına rağmen\" ardından tam bir cümle geliyor.",
+        note: "kalmama rağmen → even though I was late. Arkadan tam cümle geldiği için \"despite\" değil, \"even though\".", extra: ["despite"] },
+      { tr: "Bu, hayatımda verdiğim en zor karardı.", parts: ["I made a decision.", "It was very hard.", "I never made a harder one."],
+        answer: "This was the hardest decision I have ever made", alts: [],
+        hint: "\"Verdiğim en zor karar\" = the hardest decision + I have ever made.",
+        note: "verdiğim en zor karar → the hardest decision I have ever made. Karar \"vermek\" İngilizcede \"make\" ile kurulur.", extra: ["did"] },
+      { tr: "Bunu bilseydim sana söylerdim.", parts: ["I didn't know this.", "So I didn't tell you."],
+        answer: "If I had known this I would have told you", alts: ["I would have told you if I had known this"],
+        hint: "Olmamış bir geçmiş: if + had + 3. hal, sonra would have + 3. hal.",
+        note: "bilseydim → if I had known, söylerdim → I would have told. İki tarafta da geçmişin 3. hali.", extra: ["knew"] }
+    ]
+  }
+];
+
+const STORE_KEY = "uzaktan-sut-v1";
+function loadProgress() {
+  try { const raw = localStorage.getItem(STORE_KEY); return raw ? JSON.parse(raw) : {}; } catch (e) { return {}; }
+}
+function saveProgress() {
+  try { localStorage.setItem(STORE_KEY, JSON.stringify(progress)); } catch (e) { /* storage unavailable */ }
+}
+let progress = loadProgress();
+function solvedSet(levelId) { return new Set(progress[levelId] || []); }
+
+const state = { screen: "home", level: null, index: 0, tiles: [], built: [], bank: [], tries: 0, status: "idle", showHint: false };
+
+function low(w) { return /^I('|$)/.test(w) ? w : w.toLowerCase(); }
+function words(s) { return s.split(/\s+/).filter(Boolean).map(low); }
+function norm(arr) { return arr.join(" ").toLowerCase().replace(/[.,!?]/g, "").replace(/\s+/g, " ").trim(); }
+function sentence(arr) {
+  if (!arr.length) return "";
+  const s = arr.join(" ");
+  return s.charAt(0).toUpperCase() + s.slice(1) + ".";
+}
+function shuffle(list) {
+  const a = list.slice();
+  for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
+  return a;
+}
+function esc(s) { return String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
+
+function currentLevel() { return LEVELS.find(l => l.id === state.level); }
+function currentItem() { return currentLevel().items[state.index]; }
+
+function setupItem() {
+  const item = currentItem();
+  const ans = words(item.answer);
+  const all = ans.concat((item.extra || []).map(low));
+  state.tiles = all.map((text, id) => ({ id, text }));
+  let order = shuffle(state.tiles.map(t => t.id));
+  for (let k = 0; k < 5 && norm(order.map(id => state.tiles[id].text)) === norm(ans); k++) order = shuffle(order);
+  state.bank = order;
+  state.built = [];
+  state.tries = 0;
+  state.status = "idle";
+  state.showHint = false;
+}
+
+function startLevel(id) {
+  state.level = id;
+  state.screen = "play";
+  const lvl = currentLevel();
+  const solved = solvedSet(id);
+  const firstOpen = lvl.items.findIndex((_, i) => !solved.has(i));
+  state.index = firstOpen === -1 ? 0 : firstOpen;
+  setupItem();
+  render();
+}
+
+function moveTile(id) {
+  if (state.status === "right") return;
+  const inBank = state.bank.indexOf(id);
+  if (inBank > -1) { state.bank.splice(inBank, 1); state.built.push(id); }
+  else { const inBuilt = state.built.indexOf(id); state.built.splice(inBuilt, 1); state.bank.push(id); }
+  state.status = "idle";
+  render();
+}
+
+function check() {
+  const item = currentItem();
+  const built = state.built.map(id => state.tiles[id].text);
+  const targets = [item.answer].concat(item.alts || []).map(s => norm(words(s)));
+  if (targets.includes(norm(built))) {
+    state.status = "right";
+    const set = solvedSet(state.level); set.add(state.index);
+    progress[state.level] = Array.from(set);
+    saveProgress();
+  } else {
+    state.status = "wrong";
+    state.tries += 1;
+  }
+  render();
+  if (state.status === "wrong") {
+    const box = document.getElementById("answer");
+    if (box) { box.classList.remove("shake"); void box.offsetWidth; box.classList.add("shake"); }
+  }
+}
+
+function reveal() {
+  const item = currentItem();
+  const ans = words(item.answer);
+  const used = new Set();
+  state.built = ans.map(w => { const t = state.tiles.find(t => t.text === w && !used.has(t.id)); used.add(t.id); return t.id; });
+  state.bank = state.tiles.map(t => t.id).filter(id => !used.has(id));
+  state.status = "revealed";
+  render();
+}
+
+function next() {
+  const lvl = currentLevel();
+  if (state.index < lvl.items.length - 1) { state.index += 1; setupItem(); render(); }
+  else { state.screen = "done"; render(); }
+}
+
+function homeView() {
+  const marks = LEVELS.map(l => {
+    const n = solvedSet(l.id).size;
+    const cls = n === l.items.length ? "done" : (n > 0 ? "here" : "");
+    return `<div class="mark ${cls}"><div class="dot"></div><span>${l.cefr} · ${esc(l.name)}</span></div>`;
+  }).join("");
+  const cards = LEVELS.map(l => {
+    const n = solvedSet(l.id).size;
+    const complete = n === l.items.length;
+    return `<button class="level ${complete ? "complete" : ""}" data-level="${l.id}" type="button">
+      <div class="badge">${l.cefr}</div>
+      <div class="level-text"><strong>${esc(l.name)}</strong><small>${esc(l.blurb)}</small></div>
+      <div class="count">${n}/${l.items.length}</div>
+    </button>`;
+  }).join("");
+  return `
+    <header style="display:grid;gap:12px">
+      <div class="eyebrow">Uzun cümle antrenmanı</div>
+      <h1>Uzaktan Şut</h1>
+      <p class="lede">Uzun cümle, kısa cümlelerin birleşmiş hali. Önce yakından şut atmayı öğren, sonra yavaş yavaş geri çekil.</p>
+    </header>
+    <div class="meter" aria-hidden="true">${marks}</div>
+    <div class="levels">${cards}</div>
+    <div class="how">
+      <p><b>Nasıl oynanır?</b> Her şutta Türkçe bir cümle ve onun kısa İngilizce parçalarını görürsün. Kelimelere dokunup parçaları tek, uzun bir İngilizce cümlede birleştir.</p>
+      <p>Takılırsan <b>İpucu</b> kalıbı gösterir. İlerlemen bu cihazda saklanır.</p>
+    </div>
+    <footer>Kendi seviyenden başla. Bir mesafeyi bitirince bir adım geri çekil.</footer>`;
+}
+
+function playView() {
+  const lvl = currentLevel();
+  const item = currentItem();
+  const solved = solvedSet(lvl.id);
+  const shots = lvl.items.map((_, i) => {
+    const cls = solved.has(i) ? "ok" : (i === state.index ? "now" : "");
+    return `<span class="shot ${cls}" title="Şut ${i + 1}"></span>`;
+  }).join("");
+  const builtTiles = state.built.map(id => `<button class="tile" type="button" data-tile="${id}">${esc(state.tiles[id].text)}</button>`).join("");
+  const bankTiles = state.bank.map(id => `<button class="tile" type="button" data-tile="${id}">${esc(state.tiles[id].text)}</button>`).join("");
+  const answerCls = ["answer", state.built.length ? "" : "empty", state.status === "right" ? "right" : "", state.status === "wrong" ? "wrong" : ""].join(" ");
+  const finished = state.status === "right" || state.status === "revealed";
+
+  let fb = "";
+  if (state.status === "right") {
+    fb = `<div class="feedback good" role="status"><span class="label">Gol</span><p class="final">${esc(sentence(words(item.answer)))}</p><p>${esc(item.note)}</p></div>`;
+  } else if (state.status === "revealed") {
+    fb = `<div class="feedback hint" role="status"><span class="label">Doğru cümle</span><p class="final">${esc(sentence(words(item.answer)))}</p><p>${esc(item.note)}</p></div>`;
+  } else if (state.status === "wrong") {
+    fb = `<div class="feedback bad" role="status"><span class="label">Direkten döndü</span><p>${state.tries >= 2 ? "Sırayı tekrar dene ya da doğru cümleyi gör." : "Kelimelerin yerini değiştirip tekrar dene."}${item.extra ? " Tuzak kelimeye dikkat: hepsini kullanman gerekmiyor." : ""}</p></div>`;
+  }
+  const hint = state.showHint && !finished ? `<div class="feedback hint"><span class="label">İpucu</span><p>${esc(item.hint)}</p></div>` : "";
+
+  const buttons = finished
+    ? `<button class="btn primary" type="button" data-act="next">${state.index < lvl.items.length - 1 ? "Sonraki şut" : "Mesafeyi bitir"}</button>`
+    : `<button class="btn primary" type="button" data-act="check" ${state.built.length ? "" : "disabled"}>Kontrol et</button>
+       <button class="btn" type="button" data-act="hint">İpucu</button>
+       <button class="btn ghost" type="button" data-act="clear">Temizle</button>
+       ${state.tries >= 2 ? `<button class="btn ghost" type="button" data-act="reveal">Doğru cümleyi göster</button>` : ""}`;
+
+  return `
+    <div class="topbar">
+      <button class="back" type="button" data-act="home">← Mesafeler</button>
+      <div class="eyebrow">${lvl.cefr} · ${esc(lvl.name)} · Şut ${state.index + 1}/${lvl.items.length}</div>
+    </div>
+    <div class="shots" aria-hidden="true">${shots}</div>
+    <section class="card">
+      <div style="display:grid;gap:6px"><span class="label">Bunu söylemek istiyorsun</span><p class="tr">${esc(item.tr)}</p></div>
+      <div style="display:grid;gap:8px"><span class="label">Kısa parçalar</span><ul class="parts">${item.parts.map(p => `<li><span>${esc(p)}</span></li>`).join("")}</ul></div>
+      <div style="display:grid;gap:8px"><span class="label">Tek cümlede birleştir</span><div class="${answerCls}" id="answer">${builtTiles}</div></div>
+      <div class="bank" aria-label="Kelimeler">${bankTiles}</div>
+      ${hint}${fb}
+      <div class="actions">${buttons}</div>
+    </section>`;
+}
+
+function doneView() {
+  const lvl = currentLevel();
+  const idx = LEVELS.indexOf(lvl);
+  const nextLvl = LEVELS[idx + 1];
+  return `
+    <section class="card done-card">
+      <span class="label">${lvl.cefr} tamam</span>
+      <h2>${esc(lvl.name)} bitti.</h2>
+      <p class="lede">${nextLvl ? `Bu mesafeden rahat atıyorsun. Bir adım geri çekil: ${nextLvl.cefr} · ${esc(nextLvl.name)}.` : "En uzak mesafeyi de bitirdin. Şimdi bu kalıpları gerçek bir sohbette kullanmayı dene."}</p>
+      <div class="actions">
+        ${nextLvl ? `<button class="btn primary" type="button" data-level="${nextLvl.id}">${nextLvl.cefr} mesafesine geç</button>` : ""}
+        <button class="btn" type="button" data-act="home">Mesafelere dön</button>
+      </div>
+    </section>`;
+}
+
+function render() {
+  const app = document.getElementById("app");
+  app.innerHTML = state.screen === "home" ? homeView() : state.screen === "play" ? playView() : doneView();
+}
+
+document.getElementById("app").addEventListener("click", e => {
+  const lvlBtn = e.target.closest("[data-level]");
+  if (lvlBtn) { startLevel(lvlBtn.dataset.level); return; }
+  const tile = e.target.closest("[data-tile]");
+  if (tile) { moveTile(Number(tile.dataset.tile)); return; }
+  const act = e.target.closest("[data-act]");
+  if (!act) return;
+  const a = act.dataset.act;
+  if (a === "home") { state.screen = "home"; render(); }
+  else if (a === "check") check();
+  else if (a === "hint") { state.showHint = true; render(); }
+  else if (a === "clear") { state.bank = state.bank.concat(state.built); state.built = []; state.status = "idle"; render(); }
+  else if (a === "reveal") reveal();
+  else if (a === "next") next();
+});
+
+function start(saved) {
+  if (saved && saved.screen) Object.assign(state, saved);
+  render();
+}
+window.claude?.hot?.snapshot?.(() => ({ ...state }));
+window.claude?.hot?.ready ? window.claude.hot.ready(start) : start(window.claude?.hot?.data ?? {});
+</script>
