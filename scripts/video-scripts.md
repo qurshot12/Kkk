@@ -77,7 +77,7 @@ Kendi alanında kaliteli içerik bulmakta zorlanıyorsan, yorumlara KANAL yaz. D
 
 **3. Spesifik içerikler:** Dizi izlemek, film izlemek güzel. Ama işin hakkında daha akıcı konuşmak istiyorsan, işinle ilgili videolar izlemelisin. Çünkü konuşmak istediğin konuya yeterince maruz kalmadıysan tıkanırsın.
 
-**CTA:** Bunu uygulayabilmen için kaliteli kanallar derledim. Yorumlara KANAL yaz, göndereyim.
+**CTA:** Son iki maddeyi uygulayabilmen için kaliteli kanallar derledim, KANAL yaz göndereyim.
 
 > Çekim notu: Madde başlıklarını ekrana yaz. 1. maddede İngilizce tarifi ekranda göster.
 
