@@ -69,7 +69,7 @@ Kendi alanında kaliteli içerik bulmakta zorlanıyorsan, yorumlara KANAL yaz. D
 
 **Hook:** Asıl problem yeterince konuşma pratiği yapmaman değil.
 
-**Lock-in:** Cümlenin ortasında kal geliyor ve bildiğini de unutuyorsun. Bu 3 taktik tam da o anlar için. Sonuncusunu ise neredeyse herkes atlıyor.
+**Lock-in:** Cümlenin ortasında kal geliyor ve bildiğini de unutuyorsun. Bu 3 taktik tam da o anlar için. Sonuncusu büyük ihtimalle en büyük eksiğin, asıl sorun o.
 
 **1. Kelimeyi tarif et:** Türkçe konuşurken hiç kelime unutmuyor musun? Unutuyorsun, ama konuşmaya devam ediyorsun. Kumandanın İngilizcesi aklına gelmediğinde: "The thing you use to turn the TV on. You use it to change the channel."
 
