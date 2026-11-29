@@ -75,7 +75,7 @@ Kendi alanında kaliteli içerik bulmakta zorlanıyorsan, yorumlara KANAL yaz. D
 
 **2. İyi konuşanları gözlemle:** Konuşmasını beğendiğin bir ünlünün podcast'ini aç, ama kuru kuru dinleme. Konuşurken takıldığında neler yapıyor, nasıl kalıplar kullanıyor, gözlemle.
 
-**3. Spesifik içerikler:** Dizi izlemek, film izlemek güzel. Ama işin hakkında daha akıcı konuşmak istiyorsan, işinle ilgili videolar izlemelisin. Çünkü konuşmak istediğin konuya yeterince maruz kalmadıysan tıkanırsın.
+**3. Spesifik içerikler:** Dizi izlemek, film izlemek güzel. Ama işin hakkında daha akıcı konuşmak istiyorsan, işinle ilgili videolar izlemelisin. Çünkü konuşmak istediğin konuya yeterince maruz kalmadıysan tıkanırsın. Spesifik ol.
 
 **CTA:** Son iki maddeyi uygulayabilmen için kaliteli kanallar derledim, KANAL yaz göndereyim.
 
