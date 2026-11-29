@@ -6,6 +6,8 @@ Kullanıcı Türk B1 ve B2 İngilizce öğrencileri için Instagram'da kısa vid
 İşi için İngilizce şart olan profesyoneller. Kullanıcı bu kesimi tercih ediyor çünkü hepsi derdini anlatacak kadar İngilizce biliyor, paraya acımıyor ve daha az ders iptali yapıyor. Şimdilik iş İngilizcesi dersi upsell olarak sunuluyor; ileride bir iş İngilizcesi rehberi (ürün) düşünülüyor.
 
 ## Kullanıcının öğretim yöntemi (scriptlerin ana fikri)
+**Ana fikir (kullanıcının cümlesi):** "Konuşmak istediğin konuya yeterince maruz kalmadıysan tıkanırsın."
+
 1. **Alıcı gözle, aktif izlemek:** Derin sohbet içeren içerikleri dikkatle izle, beğendiğin cümle kalıplarını not al, kendi örnek cümleni kur. Böylece kalıp çabuk kalıcılaşır ve konuşurken aklına gelir. (Kanal listesi bu aşamaya hizmet ediyor.)
 2. **Konuşurken risk almak:** Kullanıcıya göre bir beceri geliştirmenin önündeki en büyük engel bu, çoğu insanın asıl sorunu. Çoğu kişi yeterince risk almıyor. Batırmayı kabul edip içselleştirdiği kalıpları konuşmada kullanmalı. Bu şekilde o cümleleri kurabilen birine dönüşür. (Kulüp ve birebir ders bu aşamaya hizmet ediyor.)
 
