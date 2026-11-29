@@ -6,6 +6,13 @@ Kullanıcı Türk B1 ve B2 İngilizce öğrencileri için Instagram'da kısa vid
 1. **Alıcı gözle, aktif izlemek:** Derin sohbet içeren içerikleri dikkatle izle, beğendiğin cümle kalıplarını not al, kendi örnek cümleni kur. Böylece kalıp çabuk kalıcılaşır ve konuşurken aklına gelir. (Kanal listesi bu aşamaya hizmet ediyor.)
 2. **Konuşurken risk almak:** Kullanıcıya göre bir beceri geliştirmenin önündeki en büyük engel bu, çoğu insanın asıl sorunu. Çoğu kişi yeterince risk almıyor. Batırmayı kabul edip içselleştirdiği kalıpları konuşmada kullanmalı. Bu şekilde o cümleleri kurabilen birine dönüşür. (Kulüp ve birebir ders bu aşamaya hizmet ediyor.)
 
+## Müşterilerin kendi cümleleriyle şikayetleri (hook ve acı noktası için kullan)
+- "Kısa cümlelerle konuşabiliyorum ama uzun cümle kuramıyorum."
+- "Kafamda iyi konuşuyorum ama ağzımı açınca konuşamıyorum."
+- "Toplantı, seminer ve mülakatlar için yeterli değilim."
+
+**Kullanıcının gözlemi:** Dil yeterliliği eksik, ama özgüven sorunu da var; yeterlilik gelince özgüven de gelir. Yeterlilik eksiği çoğunlukla iş İngilizcesine odaklanmamış olmaktan ve ne yapacaklarını bilmemekten geliyor. Asıl problem iş senaryolarına hazırlıklı olmamak. Kullanıcı 16 yıldır aktif İngilizce kullanıyor ve önemli bir pazarlık ya da müdürle görüşme öncesinde ne söyleyeceğini ana hatlarıyla belirleyip prova yapıyor. Görüşü: yüksek riskli durumlarda insan Türkçede bile kitlenir; İngilizce daha zayıf ve daha az refleks olduğu için daha çok kitlenir. Bu yüzden prova şart.
+
 ## Gerçek öğrenci hikayeleri (kullanıcının kendi anlattığı, videoda kullanılabilir)
 - Amerika'da yaşayan, İngilizcesi çok iyi bir öğrencisi derin sohbette zorlanıyordu. Kullanıcı derste hiç risk almadığını fark etti. Her soruya alışkın olduğu kısa kalıplarla cevap veriyordu. Günlük hayatın koşuşturmasında risk almak gerekmiyor, ama derste derin sorulara bir noktada derin cevap vermek zorunda kaldı (kullanıcının benzetmesi: terapide açılmak gibi). Sonunda kişisel ve zor bir konuyu İngilizce anlatabildi. (Videoda isim ve kimliğini belli edecek ayrıntı verme; kişisel konuyu anlatmadan önce öğrencinin onayını al.)
 

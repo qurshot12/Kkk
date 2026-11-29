@@ -7,3 +7,10 @@
 - Neden İngilizcede hep basit cümlelerle idare ediyorsun?
 - İngilizce konuşurken neden aklındakini söyleyemiyorsun?
 - İngilizce derin sohbet edememenin asıl sebebi
+
+## Müşteri cümlelerinden (acı noktası)
+
+- Kısa cümlelerle konuşabiliyorsun ama uzun cümle kuramıyorsun.
+- Kafanda iyi konuşuyorsun ama ağzını açınca konuşamıyorsun.
+- İngilizce toplantıda kitleniyorsan, sebebi İngilizcen değil.
+- 16 yıldır İngilizce konuşuyorum ve önemli bir toplantıdan önce hâlâ prova yapıyorum.
