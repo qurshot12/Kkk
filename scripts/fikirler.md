@@ -56,3 +56,13 @@
 - Öneri 2: Altyazısız 5 saniyelik doğal konuşma kesiti, "kelime kelime yazabilir misin?", sonra altyazı.
 
 **Notlar:** "10 kelimeden 4'ü" gibi sayılar verme, testle göster. Video A1–A2'yi de çekecek; bilerek seçilmeli.
+
+---
+
+## Tıkanmanın asıl sebebi: özgüven ve haksız kıyaslama
+
+**Hook:** İngilizce konuşurken tıkanıyorsan sorun İngilizcende olmayabilir.
+
+**Kullanıcının fikri:** Asıl sorun özgüven: psikolojik olarak risk almakta zorlanmak, başarısız ve beceriksiz görünmekten korkmak. Bu beceriksizlik hissi özellikle kişinin İngilizcesini kendi ana dilindeki yeterliliğiyle kıyaslamasından geliyor. Bu haksız bir kıyaslama. Videoda doğru hazırlık ve çalışmayla yeterince hazır olunabileceği de anlatılmalı (izleyici çözümün mümkün olduğunu görsün, ders teklifi DM'de gelsin).
+
+**Bağlantılar:** Öğretim yönteminin 2. aşaması (risk almak), Amerika'daki öğrenci hikayesi, 6. script (Türkçede bile kitlenirsin).

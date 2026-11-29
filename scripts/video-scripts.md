@@ -110,3 +110,4 @@ Bu örnekteki gibi kanalları senin için derledim, KANAL yaz göndereyim.
 **CTA:** Eğer bunların hepsine özgüvenle evet diyemiyorsan asıl sorununu bulduk. Ben de bunun için ücretsiz bir rehber hazırladım. Yorumlara REHBER yaz, göndereyim.
 
 > Not: Rehber henüz hazır değilse video yayınlanmadan önce hazırlanmalı (ManyChat'te REHBER anahtar kelimesi).
+> Açık kalanlar (kullanıcı düzeltecek): hook "toplantı ve mülakat" diyor ama sorular sadece mülakatla ilgili; "ama" ve "hâlâ" eklemeleri onay bekliyor; hook'ta "sende değil" seçildi.

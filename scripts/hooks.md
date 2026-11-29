@@ -14,3 +14,4 @@
 - Kafanda iyi konuşuyorsun ama ağzını açınca konuşamıyorsun.
 - İngilizce toplantıda kitleniyorsan, sebebi İngilizcen değil.
 - 16 yıldır İngilizce konuşuyorum ve önemli bir toplantıdan önce hâlâ prova yapıyorum.
+- İngilizce konuşurken tıkanıyorsan sorun İngilizcende olmayabilir.
