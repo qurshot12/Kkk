@@ -66,3 +66,18 @@
 **Kullanıcının fikri:** Asıl sorun özgüven: psikolojik olarak risk almakta zorlanmak, başarısız ve beceriksiz görünmekten korkmak. Bu beceriksizlik hissi özellikle kişinin İngilizcesini kendi ana dilindeki yeterliliğiyle kıyaslamasından geliyor. Bu haksız bir kıyaslama. Videoda doğru hazırlık ve çalışmayla yeterince hazır olunabileceği de anlatılmalı (izleyici çözümün mümkün olduğunu görsün, ders teklifi DM'de gelsin).
 
 **Bağlantılar:** Öğretim yönteminin 2. aşaması (risk almak), Amerika'daki öğrenci hikayesi, 6. script (Türkçede bile kitlenirsin).
+
+---
+
+## İş İngilizcesi rehberi (ücretsiz + ücretli, iç içe)
+
+**Kullanıcının planı:**
+- **Ücretsiz lead magnet:** Yaygın, yüzeysel sorular ve genel cevapları, doğru bakış açısı (mentalite). 6. scriptteki REHBER CTA'sı bunu gönderir.
+- **Ücretli ürün:** Aynı rehberin derine inen, sorunu tamamen çözen hali.
+- **İç içe yapı:** Tek rehber. Ücretsiz sürümde ilk yarı açık, kalan yarının bölüm başlıkları görünür ama kilitli; açmak için ücretli sürüm.
+
+**Notlar:**
+- Ücretsiz kısım tek başına işe yaramalı (Hormozi: lead magnet gerçek bir sorunu çözmeli). Kilitli başlıklar merak yaratır, ama ücretsiz kısmın değeri düşük olursa güven kaybedilir.
+- Kilitli bölüm başlıkları somut olsun (ör. "Mülakatta en zor 10 soru ve cevap şablonları").
+- Teknik: Google Docs kilitleyemez. Ücretsiz sürüm PDF/Doc + kilitli başlıklar ve satın alma linki; ücretli sürüm ödeme sonrası gönderilen ayrı dosya (Türkiye'de Shopier gibi bir ödeme sayfası ya da Gumroad).
+- Ücretsiz sürüm kaç kişinin ücretli kısma tıkladığını gösterir: ücretli ürün talebini test etmenin yolu.
