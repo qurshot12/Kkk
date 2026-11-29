@@ -96,3 +96,17 @@ Zaten derdini anlatabiliyorsun ama kendini Türkçedeki gibi iyi ifade edemiyors
 Bu örnekteki gibi kanalları senin için derledim, KANAL yaz göndereyim.
 
 > Çekim notu: "Yeni telefon alacak mısın?" ve "I don't have enough money right now" ekranda. "I'll make do with what I have." ekranda. "Bunu izle" derken finans içeriğinden kısa bir kesit ekranda.
+
+---
+
+## 6. Toplantı ve mülakatlarda kilitleniyorsan (taslak)
+
+**Hook:** İngilizce toplantı ve mülakatlarda kilitleniyorsan sorun sende değil.
+
+**Lock-in:** Önemli durumlarda insan Türkçede bile kitlenir. İngilizce daha zayıf ve daha az reflekse oturduğu için daha da çok kitlenirsin. Ben 16 yıldır aktif İngilizce kullanıyorum, ama önemli bir pazarlıktan ya da müdürle görüşmeden önce hâlâ kafamda ne söyleyeceğimi ana hatlarıyla belirleyip prova yapıyorum.
+
+**Body:** Asıl sorun bu senaryolara hazırlıksız olman. Bir planın yok. Mesela mülakatta soruları nasıl cevaplayacağınla ilgili stratejin var mı? Yaygın sorulara verilecek cevaplara hakim misin? Tıkandığında profesyonel bir şekilde zaman kazanmayı biliyor musun?
+
+**CTA:** Eğer bunların hepsine özgüvenle evet diyemiyorsan asıl sorununu bulduk. Ben de bunun için ücretsiz bir rehber hazırladım. Yorumlara REHBER yaz, göndereyim.
+
+> Not: Rehber henüz hazır değilse video yayınlanmadan önce hazırlanmalı (ManyChat'te REHBER anahtar kelimesi).
