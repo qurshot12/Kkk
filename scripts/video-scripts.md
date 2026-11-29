@@ -71,7 +71,7 @@ Kendi alanında kaliteli içerik bulmakta zorlanıyorsan, yorumlara KANAL yaz. D
 
 **Lock-in:** Cümlenin ortasında kal geliyor ve bildiğini de unutuyorsun. Bu 3 taktik tam da o anlar için. Sonuncusu büyük ihtimalle en büyük eksiğin, asıl problem o.
 
-**1. Kelimeyi tarif et:** Türkçe konuşurken hiç kelime unutmuyor musun? Unutuyorsun, ama konuşmaya devam ediyorsun. Kumandanın İngilizcesi aklına gelmediğinde: "The thing you use to turn the TV on. You use it to change the channel."
+**1. Kelimeyi tarif et:** Türkçe konuşurken hiç kelime unutmuyor musun? Unutuyorsun, ama konuşmaya devam ediyorsun. Kumandanın İngilizcesi aklına gelmediğinde: "The thing you use to turn the TV on. You use it to change the channel." İyi veya kötü, bir şekilde tarif et.
 
 **2. İyi konuşanları gözlemle:** Konuşmasını beğendiğin bir ünlünün podcast'ini aç, ama kuru kuru dinleme. Konuşurken takıldığında neler yapıyor, nasıl kalıplar kullanıyor, gözlemle.
 
