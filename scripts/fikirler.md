@@ -81,3 +81,19 @@
 - Kilitli bölüm başlıkları somut olsun (ör. "Mülakatta en zor 10 soru ve cevap şablonları").
 - Teknik: Google Docs kilitleyemez. Ücretsiz sürüm PDF/Doc + kilitli başlıklar ve satın alma linki; ücretli sürüm ödeme sonrası gönderilen ayrı dosya (Türkiye'de Shopier gibi bir ödeme sayfası ya da Gumroad).
 - Ücretsiz sürüm kaç kişinin ücretli kısma tıkladığını gösterir: ücretli ürün talebini test etmenin yolu.
+
+---
+
+## Derin sohbet serisi (tutan 3. scriptin formülüyle)
+
+**Formül:** Hook (özgül başarısızlık + "sebebi A değil, B de değil") → "Bunu sana tek bir cümleyle kanıtlayacağım" → canlı test ("X diyebiliyorsun, ama Y demek istediğinde tıkanıyorsun... bilmediğin tek kelime yok") → "Kelimelerin hepsi sende, ama niye çıkmıyor?" → yeni bir benzetme (her videoda farklı) → "yeterince görmedin" → CTA KANAL.
+
+**Açı ve canlı test önerileri:**
+1. Hep "I agree" deyip susuyorsan → "Haklısın ama ben biraz farklı düşünüyorum." / I see your point, but I see it a bit differently.
+2. Sohbetin hep havadan sudan kalıyorsa → "İnsanlar mutlu olmak için değil, kabul görmek için çalışıyor." / People don't work to be happy, they work to be accepted.
+3. Fikrini anlatırken "I think it's good" deyip kalıyorsan → "Fikir güzel ama zamanlaması yanlış." / I like the idea, but the timing is off.
+4. Türkçede derin, İngilizcede yüzeysel biri gibi konuşuyorsan → "Bunu hiç bu açıdan düşünmemiştim." / I never thought about it that way.
+
+**Benzetme tohumları ("görmeden yapamazsın" fikrine uyanlar):** Hiç maç izlememiş biri kuralları bilse de maç yorumu yapamaz. Şarkıyı hiç dinlemeden sadece sözlerini okuyarak söyleyemezsin.
+
+**Kıyas:** Tutan video skip rate %51; 4. video %74,4.
