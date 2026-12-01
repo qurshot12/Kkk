@@ -111,3 +111,23 @@ Bu örnekteki gibi kanalları senin için derledim, KANAL yaz göndereyim.
 
 > Not: Rehber henüz hazır değilse video yayınlanmadan önce hazırlanmalı (ManyChat'te REHBER anahtar kelimesi).
 > Açık kalanlar (kullanıcı düzeltecek): hook "toplantı ve mülakat" diyor ama sorular sadece mülakatla ilgili; "ama" ve "hâlâ" eklemeleri onay bekliyor; hook'ta "sende değil" seçildi.
+
+---
+
+## 7. Derin sohbet (3. scriptin yeniden çekimi, halay benzetmesi)
+
+**Ekran yazısı:** Neden İngilizce derin sohbet edemiyorsun?
+
+**Hook:** İngilizce derin sohbet edemiyorsan, sebebi az kelime bilmen değil. Az konuşman da değil.
+
+**Lock-in:** Bunu sana tek bir cümleyle kanıtlayacağım.
+
+**Body 1 (canlı test):** Mesela "He is right" diyebiliyorsun. Ama "Haklı olabilir, ama söyleme şekli yanlıştı" demek istediğinde tıkanıyorsun. Oysa İngilizcesi şu: "He might be right, but the way he said it was wrong." Bu cümlede bilmediğin tek bir kelime yok. Demek ki sorun kelime değil.
+
+**Rehook:** Kelimelerin hepsi sende, ama niye çıkmıyor?
+
+**Body 2 (benzetme):** Peki halay çekmeyi nasıl öğrendin? Kurallarını okuyarak mı, yoksa yeterince gördükten sonra doğal mı geldi? İngilizce de aynı. Sen de İngilizce derin bir sohbetin nasıl yapıldığını yeterince görmedin.
+
+**CTA:** Bu eksiğini kapatabilmen için kaliteli kanalları derledim. Yorumlara KANAL yaz, göndereyim.
+
+> Çekim notu: Body 1'de Türkçe cümleyi ekrana yaz, kısa bir duraksama ver, sonra İngilizcesini göster. Halay sorusundan sonra kısa bir duraksama: izleyici cevabı kafasında versin.
