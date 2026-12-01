@@ -116,13 +116,15 @@ Bu örnekteki gibi kanalları senin için derledim, KANAL yaz göndereyim.
 
 ## 7. Derin sohbet (3. scriptin yeniden çekimi, müzik benzetmesi)
 
-**Ekran yazısı:** Neden İngilizce derin sohbet edemiyorsun?
+**Ekran yazısı:** İngilizce derin sohbet edememe sebebin
 
 **Hook:** İngilizce derin sohbet edemiyorsan, sebebi az kelime bilmen değil. Az konuşman da değil.
 
 **Lock-in:** Bunu sana tek bir cümleyle kanıtlayacağım.
 
-**Body 1 (canlı test):** Mesela "He is right" diyebiliyorsun. Ama "Haklı olabilir, ama söyleme şekli yanlıştı" demek istediğinde tıkanıyorsun. Oysa İngilizcesi şu: "He might be right, but the way he said it was wrong." Bu cümlede bilmediğin tek bir kelime yok. Demek ki sorun kelime değil.
+**Body 1 (canlı test):** [YENİ CANLI TEST — kullanıcı bulacak] Mesela "[basit cümle]" diyebiliyorsun. Ama "[derin Türkçe cümle]" demek istediğinde tıkanıyorsun. Oysa İngilizcesi şu: "[İngilizcesi]". Bu cümlede bilmediğin tek bir kelime yok. Demek ki sorun kelime değil.
+
+> Canlı test adayları: "I agree" → "Haklısın ama ben biraz farklı düşünüyorum" (I see your point, but I see it a bit differently). "I don't know" → "Bunu hiç bu açıdan düşünmemiştim" (I never thought about it that way). "It's good" → "Fikir güzel ama zamanlaması yanlış" (I like the idea, but the timing is off). "It's difficult" → "Kolay değil ama imkânsız da değil" (It's not easy, but it's not impossible either). Ölçüt: kelimeler basit, anlam derin, tanıdık ama akla gelmeyen bir kalıp.
 
 **Rehook:** Kelimelerin hepsi sende, ama niye çıkmıyor?
 
