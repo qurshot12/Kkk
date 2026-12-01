@@ -97,3 +97,19 @@
 **Benzetme tohumları ("görmeden yapamazsın" fikrine uyanlar):** Hiç maç izlememiş biri kuralları bilse de maç yorumu yapamaz. Şarkıyı hiç dinlemeden sadece sözlerini okuyarak söyleyemezsin.
 
 **Kıyas:** Tutan video skip rate %51; 4. video %74,4.
+
+---
+
+## Maruziyet nasıl konuşturur: kafada yankılanma (şarkı)
+
+**Kullanıcının fikri:** İngilizceye maruz kalmak konuşturur, ama sandığın şekilde değil. Bir şarkıyı ilk dinlediğinde pek bir şey ifade etmiyor, dinledikçe anlaşılır oluyor, 10–15 kez dinleyince söyleyebiliyorsun: şarkı kafanda yankılanıyor. O yankılanma olunca dile getirmek kolaylaşıyor. Bülbül gibi değil, iyisiyle kötüsüyle; sonra söyleme/konuşma pratiğiyle akıcılaşıyor. Ama kafada yankılanma şart.
+
+**İskelet önerisi (cümleleri kullanıcı yazacak):**
+1. **Ekran / hook:** Yaşanan başarısızlıkla aç, mekanizmayla değil (5. scriptin dersi). Ör. "Bol bol İngilizce dinliyorsun ama konuşurken aklına gelmiyorsa..."
+2. **Lock-in:** "Maruz kalmak konuşturur, ama sandığın şekilde değil."
+3. **Canlı test (izleyici katılsın):** Herkesin bildiği bir şarkı sözünü tamamlat (ör. "We will, we will..." → "rock you"). Bunu hiç çalışmadın ama ağzından kendiliğinden çıktı.
+4. **Çünkü:** Defalarca duydun, kafanda yankılanıyor. (Kullanıcının şarkı süreci: ilk dinleyiş → 10–15 kez → söyleyebiliyorsun.)
+5. **Bu yüzden:** Konuşmak da aynı: kalıp kafanda yankılanana kadar duyman lazım. Bülbül gibi değil, iyisiyle kötüsüyle; sonra pratikle akıcılaşır.
+6. **CTA:** KANAL (yankılanacak içerik).
+
+**Not:** Şarkı hem benzetme hem canlı test olduğu için ayrı bir benzetmeye gerek yok. Şarkıyı videoda çalma (telif), sadece sözü söyle.
