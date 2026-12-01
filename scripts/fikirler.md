@@ -112,4 +112,6 @@
 5. **Bu yüzden:** Konuşmak da aynı: kalıp kafanda yankılanana kadar duyman lazım. Bülbül gibi değil, iyisiyle kötüsüyle; sonra pratikle akıcılaşır.
 6. **CTA:** KANAL (yankılanacak içerik).
 
+**Karar:** Canlı test şarkı olacak (izleyiciye bilinen bir şarkı sözünü tamamlatmak). Geri kalan bölümler sonra birlikte tasarlanacak.
+
 **Not:** Şarkı hem benzetme hem canlı test olduğu için ayrı bir benzetmeye gerek yok. Şarkıyı videoda çalma (telif), sadece sözü söyle.
