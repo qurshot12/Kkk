@@ -114,7 +114,7 @@ Bu örnekteki gibi kanalları senin için derledim, KANAL yaz göndereyim.
 
 ---
 
-## 7. Derin sohbet (3. scriptin yeniden çekimi, halay benzetmesi)
+## 7. Derin sohbet (3. scriptin yeniden çekimi, müzik benzetmesi)
 
 **Ekran yazısı:** Neden İngilizce derin sohbet edemiyorsun?
 
@@ -126,8 +126,8 @@ Bu örnekteki gibi kanalları senin için derledim, KANAL yaz göndereyim.
 
 **Rehook:** Kelimelerin hepsi sende, ama niye çıkmıyor?
 
-**Body 2 (benzetme):** Peki halay çekmeyi nasıl öğrendin? Kurallarını okuyarak mı, yoksa yeterince gördükten sonra doğal mı geldi? İngilizce de aynı. Sen de İngilizce derin bir sohbetin nasıl yapıldığını yeterince görmedin.
+**Body 2 (benzetme):** Tüm notaları bilmek müzik yapmanı sağlamaz. O notaların şarkılarda nasıl kullanıldığını defalarca duyman, maruz kalman gerekir. İngilizce de aynı. Sen de İngilizce derin bir sohbetin nasıl yapıldığını yeterince görmedin.
 
 **CTA:** Bu eksiğini kapatabilmen için kaliteli kanalları derledim. Yorumlara KANAL yaz, göndereyim.
 
-> Çekim notu: Body 1'de Türkçe cümleyi ekrana yaz, kısa bir duraksama ver, sonra İngilizcesini göster. Halay sorusundan sonra kısa bir duraksama: izleyici cevabı kafasında versin.
+> Çekim notu: Body 1'de Türkçe cümleyi ekrana yaz, kısa bir duraksama ver, sonra İngilizcesini göster.
