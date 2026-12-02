@@ -126,7 +126,7 @@ Bu örnekteki gibi kanalları senin için derledim, KANAL yaz göndereyim.
 
 **Rehook:** Kelimelerin hepsi sende, ama niye çıkmıyor?
 
-**Body 2 (benzetme):** Tüm notaları bilmek müzik yapmanı sağlamaz. O notaların şarkılarda nasıl kullanıldığını defalarca duyman, maruz kalman gerekir. İngilizce de aynı. Sen de İngilizce derin sohbetlere yeterince maruz kalmadın.
+**Body 2 (benzetme):** Tüm notaları bilmek müzik yapmanı sağlamaz. O notaların şarkılarda nasıl kullanıldığını defalarca duyman, maruz kalman gerekir. İngilizce de aynı. Sen de İngilizce derin sohbetlere yeterince maruz kalmadın. Bu yüzden cümleler kafanda canlanmıyor.
 
 **CTA:** Bu eksiğini kapatabilmen için kaliteli kanalları derledim. Yorumlara KANAL yaz, göndereyim.
 
