@@ -122,9 +122,7 @@ Bu örnekteki gibi kanalları senin için derledim, KANAL yaz göndereyim.
 
 **Lock-in:** Bunu sana tek bir cümleyle kanıtlayacağım.
 
-**Body 1 (canlı test):** [YENİ CANLI TEST — kullanıcı bulacak] Mesela "[basit cümle]" diyebiliyorsun. Ama "[derin Türkçe cümle]" demek istediğinde tıkanıyorsun. Oysa İngilizcesi şu: "[İngilizcesi]". Bu cümlede bilmediğin tek bir kelime yok. Demek ki sorun kelime değil.
-
-> Canlı test adayları: "I agree" → "Haklısın ama ben biraz farklı düşünüyorum" (I see your point, but I see it a bit differently). "I don't know" → "Bunu hiç bu açıdan düşünmemiştim" (I never thought about it that way). "It's good" → "Fikir güzel ama zamanlaması yanlış" (I like the idea, but the timing is off). "It's difficult" → "Kolay değil ama imkânsız da değil" (It's not easy, but it's not impossible either). Ölçüt: kelimeler basit, anlam derin, tanıdık ama akla gelmeyen bir kalıp.
+**Body 1 (canlı test):** Mesela "It's important" diyebiliyorsun. Ama "Ona bunun ne kadar önemli olduğunu söyledim" demek istediğinde tıkanıyorsun. Oysa İngilizcesi şu: "I told him how important it was." Bu cümlede bilmediğin tek bir kelime yok. Demek ki sorun kelime değil.
 
 **Rehook:** Kelimelerin hepsi sende, ama niye çıkmıyor?
 
