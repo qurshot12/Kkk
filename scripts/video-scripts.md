@@ -122,7 +122,7 @@ Bu örnekteki gibi kanalları senin için derledim, KANAL yaz göndereyim.
 
 **Lock-in:** Bunu sana tek bir cümleyle kanıtlayacağım.
 
-**Body 1 (canlı test):** Mesela "I know it's difficult" diyebiliyorsun. Ama "Senin için ne kadar zor olduğunu biliyorum" demek istediğinde tıkanıyorsun. Oysa İngilizcesi şu: "I know how hard it is for you." Bu cümlede bilmediğin tek bir kelime yok. Demek ki sorun kelime değil.
+**Body 1 (canlı test):** Mesela "It's important" diyebiliyorsun. Ama "Ona bunun ne kadar önemli olduğunu söyledim" demek istediğinde tıkanıyorsun. Oysa İngilizcesi şu: "I told him how important it was." Bu cümlede bilmediğin tek bir kelime yok. Demek ki sorun kelime değil.
 
 **Rehook:** Kelimelerin hepsi sende, ama niye çıkmıyor?
 
