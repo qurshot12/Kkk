@@ -6,6 +6,7 @@ Tutan bir videonun özü korunur, her yeni videoda bileşenlerden biri ya da iki
 
 | # | Video | Değişen bileşen | Ekran yazısı | Skip rate | Ort. izlenme / düşüş noktası | KANAL yorumu | Başvuru (seviye) | Not |
 |---|---|---|---|---|---|---|---|---|
+| 0 | Orta seviyeden neden çıkamıyorsun | — (ilk satış getiren) | ? | ? | İzlenme orta | ? | İyi başvurular | Hook'ta "orta seviye" kimliği ilk cümlede; canlı test kelime tabanlı ("gripping", "caught me off guard") |
 | 3 | Derin sohbet (yemek) | — (kıyas) | Neden İngilizce derin sohbet edemiyorsun? | %51 | Çok iyi; canlı testte kimse çıkmadı, benzetmede hafif düşüş | ? | Var (A2'ler de) | Kazanan |
 | 4 | Neden tıkanıyorsun (3 taktik) | Konu, format (liste) | İngilizce konuşurken neden tıkanıyorsun? | %74,4 | ? | ? | ? | "Tıkanmak" çok işlenmiş |
 | 5 | Çok konuşmak neden geliştirmiyor | Hook (mekanizma), erken daraltma | Neden çok konuşmak İngilizceni geliştirmiyor? | ? (yüksek) | ~10 bin izlenme | ? | 1 aday | Entelektüel kaldı |
