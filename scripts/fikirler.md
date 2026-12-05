@@ -137,3 +137,15 @@ Her iki durum için ayrı video çekilebilir; hook'lar da bu iki farklı anı s�
 **Açı 2 — risk ve haksız kıyas (CTA KULÜP):** Kafada hata yapma riski yok, ağızda var. Beceriksiz görünme korkusu ve İngilizceyi ana dille kıyaslamak. Çözüm risk alabileceğin güvenli bir yer.
 
 **Açı 3 — yüksek riskli anlar (iş İngilizcesi):** Toplantı ya da mülakatta kafandaki gibi konuşamıyorsan Türkçede bile kitlenirdin; çözüm prova. (6. scriptle örtüşüyor.)
+
+---
+
+## Ortak çerçeve: "Anlıyorum ama konuşamıyorum" + "Kafamdaki gibi konuşamıyorum"
+
+**Kullanıcının tespiti:** İki şikayetin ortak kümesi aynı iki tip insan.
+- **Tip 1 — anladığını sanan:** Kafasında İngilizceyi duymuyor; "anlıyorum" diyor ama aslında kelimelerin bir kısmını yakalayıp tahmin yürütüyor (farkında olmadan kendini kandırıyor). Sorun: yeterince maruz kalmamak. Çözüm: doğru içeriğe maruz kalmak. CTA: KANAL.
+- **Tip 2 — gerçekten anlayan:** Kafasında İngilizceyi duyuyor ama duyduğu gibi dökemiyor. Sorun psikolojik: performans kaygısı, beceriksiz görünme korkusu, ana dille haksız kıyas. Çözüm: risk alabileceği güvenli bir yer. CTA: KULÜP.
+
+**Teşhis videosu fikri:** "Anlıyorum ama konuşamıyorum diyorsan iki tipten birisin." İzleyiciye basit bir test: duyduğun bir cümleyi kelime kelime tekrar edebiliyor musun? Edemiyorsan tip 1, ediyorsan ama konuşurken çıkmıyorsa tip 2. Yorumlara "1" ya da "2" yazdırılabilir.
+
+**Ton notu:** Videoda "yalan atıyorsun" yerine yumuşak bir dil: "sandığın kadar anlamıyor olabilirsin".
