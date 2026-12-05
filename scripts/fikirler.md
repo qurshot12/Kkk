@@ -115,3 +115,17 @@
 **Karar:** Canlı test şarkı olacak (izleyiciye bilinen bir şarkı sözünü tamamlatmak). Geri kalan bölümler sonra birlikte tasarlanacak.
 
 **Not:** Şarkı hem benzetme hem canlı test olduğu için ayrı bir benzetmeye gerek yok. Şarkıyı videoda çalma (telif), sadece sözü söyle.
+
+---
+
+## Neden İngilizce konuşman kafandaki gibi olmuyor?
+
+**Hook (kullanıcının):** Neden İngilizce konuşman kafandaki gibi olmuyor? (Müşteri cümlesine dayanıyor: "Kafamda iyi konuşuyorum ama ağzımı açınca konuşamıyorum.")
+
+**Açı 1 — maruz kalma (önerilen, CTA KANAL):** Kafanda konuşan aslında Türkçe. Anlam kafanda hazır, ama o anlamın İngilizce kalıbını yeterince duymadığın için kafanda yankılanmıyor; ağzını açınca Türkçeden çevirmeye çalışıyorsun ve basit cümleye düşüyorsun.
+- Canlı test önerisi: "I miss you" diyebiliyorsun, ama "Seni ne kadar özlediğimi bilmiyorsun" demek istediğinde... → "You don't know how much I miss you."
+- İskelet: hook → canlı test → "kafanda konuşan Türkçe" tespiti → maruz kalma / yankılanma → CTA KANAL.
+
+**Açı 2 — risk ve haksız kıyas (CTA KULÜP):** Kafada hata yapma riski yok, ağızda var. Beceriksiz görünme korkusu ve İngilizceyi ana dille kıyaslamak. Çözüm risk alabileceğin güvenli bir yer.
+
+**Açı 3 — yüksek riskli anlar (iş İngilizcesi):** Toplantı ya da mülakatta kafandaki gibi konuşamıyorsan Türkçede bile kitlenirdin; çözüm prova. (6. scriptle örtüşüyor.)
