@@ -122,6 +122,14 @@
 
 **Hook (kullanıcının):** Neden İngilizce konuşman kafandaki gibi olmuyor? (Müşteri cümlesine dayanıyor: "Kafamda iyi konuşuyorum ama ağzımı açınca konuşamıyorum.")
 
+**Kullanıcının ayrımı (iki ayrı durum, iki ayrı video):**
+- Kafasında İngilizceyi duyuyor ama duyduğu gibi dökemiyorsa → sebep açı 2 (risk, özgüven).
+- Kafasında İngilizcesini hiç duyamıyorsa (İngilizcesi gelmiyorsa) → sebep ve çözüm açı 1 (maruz kalma).
+Her iki durum için ayrı video çekilebilir; hook'lar da bu iki farklı anı söylemeli.
+- Açı 2 videosu için hook yönü: "Kafanda İngilizce cümle hazır ama ağzından çıkmıyorsa..." (CTA KULÜP)
+- Açı 1 videosu için hook yönü: "Konuşurken kafanda hep Türkçe mi kuruyorsun?" (CTA KANAL)
+- Alternatif: tek bir "teşhis" videosu ("Kafandaki gibi konuşamamanın iki sebebi var, sen hangisisin?"); izleyici yorumlarda 1 mi 2 mi yazar.
+
 **Açı 1 — maruz kalma (önerilen, CTA KANAL):** Kafanda konuşan aslında Türkçe. Anlam kafanda hazır, ama o anlamın İngilizce kalıbını yeterince duymadığın için kafanda yankılanmıyor; ağzını açınca Türkçeden çevirmeye çalışıyorsun ve basit cümleye düşüyorsun.
 - Canlı test önerisi: "I miss you" diyebiliyorsun, ama "Seni ne kadar özlediğimi bilmiyorsun" demek istediğinde... → "You don't know how much I miss you."
 - İskelet: hook → canlı test → "kafanda konuşan Türkçe" tespiti → maruz kalma / yankılanma → CTA KANAL.
