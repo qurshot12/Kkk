@@ -149,3 +149,13 @@ Her iki durum için ayrı video çekilebilir; hook'lar da bu iki farklı anı s�
 **Teşhis videosu fikri:** "Anlıyorum ama konuşamıyorum diyorsan iki tipten birisin." İzleyiciye basit bir test: duyduğun bir cümleyi kelime kelime tekrar edebiliyor musun? Edemiyorsan tip 1, ediyorsan ama konuşurken çıkmıyorsa tip 2. Yorumlara "1" ya da "2" yazdırılabilir.
 
 **Ton notu:** Videoda "yalan atıyorsun" yerine yumuşak bir dil: "sandığın kadar anlamıyor olabilirsin".
+
+---
+
+## Teşhis quiz'i (karar notları)
+
+- **Huni:** Videonun CTA'sı olacak (anahtar kelime henüz seçilmedi, ör. TEST). Sonuç sayfasında kişiye özel ders teklifi.
+- **Sonuç tipleri:** Tip 1 maruz kalma eksiği, Tip 2 performans kaygısı, Tip 3 iş senaryolarına hazırlıksız (ideal müşteri).
+- **Sorular:** Kullanıcı kendi teşhis işaretlerinden söyleyecek, birlikte yazılacak.
+- **Tasarım:** Kullanıcı "yap" dediğinde, marka renklerine uygun yapılacak (Claude Design'daki tasarım sistemi ya da kullanıcının verdiği renkler).
+- **Taslak:** tools/konusma-teshisi.html (yayınlanmadı; sorular ve tasarım netleşince güncellenecek).
