@@ -1,0 +1,277 @@
+<title>Konuşma Teşhisi</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one calm column like a clinic intake form; one question per card, a result "report" at the end. */
+:root {
+  --bg: #f3f5f7;
+  --surface: #ffffff;
+  --ink: #18212c;
+  --muted: #5d6874;
+  --line: #d9dee4;
+  --accent: #2f5fd0;
+  --accent-ink: #ffffff;
+  --accent-soft: #e2e9fb;
+  --t1: #b5651d;
+  --t1-soft: #f6e8da;
+  --t2: #7a3fb0;
+  --t2-soft: #eee3f7;
+  --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-body: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #111720; --surface: #19212c; --ink: #ecf0f4; --muted: #9ba7b3; --line: #2b3542;
+    --accent: #7c9ef0; --accent-ink: #0d1422; --accent-soft: #1f2b45;
+    --t1: #e39a59; --t1-soft: #3a2817; --t2: #b88ae4; --t2-soft: #2d2140;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #111720; --surface: #19212c; --ink: #ecf0f4; --muted: #9ba7b3; --line: #2b3542;
+  --accent: #7c9ef0; --accent-ink: #0d1422; --accent-soft: #1f2b45;
+  --t1: #e39a59; --t1-soft: #3a2817; --t2: #b88ae4; --t2-soft: #2d2140;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  background: var(--bg); color: var(--ink); font-family: var(--font-body); font-size: 16px; line-height: 1.55;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 48px;
+}
+.wrap { max-width: 620px; margin: 0 auto; display: grid; gap: 22px; }
+h1, h2, h3 { font-family: var(--font-display); margin: 0; text-wrap: balance; letter-spacing: -0.01em; }
+h1 { font-size: clamp(2rem, 7vw, 2.7rem); line-height: 1.05; }
+h2 { font-size: clamp(1.5rem, 5vw, 1.9rem); line-height: 1.15; }
+h3 { font-size: 1.15rem; }
+p { margin: 0; }
+.muted { color: var(--muted); }
+.eyebrow { font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+button, a.btn { font: inherit; cursor: pointer; }
+button:focus-visible, a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 22px; display: grid; gap: 16px; }
+.btn { display: inline-flex; align-items: center; justify-content: center; padding: 12px 20px; border-radius: 12px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); font-weight: 600; text-decoration: none; }
+.btn.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.btn.ghost { background: none; border: none; color: var(--muted); padding: 8px 0; }
+.actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.progress { height: 6px; border-radius: 99px; background: var(--line); overflow: hidden; }
+.progress span { display: block; height: 100%; background: var(--accent); transition: width .25s; }
+.count { font-family: var(--font-mono); font-size: 0.8rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.q { font-family: var(--font-display); font-size: clamp(1.25rem, 4.5vw, 1.5rem); font-weight: 600; line-height: 1.25; }
+.options { display: grid; gap: 10px; }
+.opt { text-align: left; padding: 14px 16px; border-radius: 12px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); line-height: 1.4; }
+.opt:hover { border-color: var(--accent); background: var(--accent-soft); }
+.how { display: grid; gap: 8px; color: var(--muted); font-size: 0.94rem; }
+.result-head { border-radius: 16px; padding: 22px; display: grid; gap: 10px; }
+.result-head.t1 { background: var(--t1-soft); }
+.result-head.t2 { background: var(--t2-soft); }
+.result-head.mix { background: var(--accent-soft); }
+.tag { font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; }
+.t1 .tag { color: var(--t1); } .t2 .tag { color: var(--t2); } .mix .tag { color: var(--accent); }
+.meter { display: grid; gap: 8px; }
+.bar { display: grid; grid-template-columns: 7.5rem 1fr 2.5rem; gap: 10px; align-items: center; font-size: 0.88rem; }
+.bar .track { height: 10px; border-radius: 99px; background: var(--line); overflow: hidden; }
+.bar .fill1 { height: 100%; background: var(--t1); }
+.bar .fill2 { height: 100%; background: var(--t2); }
+.bar b { font-family: var(--font-mono); font-weight: 500; font-variant-numeric: tabular-nums; text-align: right; }
+ol.steps { margin: 0; padding-left: 1.2rem; display: grid; gap: 8px; }
+.offer { border: 2px solid var(--accent); }
+footer { color: var(--muted); font-size: 0.82rem; }
+</style>
+
+<div class="wrap" id="app"></div>
+
+<script>
+// ---- Settings: the owner fills these in. Empty = fall back to "write me on Instagram". ----
+const LINKS = {
+  lesson: "",      // birebir ders başvuru formu (https://...)
+  instagram: ""    // Instagram profil linki (https://instagram.com/...)
+};
+
+// Each answer adds points to t1 (exposure: you don't hear English in your head) and/or t2 (performance anxiety).
+const QUESTIONS = [
+  { q: "Bir İngilizce podcast'i ya da diziyi altyazısız izlerken ne oluyor?", a: [
+    { t: "Genel olarak ne olduğunu anlıyorum ama ayrıntıları kaçırıyorum.", t1: 2 },
+    { t: "Neredeyse kelime kelime anlıyorum.", t2: 2 },
+    { t: "Altyazısız epey zorlanıyorum.", t1: 3 } ] },
+  { q: "Az önce duyduğun bir İngilizce cümleyi kelimesi kelimesine tekrar edebilir misin?", a: [
+    { t: "Hayır, sadece ne demek istediğini anlatabilirim.", t1: 3 },
+    { t: "Genelde evet.", t2: 2 },
+    { t: "Kısaysa evet, uzunsa hayır.", t1: 1, t2: 1 } ] },
+  { q: "Konuşurken kafanda ne oluyor?", a: [
+    { t: "Cümleyi Türkçe kurup çevirmeye çalışıyorum.", t1: 3 },
+    { t: "İngilizce cümle kafamda hazır ama ağzımdan çıkarken bozuluyor.", t2: 3 },
+    { t: "Bir anda kafam boşalıyor.", t1: 1, t2: 2 } ] },
+  { q: "Yalnızken (yolda, duşta) kendi kendine İngilizce konuşunca nasıl?", a: [
+    { t: "Gayet akıcı, keşke hep böyle olsa.", t2: 3 },
+    { t: "Yalnızken de zorlanıyorum.", t1: 3 },
+    { t: "Biraz daha iyi ama yine takılıyorum.", t1: 1, t2: 1 } ] },
+  { q: "Biri seni dinlerken seni en çok ne geriyor?", a: [
+    { t: "Hata yapacağım ya da komik duracağım diye.", t2: 3 },
+    { t: "Doğru kelimeyi bulamayacağım diye.", t1: 2 },
+    { t: "Pek gerilmiyorum.", t1: 1 } ] },
+  { q: "Konuşurken bir hata yaptığını fark edince ne yapıyorsun?", a: [
+    { t: "Cümleyi kısa kesip susuyorum.", t2: 3 },
+    { t: "Düzeltip devam ediyorum.", t1: 1 },
+    { t: "Bir daha o kalıbı denemiyorum.", t2: 2 } ] },
+  { q: "İşin ya da ilgi alanın hakkında ne sıklıkla İngilizce içerik izliyorsun?", a: [
+    { t: "Neredeyse hiç.", t1: 3 },
+    { t: "Ara sıra, genelde dizi ve film.", t1: 2 },
+    { t: "Düzenli olarak.", t2: 1 } ] },
+  { q: "İngilizce konuşurken kendini Türkçedeki halinle kıyaslıyor musun?", a: [
+    { t: "Evet, İngilizcede kendimi beceriksiz hissediyorum.", t2: 3 },
+    { t: "Bazen.", t2: 1 },
+    { t: "Pek değil.", t1: 1 } ] }
+];
+
+const RESULTS = {
+  t1: {
+    cls: "t1", tag: "Tip 1", title: "Kafanda İngilizce henüz yankılanmıyor",
+    body: "Anlıyorum dediğin anların bir kısmında aslında kelimelerin bir bölümünü yakalayıp gerisini tahmin ediyor olabilirsin. Konuşurken de Türkçe kurup çevirmeye çalışıyorsun. Sebep yetenek ya da cesaret değil: konuşmak istediğin konulara yeterince maruz kalmamışsın. Kalıplar kafanda yankılanmadığı için ağzına da gelmiyor.",
+    steps: [
+      "Dizi ve filmin yanına, kendi işin ya da ilgi alanınla ilgili senaryosuz içerikler ekle (podcast, röportaj).",
+      "Arka planda açık bırakma, alıcı gözle izle: beğendiğin kalıbı not al.",
+      "Not aldığın kalıpla kendi örnek cümleni kur. Kalıp kafanda yankılanmaya başlayınca konuşurken de gelir."
+    ],
+    offer: "Birebir derslerde senin işine ve ilgi alanına göre hangi içeriklere maruz kalman gerektiğini birlikte belirliyoruz, ve o kalıpları konuşmaya taşıyoruz."
+  },
+  t2: {
+    cls: "t2", tag: "Tip 2", title: "İngilizcen kafanda hazır, ama sahneye çıkınca kitleniyorsun",
+    body: "Kafanda İngilizceyi duyuyorsun, yalnızken gayet iyi konuşuyorsun. Ama biri dinlerken cümle ağzından çıkmıyor. Bu bir bilgi eksiği değil, performans kaygısı: kafanda hata yapmanın riski yok, karşında biri olunca var. Bir de kendini Türkçedeki halinle kıyaslıyorsun, ki bu haksız bir kıyas.",
+    steps: [
+      "Mükemmel cümleyi bekleme. İyi ya da kötü, bir şekilde söyle; çoğu zaman yeterli.",
+      "Risk alabileceğin güvenli bir ortam bul: seni yargılamayan, hatanı düzelten biri.",
+      "Önemli anlardan (toplantı, mülakat) önce ne söyleyeceğini ana hatlarıyla belirleyip prova yap."
+    ],
+    offer: "Birebir derslerde derin sorulara cevap verirken güvenli bir ortamda risk alıyorsun. Kafandaki İngilizceyi adım adım ağzına taşıyoruz."
+  },
+  mix: {
+    cls: "mix", tag: "Karma", title: "Biraz ikisi birden",
+    body: "Bazı konularda İngilizce kafanda yankılanmıyor, bazı anlarda da cümle hazır olsa bile kitleniyorsun. Bu çok yaygın: maruz kalmak ve risk almak birbirini besliyor. Biri eksik kalınca öbürü de zorlaşıyor.",
+    steps: [
+      "Konuşmak istediğin konularda senaryosuz içerikleri alıcı gözle izle ve kalıpları not al.",
+      "Not aldığın kalıpları güvenli bir ortamda, hata yapmayı göze alarak kullan.",
+      "Önemli anlardan önce ana hatlarıyla prova yap."
+    ],
+    offer: "Birebir derslerde hem senin konuna göre kalıpları birlikte seçiyoruz, hem de onları güvenli bir ortamda konuşmaya taşıyoruz."
+  }
+};
+
+const state = { screen: "start", i: 0, t1: 0, t2: 0, answers: [] };
+
+function esc(s) { return String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
+function maxScore(key) { return QUESTIONS.reduce((sum, q) => sum + Math.max(...q.a.map(a => a[key] || 0)), 0); }
+function resultKey() {
+  const p1 = state.t1 / maxScore("t1"), p2 = state.t2 / maxScore("t2");
+  if (p1 - p2 > 0.15) return "t1";
+  if (p2 - p1 > 0.15) return "t2";
+  return "mix";
+}
+
+function startView() {
+  return `
+    <header style="display:grid;gap:12px">
+      <div class="eyebrow">2 dakikalık test</div>
+      <h1>Konuşma Teşhisi</h1>
+      <p class="muted">"Anlıyorum ama konuşamıyorum" ya da "kafamda iyi konuşuyorum ama ağzımı açınca olmuyor" diyorsan, bunun iki farklı sebebi olabilir. 8 soruyla hangisinin sende baskın olduğunu bul.</p>
+    </header>
+    <section class="card">
+      <div class="how">
+        <p><b style="color:var(--ink)">Tip 1:</b> İngilizce kafanda henüz yankılanmıyor.</p>
+        <p><b style="color:var(--ink)">Tip 2:</b> İngilizce kafanda hazır ama karşında biri olunca kitleniyorsun.</p>
+        <p>Her soruda sana en yakın cevabı seç. Doğru ya da yanlış cevap yok.</p>
+      </div>
+      <div class="actions"><button class="btn primary" type="button" data-act="start">Teste başla</button></div>
+    </section>`;
+}
+
+function questionView() {
+  const q = QUESTIONS[state.i];
+  const pct = Math.round((state.i / QUESTIONS.length) * 100);
+  return `
+    <div style="display:grid;gap:10px">
+      <div class="actions" style="justify-content:space-between">
+        <span class="count">Soru ${state.i + 1}/${QUESTIONS.length}</span>
+        ${state.i > 0 ? `<button class="btn ghost" type="button" data-act="back">← Önceki soru</button>` : ""}
+      </div>
+      <div class="progress" aria-hidden="true"><span style="width:${pct}%"></span></div>
+    </div>
+    <section class="card">
+      <p class="q">${esc(q.q)}</p>
+      <div class="options">${q.a.map((a, k) => `<button class="opt" type="button" data-opt="${k}">${esc(a.t)}</button>`).join("")}</div>
+    </section>`;
+}
+
+function contactBlock() {
+  if (LINKS.lesson) return `<a class="btn primary" href="${esc(LINKS.lesson)}" target="_blank" rel="noopener">Birebir ders için başvur</a>`;
+  const ig = LINKS.instagram ? `<a href="${esc(LINKS.instagram)}" target="_blank" rel="noopener">Instagram'dan</a>` : "Instagram'dan";
+  return `<p>Birebir ders için ${ig} bana <b>DERS</b> yaz, sana dönüş yapayım.</p>`;
+}
+
+function resultView() {
+  const key = resultKey();
+  const r = RESULTS[key];
+  const p1 = Math.round(state.t1 / maxScore("t1") * 100), p2 = Math.round(state.t2 / maxScore("t2") * 100);
+  return `
+    <section class="result-head ${r.cls}">
+      <span class="tag">Sonucun · ${r.tag}</span>
+      <h2>${esc(r.title)}</h2>
+      <p>${esc(r.body)}</p>
+    </section>
+    <section class="card">
+      <h3>Cevaplarına göre</h3>
+      <div class="meter">
+        <div class="bar"><span>Maruz kalma eksiği</span><div class="track"><div class="fill1" style="width:${p1}%"></div></div><b>%${p1}</b></div>
+        <div class="bar"><span>Performans kaygısı</span><div class="track"><div class="fill2" style="width:${p2}%"></div></div><b>%${p2}</b></div>
+      </div>
+    </section>
+    <section class="card">
+      <h3>Şimdi ne yapmalısın?</h3>
+      <ol class="steps">${r.steps.map(s => `<li>${esc(s)}</li>`).join("")}</ol>
+    </section>
+    <section class="card offer">
+      <h3>Birlikte çalışalım</h3>
+      <p>${esc(r.offer)}</p>
+      <div class="actions">${contactBlock()}</div>
+    </section>
+    <div class="actions"><button class="btn ghost" type="button" data-act="restart">Testi yeniden çöz</button></div>
+    <footer>Bu test bir eğitim aracıdır, kesin bir ölçüm değildir. Sonucun cevaplarına göre hangi eğilimin baskın olduğunu gösterir.</footer>`;
+}
+
+function render() {
+  const app = document.getElementById("app");
+  app.innerHTML = state.screen === "start" ? startView() : state.screen === "q" ? questionView() : resultView();
+  window.scrollTo({ top: 0 });
+}
+
+function recompute() {
+  state.t1 = 0; state.t2 = 0;
+  state.answers.forEach((k, qi) => { const a = QUESTIONS[qi].a[k]; state.t1 += a.t1 || 0; state.t2 += a.t2 || 0; });
+}
+
+document.getElementById("app").addEventListener("click", e => {
+  const opt = e.target.closest("[data-opt]");
+  if (opt) {
+    state.answers[state.i] = Number(opt.dataset.opt);
+    state.answers.length = state.i + 1;
+    recompute();
+    if (state.i < QUESTIONS.length - 1) { state.i += 1; } else { state.screen = "result"; }
+    render(); return;
+  }
+  const act = e.target.closest("[data-act]");
+  if (!act) return;
+  const a = act.dataset.act;
+  if (a === "start") { state.screen = "q"; state.i = 0; state.answers = []; recompute(); }
+  else if (a === "back") { state.i = Math.max(0, state.i - 1); state.answers.length = state.i; recompute(); }
+  else if (a === "restart") { state.screen = "start"; state.i = 0; state.answers = []; recompute(); }
+  render();
+});
+
+function boot(saved) { if (saved && saved.screen) Object.assign(state, saved); render(); }
+window.claude?.hot?.snapshot?.(() => ({ ...state }));
+window.claude?.hot?.ready ? window.claude.hot.ready(boot) : boot(window.claude?.hot?.data ?? {});
+</script>
