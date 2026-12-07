@@ -23,6 +23,7 @@ Kullanıcı Türk B1 ve B2 İngilizce öğrencileri için Instagram'da kısa vid
 
 ## Script yazarken
 - Her script çalışmasında `references/kallaway/ozet.md` dosyasındaki kurallara uy. Ayrıntı gerekirse aynı klasördeki PDF'lere bak.
+- CTA, lead magnet ve satış tarafında `references/kallaway/lead-machine-ozet.md` dosyasındaki 10 ilkeyi de göz önünde bulundur.
 - Hikaye akışında "ama / bu yüzden" (South Park) bağlantılarını kullan.
 - Bitmiş scriptleri `scripts/video-scripts.md` dosyasına ekle.
 
