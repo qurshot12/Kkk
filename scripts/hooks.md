@@ -16,3 +16,9 @@
 - 16 yıldır İngilizce konuşuyorum ve önemli bir toplantıdan önce hâlâ prova yapıyorum.
 - İngilizce konuşurken tıkanıyorsan sorun İngilizcende olmayabilir.
 - Neden İngilizce konuşman kafandaki gibi olmuyor?
+
+## Satış görüşmelerinden (en güçlü acı)
+
+- Kelimeler kafanda var ama konuşurken birleştiremiyorsan...
+- Kelimeleri biliyorsun, peki neden cümle kuramıyorsun?
+- Kafandaki kelimeleri neden cümleye çeviremiyorsun?

@@ -12,6 +12,7 @@ Kullanıcı Türk B1 ve B2 İngilizce öğrencileri için Instagram'da kısa vid
 2. **Konuşurken risk almak:** Kullanıcıya göre bir beceri geliştirmenin önündeki en büyük engel bu, çoğu insanın asıl sorunu. Çoğu kişi yeterince risk almıyor. Batırmayı kabul edip içselleştirdiği kalıpları konuşmada kullanmalı. Bu şekilde o cümleleri kurabilen birine dönüşür. (Kulüp ve birebir ders bu aşamaya hizmet ediyor.)
 
 ## Müşterilerin kendi cümleleriyle şikayetleri (hook ve acı noktası için kullan)
+- **EN GÜÇLÜ ACI (satış görüşmelerinden, kritik):** "Kafamda kelimeler var ama birleştiremiyorum." Satış görüşmelerinde en yaygın şikayet bu; alıcıların can damarına en çok bu ve "derin sohbet edebilme arzusu" basıyor. İçerik bu iki damar üzerinden yürünmeli: "Kelimeler kafanda var ama konuşurken birleştiremiyorsun" teması.
 - "Kısa cümlelerle konuşabiliyorum ama uzun cümle kuramıyorum."
 - "Kafamda iyi konuşuyorum ama ağzımı açınca konuşamıyorum."
 - "Toplantı, seminer ve mülakatlar için yeterli değilim."
