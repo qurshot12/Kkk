@@ -154,11 +154,36 @@ Her iki durum için ayrı video çekilebilir; hook'lar da bu iki farklı anı s�
 
 ## Teşhis quiz'i (karar notları)
 
-- **Huni:** Videonun CTA'sı olacak (anahtar kelime henüz seçilmedi, ör. TEST). Sonuç sayfasında kişiye özel ders teklifi.
-- **Sonuç tipleri:** Tip 1 maruz kalma eksiği, Tip 2 performans kaygısı, Tip 3 iş senaryolarına hazırlıksız (ideal müşteri).
-- **Sorular:** Kullanıcı kendi teşhis işaretlerinden söyleyecek, birlikte yazılacak.
+- **Huni:** Videonun CTA'sı olacak (anahtar kelime henüz seçilmedi, ör. TEST). Bütün sonuçların teklifi birebir ders (kulüp reklamı yok).
 - **Tasarım:** Kullanıcı "yap" dediğinde, marka renklerine uygun yapılacak (Claude Design'daki tasarım sistemi ya da kullanıcının verdiği renkler).
-- **Taslak:** tools/konusma-teshisi.html (yayınlanmadı; sorular ve tasarım netleşince güncellenecek).
+- **Taslak:** tools/konusma-teshisi.html (eski 2 tipli taslak; bu yapıyla baştan kurulacak).
+
+**Teşhisler (kullanıcının tespitleri):**
+- **A. Maruz kalma eksiği:** Konuşmak istediğinde kafasında İngilizce duyamıyor, Türkçeden çevirmek zorunda kalıyor, bu yüzden çok donup takılıyor.
+- **B. Pratik eksiği:** Kafasındaki İngilizce iyi ama konuşması ona göre baya kötü; ya da rahat hissettiği biriyle iyi. Performans kaygısı da bunun içinde: kaygının çözümü de pratik, refleks gelişince özgüven gelir.
+- **C. Kendini kademeli zorlamama:** Sürekli konuşuyor ve dinliyor, günlük hayatta iç içe ama ilerleyemiyor. Hep konfor alanından bir tık zor dinleme ve konuşma yapmalı. Özellikle Amerika ve İngiltere'de yaşayan yetişkinler: yakın yerli arkadaş edinmedikleri için derin sohbete girmiyorlar.
+- **D. İş senaryosuna hazırlıksız:** Prova yapmış mı? Hangi senaryoda ne söyleyeceğini biliyor mu? Risk alıp deniyor mu? Düzenli öğrenip deniyor mu? "Hepsine evet deseydi yapabiliyor olurdu, çünkü yolculuk bu şekilde."
+- **Ek etiket, sahne korkusu:** "X kişileriyle rahatım ama Amerikalıya denk gelince donuyorum." Belli birinin karşısında donmak ayrı problem (ne kadar iyi gitar çalarsan çal, sahne korkusu ayrı).
+
+**Soru taslağı:**
+Bölüm 1, alışkanlık (teşhisi doğrular, sonuçtaki tavsiyeyi kişiselleştirir):
+1. Günde ne sıklıkla İngilizce dinliyorsun?
+2. Ne dinliyorsun?
+3. Altyazıyı kapatınca ne oluyor? ("Ne kadar anlıyorsun" yerine; okuma ile dinleme farkını gösterir, tip A kendini anladığını sanabiliyor.)
+4. Gittikçe daha karmaşık içerikler mi tüketiyorsun, hep aynı şeyleri mi? (aynı → C)
+5. Kendi ilgi ve profesyonel alanına yönelik içerik tüketiyor musun? (hayır → A)
+6. Ne sıklıkla konuşuyorsun? (az → B)
+
+Bölüm 2, belirti (asıl teşhis):
+7. Konuşmak istediğinde kafanda ne oluyor? (Türkçe kurup çeviriyorum → A / cümle kafamda hazır ama ağzımdan aynı çıkmıyor → B / rahat konuşuyorum ama hep aynı basit kalıplar → C)
+8. Anlatmak istediğinin ne kadarını anlatabiliyorsun?
+9. Rahat hissettiğin biriyle konuşurken nasılsın? (orada da zorlanıyorum → A / orada iyiyim → B / belirli kişilerin karşısında donuyorum → sahne korkusu)
+10. Konuşurken zamanla daha çok risk alıp daha zor şeyler hakkında konuşuyor musun, yoksa hep aynı kısa cevaplarla rutin mi devam ediyor? (rutin → C)
+
+Bölüm 3, iş merdiveni (sadece işinde İngilizce gerekenlere; ilk "hayır" teşhis):
+11. Önemli görüşmeden önce prova yapıyor musun? 12. Hangi senaryoda ne söyleyeceğini biliyor musun? 13. Risk alıp deniyor musun? 14. Düzenli öğrenip deniyor musun?
+
+**Sonuç sayfası:** kişinin kendi cümlesi ("bu benim") + tek somut sonraki adım + birebir ders teklifi. Sahne korkusu varsa ek not.
 
 ---
 
@@ -175,4 +200,4 @@ Her iki durum için ayrı video çekilebilir; hook'lar da bu iki farklı anı s�
 8. (Opsiyonel; hook pratiğe zaten "yanlış değil" dediği için büyük ihtimalle gereksiz) Pratik: yankılanma yetmez; şarkıyı güzel söylemek için pratik lazım, konuşmak da öyle, ama önce yankılanma.
 9. CTA: KANAL.
 
-**DM teklif mesajı (karar):** Konuşma pratiğini asıl DM'deki teklif mesajında öv ve derse bağla. Çerçeve: kanallar cümlelerin kafanda yankılanmasını sağlar; güzel söylemek için de söyleme/konuşma pratiği lazım, onu kulüpte ve birebir derste yapıyoruz. Video tek CTA (KANAL) ile kalır.
+**DM teklif mesajı (karar):** Konuşma pratiğini asıl DM'deki teklif mesajında öv ve derse bağla. Çerçeve: kanallar cümlelerin kafanda yankılanmasını sağlar; güzel söylemek için de söyleme/konuşma pratiği lazım, onu birebir derste yapıyoruz. (Kulüp reklamı bırakıldı.) Video tek CTA (KANAL) ile kalır.
