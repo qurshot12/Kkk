@@ -165,8 +165,8 @@ Her iki durum için ayrı video çekilebilir; hook'lar da bu iki farklı anı s�
 ## Derin sohbet: canlı test + şarkı (sıradaki video, CTA: KANAL)
 
 **İskelet:**
-1. Ekran yazısı (karar bekliyor): "Şarkı sözlerini biliyorsun ama neden İngilizce derin sohbet edemiyorsun?" / "Kelimeler kafanda, neden İngilizce derin sohbet edemiyorsun?"
-2. Sesli hook (kullanıcı yazacak): "İngilizce derin sohbet edemiyorsan..." korunabilir; ikinci kısım yeni olmalı, en güçlü acıyı ("kelimeler kafanda ama birleştiremiyorsun") kullanabilir.
+1. Ekran yazısı (kullanıcının seçimi): "İngilizce: Kafamda kelimeler var ama birleştiremiyorum" (müşterinin kendi cümlesi, birinci tekil şahıs).
+2. Sesli hook (kullanıcının seçimi): "İngilizce konuşurken aklına kelimeler geliyor ama birleştiremiyorsun." (İkinci cümle olarak "sebebi ... değil" ters köşesi eklenebilir.) Derin sohbet teması videonun ilerleyen kısmında (sonuç cümlesinde) gelir: huni.
 3. Lock-in: "Bunu sana tek bir cümleyle kanıtlayacağım."
 4. Canlı test (karar bekliyor, 7. videodaki tekrar edilmeyecek): "Ne kadar uzun sürdüğüne inanamıyorum" (I can't believe how long it took) / "Neden gitmek istediğini anlıyorum" (I can see why you want to leave) / "Ne kadar çok çalıştığını biliyorum" (I know how hard you work).
 5. Rehook + şarkı: "Ama şunu tamamlayabilirsin: 'We will, we will...'" (duraklama).
