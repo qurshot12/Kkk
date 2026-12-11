@@ -154,7 +154,7 @@ Bu örnekteki gibi kanalları senin için derledim, KANAL yaz göndereyim.
 
 **Rehook (şarkı):** Ama şunun devamını hemen söyleyebilirsin: "We will, we will..." *(duraklama)* "...rock you."
 
-**Body 2:** Bunu hiç çalışmadın. Ama ağzından kendiliğinden çıktı. Çünkü onlarca kez duydun. "The way he said it" gibi cümleleri ise hiç bu kadar duymadın. O yüzden kafanda cümle halinde canlanmıyor.
+**Body 2:** Bunu hiç çalışmadın. Ama kafanda canlandı. Çünkü onlarca kez duydun. "The way he said it" gibi cümleleri ise hiç bu kadar duymadın. O yüzden kafanda cümle halinde canlanmıyor.
 
 **CTA:** Bu eksiğini kapatabilmen için kaliteli kanallar derledim. Yorumlara KANAL yaz, göndereyim.
 
