@@ -156,7 +156,7 @@ Her iki durum için ayrı video çekilebilir; hook'lar da bu iki farklı anı s�
 
 - **Huni:** Videonun CTA'sı olacak (anahtar kelime henüz seçilmedi, ör. TEST). Bütün sonuçların teklifi birebir ders (kulüp reklamı yok).
 - **Tasarım:** Kullanıcı "yap" dediğinde, marka renklerine uygun yapılacak (Claude Design'daki tasarım sistemi ya da kullanıcının verdiği renkler).
-- **Yayında:** tools/konusma-teshisi.html → https://claude.ai/artifact/L2XEfMYRaUMKX623skgnfi (sonuç metinleri taslak, kullanıcı düzenleyecek; kanal listesi eklenecek). Marka kiti: .claude/skills/englishwithkursat-brand.
+- **Yayında:** tools/konusma-teshisi.html → https://claude.ai/artifact/L2XEfMYRaUMKX623skgnfi (sonuç metinleri taslak, kullanıcı düzenleyecek). Marka kiti: .claude/skills/englishwithkursat-brand.
 
 **Teşhisler (kullanıcının tespitleri):**
 - **A. Maruz kalma eksiği:** Konuşmak istediğinde kafasında İngilizce duyamıyor, Türkçeden çevirmek zorunda kalıyor, bu yüzden çok donup takılıyor.
@@ -185,7 +185,7 @@ Bölüm 3, iş merdiveni (sadece işinde İngilizce gerekenlere; ilk "hayır" te
 
 **Sonuç sayfası:** kişinin kendi cümlesi ("bu benim") + tek somut sonraki adım + birebir ders teklifi. Sahne korkusu varsa ek not.
 - **Format (kullanıcının kararı):** 12axes siyasi quiz'i gibi kişinin İngilizcesine ayna tutan bir quiz. Sonuç tek tip değil, eksenlerde bir profil olacak; ana teşhis en zayıf eksen.
-- **A tipinin sonucu:** Önce ücretsiz kanal listesi, hemen arkasından birebir ders teklifi (kişi kanalı alıp kendi kendine gitmesin; amaç müşteri).
+- **A tipinin sonucu (güncel karar):** Quiz'de kanal listesi verilmez. Ücretsiz bir şey verilince "önce bunu bir deneyeyim" mantığı oluşuyor ve derse ilgi azalıyor. Teklif metni (kullanıcının): "Derste öğrencilerime uygun içerikler ve kanallar buluyorum ama tek başına yetmiyor, bu yüzden pratik yapıp konuşmaya döküyoruz. Arabaya benzin doldursan da gaza basmazsan gitmez."
 - **E-posta yok** (kullanıcının kararı). Quiz'de e-posta istenmez, MailerLite bağlantısı yok.
 - **Tek buton:** Ücretsiz ve ders butonları alt alta olursa herkes ücretsize basar. Ücretsiz değer butonla değil sayfanın içinde verilir; sayfadaki tek buton ders.
 - **Profil isimleri (kullanıcının seçimi):** Maruz kalma eksiği → Altyazıcı · Konuşma pratiği eksiği → İçinden Konuşan · Kendini zorlama eksiği → Konfor Kaptanı · İş hazırlığı eksiği → Provasız Sahneye Çıkan · Rozet → Sahne Korkusu · Hepsi iyi → Son Düzlükte.

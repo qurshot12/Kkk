@@ -127,7 +127,7 @@ const PROFILES = {
   mirror:"Konuşmak istediğinde kafanda İngilizce duymuyorsun. Türkçe kurup çevirmeye çalışıyorsun, bu yüzden donup takılıyorsun.",
   why:"Konuşmak istediğin konulara yeterince maruz kalmadın. Kafanda yankılanmayan bir cümle ağzından çıkmaz.",
   step:"İlk adımın maruz kalmak. Bu kanalları altyazısız izle, beğendiğin kalıbı not al ve kendi örnek cümleni kur.",
-  offer:["Kanallar cümlelerin kafanda yankılanmasını sağlar. Ama onları konuşmada kullanmak için ","pratik lazım","."]},
+  offer:["Derste öğrencilerime uygun içerikler ve kanallar buluyorum ama tek başına yetmiyor, bu yüzden pratik yapıp konuşmaya döküyoruz. ","Arabaya benzin doldursan da gaza basmazsan gitmez.",""]},
  P:{name:"İçinden Konuşan",
   mirror:"Kafandaki İngilizce iyi, ama ağzından çıkan ona göre çok geride.",
   why:"Ya çok az konuştun ya da hata yapmaktan çekiniyorsun. İkisinin çözümü de aynı: refleks gelişince özgüven de gelir.",
@@ -281,7 +281,6 @@ function result(){
   <h3>Neden?</h3><p>${esc(why)}</p>
   ${steps}
   ${r.stage?`<h3>Sahne korkusu</h3><p>${esc(STAGE)}</p>`:""}
-  ${chans?`<h3>Senin için kanallar</h3>${chans}`:""}
   <div class="cta">
    <div class="who">@englishwithkursat</div>
    <p class="big">${esc(p.offer[0])}<span class="hl">${esc(p.offer[1])}</span>${esc(p.offer[2])}</p>
