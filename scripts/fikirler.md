@@ -190,7 +190,7 @@ Bölüm 3, iş merdiveni (sadece işinde İngilizce gerekenlere; ilk "hayır" te
 - **Tek buton:** Ücretsiz ve ders butonları alt alta olursa herkes ücretsize basar. Ücretsiz değer butonla değil sayfanın içinde verilir; sayfadaki tek buton ders.
 - **Profil isimleri (kullanıcının seçimi):** Maruz kalma eksiği → Altyazıcı · Konuşma pratiği eksiği → İçinden Konuşan · Kendini zorlama eksiği → Konfor Kaptanı · İş hazırlığı eksiği → Provasız Sahneye Çıkan · Rozet → Sahne Korkusu · Hepsi iyi → Son Düzlükte.
 - **Seviye (A2) sorusu yok.**
-- **Buton:** Ders başvuru formuna gider.
+- **Buton:** Ders başvuru formuna gider: https://forms.gle/AUxHbCJY2nWgtTdF7?utm_source=quiz (utm ile quizden gelen başvurular ayrılır).
 - **Renkler:** Kullanıcının Claude Design'daki tasarım sistemi.
 - **8. soru:** Yüzde değil, somut seçenekler (ör. "Çoğunu anlatamıyorum, vazgeçiyorum" / "Anlatıyorum ama basitleştirerek, istediğim gibi değil" / "Neredeyse istediğim gibi").
 
