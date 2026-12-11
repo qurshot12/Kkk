@@ -139,10 +139,10 @@ const PROFILES = {
   step:"Bu hafta bir sohbette alışkın olduğun kısa cevapla yetinme. Hiç konuşmadığın bir konuyu aç.",
   offer:["Seni bilerek ","konfor alanının bir tık dışına"," çıkaran biriyle çalışmak bu duvarı en hızlı aşar."]},
  I:{name:"Provasız Sahneye Çıkan",
-  mirror:"Günlük hayatta idare ediyorsun, ama toplantıda, mülakatta, pazarlıkta İngilizcen yetersiz kalıyor.",
+  mirror:"Günlük hayatta idare ediyorsun, ama toplantıda, mülakatta, sunum yaparken İngilizcen yetersiz kalıyor.",
   why:"",
   step:"Bir sonraki önemli görüşmen için ne söyleyeceğini ana hatlarıyla yaz ve sesli prova yap.",
-  offer:["Birebir derste ","senin gerçek iş senaryolarını"," birlikte hazırlıyor ve prova ediyoruz."]},
+  offer:["Birebir derste senin ","gerçek iş hayatında tıkandığın noktaları"," birlikte çalışıyoruz."]},
  OK:{name:"Son Düzlükte",
   mirror:"Dinliyorsun, konuşuyorsun, kendini zorluyorsun. Temelin sağlam.",
   why:"Kalan şey cilalamak: daha doğal, daha derin, daha senin gibi konuşmak.",
@@ -150,7 +150,7 @@ const PROFILES = {
   offer:["Son düzlükte ","birebir çalışmak"," en hızlı farkı yaratır."]}
 };
 const LWHY = {
- l1:"Önemli görüşmelerden önce prova yapmıyorsun. Yüksek riskli anlarda insan Türkçede bile kitlenir; İngilizce daha az refleks olduğu için daha çok kitlenir.",
+ l1:"Önemli görüşmelerden önce prova yapmıyorsun. Yüksek riskli anlarda insan Türkçede bile kitlenir; İngilizce refleksin daha zayıf olduğu için daha çok kitlenir.",
  l2:"Prova yapıyorsun, ama hangi senaryoda ne söyleyeceğin net değil. Neyi prova edeceğini bilmeden prova işe yaramaz.",
  l3:"Ne söyleyeceğini biliyorsun, ama görüşmede risk almıyorsun; güvenli kısa cümlelere sığınıyorsun.",
  l4:"Deniyorsun ama düzenli değil. Kalıplar yerleşmeden bir sonraki görüşme geliyor."
@@ -188,7 +188,7 @@ function intro(){
  app.innerHTML = `<section class="band dark" style="min-height:100svh"><div class="wrap">
   ${prof()}
   <h1>İngilizce konuşman neden <span class="pname">kafandaki gibi</span> olmuyor?</h1>
-  <p class="lede">Birkaç soruda İngilizcene ayna tutalım. Sonunda 4 eksenli profilini ve senin için ilk adımı göreceksin.</p>
+  <p class="lede">Birkaç soruda İngilizcene ayna tutalım. Sonunda 4 eksenli profilini ve nerede takıldığını göreceksin.</p>
   <button class="btn y" id="go">Teste başla</button>
   <p class="meta">Yaklaşık 2 dakika. Kayıt yok, e-posta yok.</p>
  </div></section>`;
@@ -278,8 +278,7 @@ function result(){
   <h3>Neden?</h3><p>${esc(why)}</p>
   ${steps}
   ${r.stage?`<h3>Sahne korkusu</h3><p>${esc(STAGE)}</p>`:""}
-  <h3>Senin için ilk adım</h3><p>${esc(r.key==="I"?LSTEP[r.miss]:p.step)}</p>
-  ${chans}
+  ${chans?`<h3>Senin için kanallar</h3>${chans}`:""}
   <div class="cta">
    <div class="who">@englishwithkursat</div>
    <p class="big">${esc(p.offer[0])}<span class="hl">${esc(p.offer[1])}</span>${esc(p.offer[2])}</p>
