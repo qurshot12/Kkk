@@ -150,9 +150,9 @@ Bu örnekteki gibi kanalları senin için derledim, KANAL yaz göndereyim.
 
 **Lock-in:** Bunu sana tek bir cümleyle kanıtlayacağım.
 
-**Body 1 (canlı test):** Mesela "He is right" diyebiliyorsun. Ama "Haklı olabilir, ama söyleme şekli yanlıştı" demek istediğinde tıkanıyorsun. Oysa İngilizcesi şu: "He might be right, but the way he said it was wrong." Bu cümlede bilmediğin tek bir kelime yok. Kelimeler var ama bir araya gelmiyor.
+**Body 1 (canlı test):** Mesela "He is right" diyebiliyorsun. Ama "Haklı olabilir, ama söyleme şekli yanlıştı" demek istediğinde tıkanıyorsun. Oysa İngilizcesi şu: "He might be right, but the way he said it was wrong." Bu cümlede bilmediğin tek bir kelime yok. Bunu biliyorsun ama bir araya gelmiyor.
 
-**Rehook (şarkı):** Ama bunun devamını hemen söyleyebilirsin: "We will, we will..." *(duraklama)* "...rock you."
+**Rehook (şarkı):** Ama şunun devamını hemen söyleyebilirsin: "We will, we will..." *(duraklama)* "...rock you."
 
 **Body 2:** Çünkü onlarca kez duydun, bu yüzden söylemesi de eforsuz geliyor. Derin sohbet cümlelerine yeterince maruz kalmadın, bu yüzden kafanda cümle halinde canlanmıyor.
 
