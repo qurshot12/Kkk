@@ -188,7 +188,7 @@ Bölüm 3, iş merdiveni (sadece işinde İngilizce gerekenlere; ilk "hayır" te
 - **A tipinin sonucu (güncel karar):** Quiz'de kanal listesi verilmez. Ücretsiz bir şey verilince "önce bunu bir deneyeyim" mantığı oluşuyor ve derse ilgi azalıyor. Teklif metni (kullanıcının): "Derste öğrencilerime uygun içerikler ve kanallar buluyorum ama tek başına yetmiyor, bu yüzden pratik yapıp konuşmaya döküyoruz. Arabaya benzin doldursan da gaza basmazsan gitmez."
 - **E-posta yok** (kullanıcının kararı). Quiz'de e-posta istenmez, MailerLite bağlantısı yok.
 - **Tek buton:** Ücretsiz ve ders butonları alt alta olursa herkes ücretsize basar. Ücretsiz değer butonla değil sayfanın içinde verilir; sayfadaki tek buton ders.
-- **Profil isimleri (kullanıcının seçimi):** Maruz kalma eksiği → Altyazıcı · Konuşma pratiği eksiği → İçinden Konuşan · Kendini zorlama eksiği → Konfor Kaptanı · İş hazırlığı eksiği → Provasız Sahneye Çıkan · Rozet → Sahne Korkusu · Hepsi iyi → Son Düzlükte.
+- **Profil isimleri (kullanıcının seçimi):** Maruz kalma eksiği → Altyazıcı · Konuşma pratiği eksiği → İçinden Konuşan · Kendini zorlama eksiği → Konfor Kaptanı · İş hazırlığı eksiği → Provasız Sahneye Çıkan · Rozet → Sahne Korkusu · Hepsi iyi → Son Düzlükte · Maruz kalma düşük + altyazı da yardımcı olmuyor → Yolun Başında (teklif Altyazıcı ile aynı; Altyazıcı ileride daha spesifik düzenlenecek).
 - **Seviye (A2) sorusu yok.**
 - **Buton:** Ders başvuru formuna gider: https://forms.gle/AUxHbCJY2nWgtTdF7?utm_source=quiz (utm ile quizden gelen başvurular ayrılır).
 - **Renkler:** Kullanıcının Claude Design'daki tasarım sistemi.

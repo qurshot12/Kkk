@@ -149,6 +149,8 @@ const PROFILES = {
   step:"Şu an en çok, seni bir üst seviyeye çeken sohbetlere ihtiyacın var.",
   offer:["Son düzlükte ","birebir çalışmak"," en hızlı farkı yaratır."]}
 };
+PROFILES.M0 = {...PROFILES.M, name:"Yolun Başında",
+  mirror:"İngilizce dinlediğinde altyazıyla bile anlamakta zorlanıyorsun."};
 const LWHY = {
  l1:"Önemli görüşmelerden önce prova yapmıyorsun. Yüksek riskli anlarda insan Türkçede bile kitlenir; İngilizce refleksin daha zayıf olduğu için daha çok kitlenir.",
  l2:"Prova yapıyorsun, ama hangi senaryoda ne söyleyeceğin net değil. Neyi prova edeceğini bilmeden prova işe yaramaz.",
@@ -259,7 +261,8 @@ function score(){
  const order=["M","P","I","Z"].filter(a=>a in pct);
  let low=order.find(a=>pct[a]<50);
  if (!low){ low=order[0]; for (const a of order) if (pct[a]<pct[low]) low=a; }
- const key = pct[low]>=70 ? "OK" : low;
+ let key = pct[low]>=70 ? "OK" : low;
+ if (key==="M" && S.a.q3===0) key="M0";
  return {pct,stage,miss,key,low};
 }
 
