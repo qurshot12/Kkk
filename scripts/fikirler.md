@@ -184,6 +184,9 @@ Bölüm 3, iş merdiveni (sadece işinde İngilizce gerekenlere; ilk "hayır" te
 11. Önemli görüşmeden önce prova yapıyor musun? 12. Hangi senaryoda ne söyleyeceğini biliyor musun? 13. Risk alıp deniyor musun? 14. Düzenli öğrenip deniyor musun?
 
 **Sonuç sayfası:** kişinin kendi cümlesi ("bu benim") + tek somut sonraki adım + birebir ders teklifi. Sahne korkusu varsa ek not.
+- **Format (kullanıcının kararı):** 12axes siyasi quiz'i gibi kişinin İngilizcesine ayna tutan bir quiz. Sonuç tek tip değil, eksenlerde bir profil olacak; ana teşhis en zayıf eksen.
+- **A tipinin sonucu:** Önce ücretsiz kanal listesi, hemen arkasından birebir ders teklifi (kişi kanalı alıp kendi kendine gitmesin; amaç müşteri).
+- **8. soru:** Yüzde değil, somut seçenekler (ör. "Çoğunu anlatamıyorum, vazgeçiyorum" / "Anlatıyorum ama basitleştirerek, istediğim gibi değil" / "Neredeyse istediğim gibi").
 
 ---
 
