@@ -112,8 +112,8 @@ const Q = [
   ["Orada da zorlanıyorum",{M:0}],["Orada iyiyim, ama başka ortamlarda kitleniyorum",{P:0}],["Genelde iyiyim, ama belirli kişilerin karşısında donuyorum",{P:2,stage:1}],["Her ortamda aşağı yukarı aynıyım",{P:3}]]},
  {id:"q10", t:"Konuşurken zamanla daha çok risk alıp daha zor şeyler hakkında konuşuyor musun, yoksa hep aynı kısa cevaplarla rutin mi devam ediyor?", o:[
   ["Hep aynı kısa cevaplar, rutin",{Z:0}],["Bazen deniyorum",{Z:1.5}],["Evet, bilerek kendimi zorluyorum",{Z:3}]]},
- {id:"gate", t:"İşinde İngilizce konuşman gerekiyor mu? (toplantı, mülakat, müşteri, pazarlık)", o:[
-  ["Evet",{}],["Hayır, şimdilik değil",{}]]}
+ {id:"gate", t:"İş hayatında İngilizce konuşurken zorlanıyor musun? (toplantı, mülakat, sunum, müşteri)", o:[
+  ["Evet, yetersiz kaldığım oluyor",{}],["Hayır, işte rahatım",{}],["İşimde İngilizce gerekmiyor",{}]]}
 ];
 const LADDER = [
  {id:"l1", k:"Prova", t:"Önemli bir görüşmeden önce prova yapıyor musun?"},
@@ -253,7 +253,7 @@ function score(){
  if (S.a.gate===0){
   let passed=0; for (const l of LADDER){ if (S.a[l.id]===0) passed++; else { miss=l.id; break; } }
   pct.I=passed*25;
- }
+ } else if (S.a.gate===1) pct.I=100;
  const order=["I","M","P","Z"].filter(a=>a in pct);
  let low=order[0]; for (const a of order) if (pct[a]<pct[low]) low=a;
  const key = pct[low]>=70 ? "OK" : low;
