@@ -156,7 +156,7 @@ Her iki durum için ayrı video çekilebilir; hook'lar da bu iki farklı anı s�
 
 - **Huni:** Videonun CTA'sı olacak (anahtar kelime henüz seçilmedi, ör. TEST). Bütün sonuçların teklifi birebir ders (kulüp reklamı yok).
 - **Tasarım:** Kullanıcı "yap" dediğinde, marka renklerine uygun yapılacak (Claude Design'daki tasarım sistemi ya da kullanıcının verdiği renkler).
-- **Taslak:** tools/konusma-teshisi.html (eski 2 tipli taslak; bu yapıyla baştan kurulacak).
+- **Yayında:** tools/konusma-teshisi.html → https://claude.ai/artifact/L2XEfMYRaUMKX623skgnfi (sonuç metinleri taslak, kullanıcı düzenleyecek; kanal listesi eklenecek). Marka kiti: .claude/skills/englishwithkursat-brand.
 
 **Teşhisler (kullanıcının tespitleri):**
 - **A. Maruz kalma eksiği:** Konuşmak istediğinde kafasında İngilizce duyamıyor, Türkçeden çevirmek zorunda kalıyor, bu yüzden çok donup takılıyor.
