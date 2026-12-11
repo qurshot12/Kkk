@@ -1,3 +1,4 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <title>İngilizce profil testi</title>
 <meta name="claude:search" content="Türkçe bir İngilizce konuşma teşhis testi. Kişi alışkanlıkları, konuşurken yaşadıkları ve iş durumları hakkında kısa sorular cevaplıyor; sonunda dört eksenli bir İngilizce profili ve profil adı görüyor. Kişilik ve siyasi eksen testlerine benzeyen, beyaz zeminli, sarı vurgulu sade bir quiz.">
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -35,6 +36,9 @@ p{margin:0 0 14px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 28px;border-radius:16px;border:0;font:700 17px Poppins,sans-serif;cursor:pointer;text-decoration:none}
 .btn.y{background:var(--y);color:var(--ink)}
 .btn.d{background:var(--ink);color:var(--y);width:100%}
+.btn:disabled{opacity:.35;cursor:default}
+.hint{color:var(--mute);font-size:14px;margin:-12px 0 18px}
+.next{margin-top:18px}
 .btn:focus-visible,.opt:focus-visible,.link:focus-visible{outline:3px solid var(--y);outline-offset:3px}
 .meta{font-size:14px;color:var(--dmute);margin-top:14px}
 .bar{height:6px;background:var(--track);border-radius:9px;overflow:hidden;margin:0 0 26px}
@@ -90,7 +94,7 @@ const AX = {M:"Maruz kalma", P:"Konuşma pratiği", Z:"Kendini zorlama", I:"İş
 const Q = [
  {id:"q1", t:"Günde ne sıklıkla İngilizce dinliyorsun?", o:[
   ["Neredeyse hiç",{M:0}],["Haftada birkaç kez",{M:1}],["Her gün biraz, 30 dakikadan az",{M:2}],["Her gün 1 saatten fazla",{M:3}]]},
- {id:"q2", t:"Ne dinliyorsun?", o:[
+ {id:"q2", multi:true, t:"Ne dinliyorsun?", o:[
   ["Çoğunlukla müzik",{M:0}],["Dizi ve film",{M:2}],["Podcast, YouTube, röportaj",{M:3}],["Günlük hayatım ya da işim zaten İngilizce",{M:2}]]},
  {id:"q3", t:"Altyazıyı kapatınca ne oluyor?", o:[
   ["Altyazıyla anlıyorum, kapatınca kopuyorum",{M:0}],["Konuyu yakalıyorum, ayrıntıyı kaçırıyorum",{M:1.5}],["Neredeyse fark etmiyor",{M:3}]]},
@@ -170,7 +174,7 @@ const prof = ()=>`<div class="prof"><img src="${AVATAR}" alt="Kürşat"><div><b>
 
 function seq(){
  const s = Q.slice();
- if (S.a.gate===0){ for (const l of LADDER){ s.push(l); if (S.a[l.id]!==0) break; } }
+ if (S.a.gate===0) s.push(...LADDER);
  return s;
 }
 
@@ -194,6 +198,7 @@ function intro(){
 function question(){
  const s = seq(), q = s[S.i];
  const ladder = q.id[0]==="l";
+ const sel = q.multi && Array.isArray(S.a[q.id]) ? S.a[q.id] : [];
  const li = LADDER.findIndex(l=>l.id===q.id);
  const total = Q.length + (S.a.gate===0 ? LADDER.length : 0);
  const label = ladder ? `İş sorusu ${li+1}/4` : `Soru ${S.i+1}/${Q.length}`;
@@ -201,10 +206,27 @@ function question(){
   <div class="bar" role="progressbar" aria-label="İlerleme" aria-valuemin="0" aria-valuemax="${total}" aria-valuenow="${S.i}"><i style="width:${Math.round(S.i/total*100)}%"></i></div>
   <p class="lab">${label}</p>
   <h2>${esc(q.t)}</h2>
-  <div class="opts">${q.o.map((o,k)=>`<button class="opt${S.a[q.id]===k?" on":""}" data-k="${k}">${esc(o[0])}</button>`).join("")}</div>
+  ${q.multi?'<p class="hint">Birden fazla seçebilirsin.</p>':''}
+  <div class="opts">${q.o.map((o,k)=>{const on=q.multi?sel.includes(k):S.a[q.id]===k;return `<button class="opt${on?" on":""}" data-k="${k}"${q.multi?` aria-pressed="${on}"`:""}>${esc(o[0])}</button>`;}).join("")}</div>
+  ${q.multi?`<button class="btn d next" id="next"${sel.length?"":" disabled"}>Devam</button>`:""}
   <div class="nav">${S.i>0?'<button class="link" id="back">← Geri</button>':'<span></span>'}<span class="lab" style="margin:0">@englishwithkursat</span></div>
  </div></section>`;
- app.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{
+ const advance=()=>{
+  const n = seq();
+  if (S.i+1 < n.length){ S.i++; } else { S.screen="res"; }
+  render(); window.scrollTo(0,0);
+ };
+ if (q.multi){
+  const nx=document.getElementById("next");
+  app.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{
+   const k=+b.dataset.k, cur=Array.isArray(S.a[q.id])?S.a[q.id].slice():[];
+   const at=cur.indexOf(k); if(at>=0) cur.splice(at,1); else cur.push(k);
+   S.a[q.id]=cur;
+   const on=cur.includes(k); b.classList.toggle("on",on); b.setAttribute("aria-pressed",on);
+   nx.disabled=!cur.length;
+  });
+  nx.onclick=()=>{ if(Array.isArray(S.a[q.id])&&S.a[q.id].length) advance(); };
+ } else app.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{
   S.a[q.id]=+b.dataset.k;
   app.querySelectorAll(".opt").forEach(x=>x.classList.toggle("on",x===b));
   setTimeout(()=>{
@@ -220,7 +242,9 @@ function score(){
  const sum={M:0,P:0,Z:0}, n={M:0,P:0,Z:0}; let stage=false;
  for (const q of Q){
   const k=S.a[q.id]; if (k==null) continue;
-  const w=q.o[k][1];
+  const ks=[].concat(k); if (!ks.length) continue;
+  const w={};
+  for (const j of ks){ const o=q.o[j][1]; for (const ax in o){ if(ax==="stage"){w.stage=1;continue;} w[ax]=Math.max(w[ax]??0,o[ax]); } }
   for (const ax in sum) if (ax in w){ sum[ax]+=w[ax]; n[ax]+=3; }
   if (w.stage) stage=true;
  }
@@ -271,3 +295,5 @@ function result(){
 window.claude?.hot?.ready ? window.claude.hot.ready(boot) : boot(window.claude?.hot?.data ?? {});
 }
 </script>
+
+</body></html>
