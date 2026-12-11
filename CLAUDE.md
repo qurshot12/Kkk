@@ -5,6 +5,11 @@ Kullanıcı Türk B1 ve B2 İngilizce öğrencileri için Instagram'da kısa vid
 ## İdeal müşteri
 İşi için İngilizce şart olan profesyoneller. Kullanıcı bu kesimi tercih ediyor çünkü hepsi derdini anlatacak kadar İngilizce biliyor, paraya acımıyor ve daha az ders iptali yapıyor. Şimdilik iş İngilizcesi dersi upsell olarak sunuluyor; ileride bir iş İngilizcesi rehberi (ürün) düşünülüyor.
 
+## Fiyat ve iptal kararları
+- Hedef önce tam doluluk (fully booked), kolay satılan mevcut fiyattan; fiyat artışı sonra.
+- Paket süresi (son kullanma) yok: alıcıya "hayır" dedirtiyor, nakit akışını kesmek istemiyor.
+- İptal: iş insanları esnekliğe çok önem veriyor. 24 saat kuralı abartı; düşünülen kural yaklaşık 4 saat. Şimdilik iptalde ders yanmıyor, kullanıcı boşalan saatte içerik üretiyor ya da dinleniyor. Esneklik teklifte bir avantaj olarak sunulabilir.
+
 ## Kullanıcının öğretim yöntemi (scriptlerin ana fikri)
 **Ana fikir (kullanıcının cümlesi):** "Konuşmak istediğin konuya yeterince maruz kalmadıysan tıkanırsın."
 
