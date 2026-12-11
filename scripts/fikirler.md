@@ -211,3 +211,12 @@ Bölüm 3, iş merdiveni (sadece işinde İngilizce gerekenlere; ilk "hayır" te
 9. CTA: KANAL.
 
 **DM teklif mesajı (karar):** Konuşma pratiğini asıl DM'deki teklif mesajında öv ve derse bağla. Çerçeve: kanallar cümlelerin kafanda yankılanmasını sağlar; güzel söylemek için de söyleme/konuşma pratiği lazım, onu birebir derste yapıyoruz. (Kulüp reklamı bırakıldı.) Video tek CTA (KANAL) ile kalır.
+
+---
+
+## Esnek paket teklifi (SONRA TASARLANACAK, karar değil)
+
+Kullanıcının tespiti: esneklik şu an bedavaya gidiyor, satılmalı. Hormozi pitch'i sonra birlikte tasarlanacak.
+- Taslak fikir: Standart paket (10.800 TL, 4 saat iptal kuralı) + daha pahalı Esnek paket (son dakika erteleme; olası ekler: görüşme öncesi acil prova, WhatsApp'tan hızlı destek, kişinin iş senaryolarından içerik).
+- Açık sorular: hangi ekleri kapasite olarak verebilir, esnek paketin fiyatı, garanti olacak mı, paketin adı.
+- Not: Standart paket tamamen esnek kalırsa esnek paketin farkı olmaz.
