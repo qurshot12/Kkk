@@ -99,15 +99,15 @@ const Q = [
  {id:"q3", t:"Altyazıyı kapatınca ne oluyor?", o:[
   ["Altyazı da çok yardımcı olmuyor",{M:0}],["Altyazıyla anlıyorum, kapatınca kopuyorum",{M:0.75}],["Konuyu yakalıyorum, ayrıntıyı kaçırıyorum",{M:1.5}],["Neredeyse fark etmiyor",{M:3}]]},
  {id:"q4", t:"Gittikçe daha karmaşık içerikler mi tüketiyorsun, yoksa hep aynı şeyleri mi?", o:[
-  ["Hep aynı tarz şeyler",{Z:0}],["Ara sıra daha zorlarını deniyorum",{Z:1.5}],["Bilerek gittikçe zorlaştırıyorum",{Z:3}]]},
+  ["İçerik tüketmiyorum",{M:0,Z:0}],["Hep aynı tarz şeyler",{Z:0}],["Ara sıra daha zorlarını deniyorum",{Z:1.5}],["Bilerek gittikçe zorlaştırıyorum",{Z:3}]]},
  {id:"q5", t:"Kendi ilgi ve profesyonel alanına yönelik içerik tüketiyor musun?", o:[
   ["Hayır",{M:0}],["Bazen",{M:1.5}],["Evet, düzenli olarak",{M:3}]]},
  {id:"q6", t:"Ne sıklıkla İngilizce konuşuyorsun?", o:[
-  ["Neredeyse hiç",{P:0}],["Ayda birkaç kez",{P:1}],["Haftada birkaç kez",{P:2}],["Her gün",{P:3}]]},
+  ["Hiç pratik yapmıyorum",{P:0}],["Neredeyse hiç",{P:0.5}],["Ayda birkaç kez",{P:1}],["Haftada birkaç kez",{P:2}],["Her gün",{P:3}]]},
  {id:"q7", t:"İngilizce konuşmak istediğinde kafanda ne oluyor?", o:[
-  ["Türkçe kuruyorum, çevirmeye çalışırken donuyorum",{M:0}],["Cümle kafamda hazır ama ağzımdan aynı çıkmıyor",{M:3,P:0}],["Rahat konuşuyorum ama hep aynı basit kalıplarla",{M:2,P:3,Z:0}],["Genelde istediğim gibi çıkıyor",{M:3,P:3,Z:3}]]},
+  ["Aklıma hiçbir şey gelmiyor",{M:0}],["Türkçe kuruyorum, çevirmeye çalışırken donuyorum",{M:0}],["Kelimeler aklıma geliyor ama birleştiremiyorum",{M:1}],["Cümle kafamda hazır ama ağzımdan aynı çıkmıyor",{M:3,P:0}],["Rahat konuşuyorum ama hep aynı basit kalıplarla",{M:2,P:3,Z:0}],["Genelde istediğim gibi çıkıyor",{M:3,P:3,Z:3}]]},
  {id:"q8", t:"Anlatmak istediğinin ne kadarını anlatabiliyorsun?", o:[
-  ["Çoğunu anlatamıyorum, vazgeçiyorum",{P:0}],["Anlatıyorum ama basitleştirerek, istediğim gibi değil",{P:1.5,Z:1}],["Neredeyse istediğim gibi",{P:3,Z:3}]]},
+  ["Çoğunu anlatamıyorum, vazgeçiyorum",{P:0}],["Anlatıyorum ama basitleştirerek, istediğim gibi değil",{P:1.5,Z:1}],["Kendimi ifade etme sıkıntısı çekmiyorum ama Türkçedeki mizahım, özgüvenim ve doğallığım yok",{M:2,P:2,Z:1.5}],["Neredeyse istediğim gibi",{P:3,Z:3}]]},
  {id:"q9", t:"Rahat hissettiğin biriyle konuşurken nasılsın?", o:[
   ["Orada da zorlanıyorum",{M:0}],["Orada iyiyim, ama başka ortamlarda kitleniyorum",{P:0}],["Genelde iyiyim, ama belirli kişilerin karşısında donuyorum",{P:2,stage:1}],["Her ortamda aşağı yukarı aynıyım",{P:3}]]},
  {id:"q10", t:"Konuşurken zamanla daha çok risk alıp daha zor şeyler hakkında konuşuyor musun, yoksa hep aynı kısa cevaplarla rutin mi devam ediyor?", o:[
