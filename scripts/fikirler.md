@@ -168,7 +168,7 @@ Her iki durum için ayrı video çekilebilir; hook'lar da bu iki farklı anı s�
 1. Ekran yazısı (kullanıcının seçimi): "İngilizce: Kafamda kelimeler var ama birleştiremiyorum" (müşterinin kendi cümlesi, birinci tekil şahıs).
 2. Sesli hook (kullanıcının seçimi): "İngilizce konuşurken aklına kelimeler geliyor ama birleştiremiyorsun. Bu yüzden daha çok konuşma pratiği yapman gerektiğini düşünüyorsun. Bu yanlış değil, ama asıl sorun başka." (İlk satış getiren 0. videonun kalıbı; pratiği küçümsemeden ters köşe yapıyor.) Derin sohbet teması videonun ilerleyen kısmında (sonuç cümlesinde) gelir: huni.
 3. Lock-in: "Bunu sana tek bir cümleyle kanıtlayacağım."
-4. Canlı test (karar bekliyor, 7. videodaki tekrar edilmeyecek): "Ne kadar uzun sürdüğüne inanamıyorum" (I can't believe how long it took) / "Neden gitmek istediğini anlıyorum" (I can see why you want to leave) / "Ne kadar çok çalıştığını biliyorum" (I know how hard you work).
+4. Canlı test (kullanıcının kararı): tutan 3. videonunki tekrar kullanılacak: "He is right" diyebiliyorsun, ama "Haklı olabilir, ama söyleme şekli yanlıştı" demek istediğinde... → "He might be right, but the way he said it was wrong." (Gerekçe: izleyicilerin çoğu hatırlamaz; hook ve şarkı kısmı farklı olduğu için video yine yeni.)
 5. Rehook + şarkı: "Ama şunu tamamlayabilirsin: 'We will, we will...'" (duraklama).
 6. Sebep (kullanıcı yazacak): hiç çalışmadın ama ağzından çıktı, çünkü defalarca duydun.
 7. Sonuç (kullanıcı yazacak): derin sohbet cümlelerine yeterince maruz kalmadın, bu yüzden kafanda canlanmıyor.
