@@ -166,13 +166,13 @@ Her iki durum için ayrı video çekilebilir; hook'lar da bu iki farklı anı s�
 
 **İskelet:**
 1. Ekran yazısı (kullanıcının seçimi): "İngilizce: Kafamda kelimeler var ama birleştiremiyorum" (müşterinin kendi cümlesi, birinci tekil şahıs).
-2. Sesli hook (kullanıcının seçimi): "İngilizce konuşurken aklına kelimeler geliyor ama birleştiremiyorsun." (İkinci cümle olarak "sebebi ... değil" ters köşesi eklenebilir.) Derin sohbet teması videonun ilerleyen kısmında (sonuç cümlesinde) gelir: huni.
+2. Sesli hook (kullanıcının seçimi): "İngilizce konuşurken aklına kelimeler geliyor ama birleştiremiyorsun. Bu yüzden daha çok konuşma pratiği yapman gerektiğini düşünüyorsun. Bu yanlış değil, ama asıl sorun başka." (İlk satış getiren 0. videonun kalıbı; pratiği küçümsemeden ters köşe yapıyor.) Derin sohbet teması videonun ilerleyen kısmında (sonuç cümlesinde) gelir: huni.
 3. Lock-in: "Bunu sana tek bir cümleyle kanıtlayacağım."
 4. Canlı test (karar bekliyor, 7. videodaki tekrar edilmeyecek): "Ne kadar uzun sürdüğüne inanamıyorum" (I can't believe how long it took) / "Neden gitmek istediğini anlıyorum" (I can see why you want to leave) / "Ne kadar çok çalıştığını biliyorum" (I know how hard you work).
 5. Rehook + şarkı: "Ama şunu tamamlayabilirsin: 'We will, we will...'" (duraklama).
 6. Sebep (kullanıcı yazacak): hiç çalışmadın ama ağzından çıktı, çünkü defalarca duydun.
 7. Sonuç (kullanıcı yazacak): derin sohbet cümlelerine yeterince maruz kalmadın, bu yüzden kafanda canlanmıyor.
-8. (Opsiyonel, tek cümle) Pratik: yankılanma yetmez; şarkıyı güzel söylemek için pratik lazım, konuşmak da öyle, ama önce yankılanma.
+8. (Opsiyonel; hook pratiğe zaten "yanlış değil" dediği için büyük ihtimalle gereksiz) Pratik: yankılanma yetmez; şarkıyı güzel söylemek için pratik lazım, konuşmak da öyle, ama önce yankılanma.
 9. CTA: KANAL.
 
 **DM teklif mesajı (karar):** Konuşma pratiğini asıl DM'deki teklif mesajında öv ve derse bağla. Çerçeve: kanallar cümlelerin kafanda yankılanmasını sağlar; güzel söylemek için de söyleme/konuşma pratiği lazım, onu kulüpte ve birebir derste yapıyoruz. Video tek CTA (KANAL) ile kalır.
