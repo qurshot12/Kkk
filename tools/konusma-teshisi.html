@@ -254,8 +254,11 @@ function score(){
   let passed=0; for (const l of LADDER){ if (S.a[l.id]===0) passed++; else { miss=l.id; break; } }
   pct.I=passed*25;
  } else if (S.a.gate===1) pct.I=100;
- const order=["I","M","P","Z"].filter(a=>a in pct);
- let low=order[0]; for (const a of order) if (pct[a]<pct[low]) low=a;
+ // Yolculuk sırası: önce maruz kalma, sonra pratik, sonra iş, sonra kendini zorlama.
+ // %50'nin altındaki ilk eksen profili belirler; yoksa en düşük eksen (%70 altıysa).
+ const order=["M","P","I","Z"].filter(a=>a in pct);
+ let low=order.find(a=>pct[a]<50);
+ if (!low){ low=order[0]; for (const a of order) if (pct[a]<pct[low]) low=a; }
  const key = pct[low]>=70 ? "OK" : low;
  return {pct,stage,miss,key,low};
 }
