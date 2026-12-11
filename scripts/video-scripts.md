@@ -139,3 +139,23 @@ Bu örnekteki gibi kanalları senin için derledim, KANAL yaz göndereyim.
 > Kullanıcının hatırladığı haliyle kaydedildi. İzlenme orta düzeydeydi (ne iyi ne kötü), ama iyi ders başvuruları getirdi; muhtemelen ilk satış getiren video.
 
 İngilizcede orta seviyeden çıkamamanın asıl sebebi yeterince konuşma pratiği yapmaman değil. Derdini bir şekilde anlatıyorsun ama asıl eksiğin sohbette derinleşebilmek. Bunun için daha fazla konuşma pratiği gerektiğini düşünüyorsun. Bu yanlış değil ama sorun başka. Bir filmden konuşurken "The movie was great, I loved it" diyebiliyorsun ama "The movie was gripping", "The final scene caught me off guard" gibi daha detaylı şeyleri söylerken tıkanıyorsun. Bu yüzden tıkanmamak istediğin konularda kaliteli içerikler tüketmelisin. Ben de vakit kaybetmemen için kaliteli kanalları derledim. Yorumlara KANAL yaz göndereyim.
+
+---
+
+## 8. Kafamda kelimeler var ama birleştiremiyorum (canlı test + şarkı)
+
+**Ekran yazısı:** İngilizce: "Kafamda kelimeler var ama birleştiremiyorum"
+
+**Hook:** İngilizce konuşurken aklına kelimeler geliyor ama birleştiremiyorsun. Bu yüzden daha çok konuşma pratiği yapman gerektiğini düşünüyorsun. Bu yanlış değil, ama asıl sorun başka.
+
+**Lock-in:** Bunu sana tek bir cümleyle kanıtlayacağım.
+
+**Body 1 (canlı test):** Mesela "He is right" diyebiliyorsun. Ama "Haklı olabilir, ama söyleme şekli yanlıştı" demek istediğinde tıkanıyorsun. Oysa İngilizcesi şu: "He might be right, but the way he said it was wrong." Bu cümlede bilmediğin tek bir kelime yok. Demek ki sorun kelime değil.
+
+**Rehook (şarkı):** Ama bunun devamını hemen söyleyebilirsin: "We will, we will..." *(duraklama)* "...rock you."
+
+**Body 2:** Çünkü onlarca kez duydun, bu yüzden söylemesi de eforsuz geliyor. Derin sohbet cümlelerine yeterince maruz kalmadın, bu yüzden kafanda canlanmıyor.
+
+**CTA:** Bu eksiğini kapatabilmen için kaliteli kanallar derledim. Yorumlara KANAL yaz, göndereyim.
+
+> Çekim notu: Body 1'de Türkçe cümleyi ekrana yaz, kısa bir duraksama ver, sonra İngilizcesini göster. Şarkı kısmında "We will, we will..." ekranda; kısa duraksama, sonra "rock you". Şarkının kaydını çalma (telif), sözü sen söyle.
