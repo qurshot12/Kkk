@@ -188,7 +188,10 @@ Bölüm 3, iş merdiveni (sadece işinde İngilizce gerekenlere; ilk "hayır" te
 - **A tipinin sonucu:** Önce ücretsiz kanal listesi, hemen arkasından birebir ders teklifi (kişi kanalı alıp kendi kendine gitmesin; amaç müşteri).
 - **E-posta yok** (kullanıcının kararı). Quiz'de e-posta istenmez, MailerLite bağlantısı yok.
 - **Tek buton:** Ücretsiz ve ders butonları alt alta olursa herkes ücretsize basar. Ücretsiz değer butonla değil sayfanın içinde verilir; sayfadaki tek buton ders.
-- **Profillere isim verilecek** (isimler seçilecek).
+- **Profil isimleri (kullanıcının seçimi):** Maruz kalma eksiği → Altyazıcı · Konuşma pratiği eksiği → İçinden Konuşan · Kendini zorlama eksiği → Konfor Kaptanı · İş hazırlığı eksiği → Provasız Sahneye Çıkan · Rozet → Sahne Korkusu · Hepsi iyi → Son Düzlükte.
+- **Seviye (A2) sorusu yok.**
+- **Buton:** Ders başvuru formuna gider.
+- **Renkler:** Kullanıcının Claude Design'daki tasarım sistemi.
 - **8. soru:** Yüzde değil, somut seçenekler (ör. "Çoğunu anlatamıyorum, vazgeçiyorum" / "Anlatıyorum ama basitleştirerek, istediğim gibi değil" / "Neredeyse istediğim gibi").
 
 ---
