@@ -159,3 +159,20 @@ Her iki durum için ayrı video çekilebilir; hook'lar da bu iki farklı anı s�
 - **Sorular:** Kullanıcı kendi teşhis işaretlerinden söyleyecek, birlikte yazılacak.
 - **Tasarım:** Kullanıcı "yap" dediğinde, marka renklerine uygun yapılacak (Claude Design'daki tasarım sistemi ya da kullanıcının verdiği renkler).
 - **Taslak:** tools/konusma-teshisi.html (yayınlanmadı; sorular ve tasarım netleşince güncellenecek).
+
+---
+
+## Derin sohbet: canlı test + şarkı (sıradaki video, CTA: KANAL)
+
+**İskelet:**
+1. Ekran yazısı (karar bekliyor): "Şarkı sözlerini biliyorsun ama neden İngilizce derin sohbet edemiyorsun?" / "Kelimeler kafanda, neden İngilizce derin sohbet edemiyorsun?"
+2. Sesli hook (kullanıcı yazacak): "İngilizce derin sohbet edemiyorsan..." korunabilir; ikinci kısım yeni olmalı, en güçlü acıyı ("kelimeler kafanda ama birleştiremiyorsun") kullanabilir.
+3. Lock-in: "Bunu sana tek bir cümleyle kanıtlayacağım."
+4. Canlı test (karar bekliyor, 7. videodaki tekrar edilmeyecek): "Ne kadar uzun sürdüğüne inanamıyorum" (I can't believe how long it took) / "Neden gitmek istediğini anlıyorum" (I can see why you want to leave) / "Ne kadar çok çalıştığını biliyorum" (I know how hard you work).
+5. Rehook + şarkı: "Ama şunu tamamlayabilirsin: 'We will, we will...'" (duraklama).
+6. Sebep (kullanıcı yazacak): hiç çalışmadın ama ağzından çıktı, çünkü defalarca duydun.
+7. Sonuç (kullanıcı yazacak): derin sohbet cümlelerine yeterince maruz kalmadın, bu yüzden kafanda canlanmıyor.
+8. (Opsiyonel, tek cümle) Pratik: yankılanma yetmez; şarkıyı güzel söylemek için pratik lazım, konuşmak da öyle, ama önce yankılanma.
+9. CTA: KANAL.
+
+**DM teklif mesajı (karar):** Konuşma pratiğini asıl DM'deki teklif mesajında öv ve derse bağla. Çerçeve: kanallar cümlelerin kafanda yankılanmasını sağlar; güzel söylemek için de söyleme/konuşma pratiği lazım, onu kulüpte ve birebir derste yapıyoruz. Video tek CTA (KANAL) ile kalır.
