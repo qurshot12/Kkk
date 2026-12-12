@@ -285,7 +285,9 @@ function score(){
 
 function result(){
  const r=score(), p=PROFILES[r.key];
- const why = r.key==="I" ? LWHY[r.miss] : p.why;
+ // Son Düzlükte + sahne korkusu: ana sorun sahne korkusu, "Neden?" doğrudan o olur.
+ const stageMain = r.key==="OK" && r.stage;
+ const why = stageMain ? STAGE : r.key==="I" ? LWHY[r.miss] : p.why;
  const axes = Object.keys(r.pct).map(a=>`<div class="ax${r.key!=="OK"&&a===r.low?" low":""}"><span class="t">${AX[a]}</span><span class="v">%${r.pct[a]}</span><div class="tr"><i style="width:${Math.max(r.pct[a],3)}%"></i></div></div>`).join("");
  const steps = r.key==="I" ? `<ul class="steps">${LADDER.map(l=>{const c = l.id===r.miss?"miss":(LADDER.findIndex(x=>x.id===l.id)<LADDER.findIndex(x=>x.id===r.miss)?"ok":"");return `<li class="${c}">${l.k}</li>`;}).join("")}</ul><p>Hepsine evet deseydin zaten yapabiliyor olurdun, çünkü yolculuk bu şekilde. Senin eksikliğin <b>${LADDER.find(l=>l.id===r.miss).p}</b>.</p>` : "";
  app.innerHTML = `<section class="band dark"><div class="wrap">
@@ -299,7 +301,7 @@ function result(){
   <div class="ex"><p class="lab">Sen</p><p style="font-size:18px;font-weight:600">${esc(r.key==="M" && M_MIRROR[S.a.q7] ? M_MIRROR[S.a.q7] : p.mirror)}</p></div>
   <h3>Neden?</h3><p>${esc(why)}</p>
   ${steps}
-  ${r.stage?`<h3>Sahne korkusu</h3><p>${esc(STAGE)}</p>`:""}
+  ${r.stage && !stageMain?`<h3>Sahne korkusu</h3><p>${esc(STAGE)}</p>`:""}
   <div class="cta">
    <div class="who">@englishwithkursat</div>
    <p class="big">${esc(p.offer[0])}<span class="hl">${esc(p.offer[1])}</span>${esc(p.offer[2])}</p>
