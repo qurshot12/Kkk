@@ -145,7 +145,7 @@ const PROFILES = {
   step:"Bir sonraki önemli görüşmen için ne söyleyeceğini ana hatlarıyla yaz ve sesli prova yap.",
   offer:["Birebir derste senin ","gerçek iş hayatında tıkandığın noktaları"," birlikte çalışıyoruz."]},
  OK:{name:"Son Düzlükte",
-  mirror:"Dinliyorsun, konuşuyorsun, kendini zorluyorsun. Temelin sağlam.",
+  mirror:"Dinliyorsun, konuşuyorsun. Temelin sağlam.",
   why:"Kalan şey cilalamak: daha doğal, daha derin, daha senin gibi konuşmak.",
   step:"Şu an en çok, seni bir üst seviyeye çeken sohbetlere ihtiyacın var.",
   offer:["Son düzlükte ","birebir çalışmak"," en hızlı farkı yaratır."]}
@@ -266,6 +266,8 @@ function score(){
  if (S.a.gate===0){
   let passed=0; for (const l of LADDER){ if (S.a[l.id]===0) passed++; else { miss=l.id; break; } }
   pct.I=passed*25;
+  // İşte zorlanıyor ama dört adımın hepsi yerinde: aslı sorun sahne korkusu.
+  if (!miss) stage=true;
  } else if (S.a.gate===1) pct.I=100;
  // Profili kişinin belirtisi belirler (q7). Eksenler sadece ayna.
  // Altyazı da yardımcı olmuyorsa Yolun Başında. İş merdiveninde "hayır" varsa ve
