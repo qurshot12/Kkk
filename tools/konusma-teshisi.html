@@ -153,6 +153,11 @@ const PROFILES = {
 };
 PROFILES.M0 = {...PROFILES.M, name:"Yolun Başında",
   mirror:"İngilizce dinlediğinde altyazıyla bile anlamakta zorlanıyorsun."};
+// Altyazıcı: "Sen" cümlesi q7 cevabına göre (0: hiçbir şey gelmiyor, 1: Türkçe kuruyorum, 2: kelimeler geliyor).
+const M_MIRROR = {
+ 0:"Konuşmak istediğinde aklına hiçbir şey gelmiyor, Türkçeden çeviriyorsun.",
+ 2:"Konuşmak istediğinde kelimeler aklına geliyor ama birleştiremiyorsun."
+};
 const LWHY = {
  l1:"Önemli görüşmelerden önce prova yapmıyorsun. Yüksek riskli anlarda insan Türkçede bile kitlenir; İngilizce refleksin daha zayıf olduğu için daha çok kitlenir.",
  l2:"Prova yapıyorsun, ama hangi senaryoda ne söyleyeceğin net değil. Neyi prova edeceğini bilmeden prova işe yaramaz.",
@@ -282,7 +287,7 @@ function result(){
   <div class="axes">${axes}</div>
  </div></section>
  <section class="band"><div class="wrap">
-  <div class="ex"><p class="lab">Sen</p><p style="font-size:18px;font-weight:600">${esc(p.mirror)}</p></div>
+  <div class="ex"><p class="lab">Sen</p><p style="font-size:18px;font-weight:600">${esc(r.key==="M" && M_MIRROR[S.a.q7] ? M_MIRROR[S.a.q7] : p.mirror)}</p></div>
   <h3>Neden?</h3><p>${esc(why)}</p>
   ${steps}
   ${r.stage?`<h3>Sahne korkusu</h3><p>${esc(STAGE)}</p>`:""}
