@@ -1,0 +1,5 @@
+# Netlify: quiz'i sitenin ana sayfası olarak yayınlar.
+# Kaynak dosya tools/konusma-teshisi.html; yayın sırasında site/index.html olarak kopyalanır.
+[build]
+  command = "mkdir -p site && cp tools/konusma-teshisi.html site/index.html"
+  publish = "site"
