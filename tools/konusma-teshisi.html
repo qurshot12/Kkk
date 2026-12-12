@@ -108,7 +108,7 @@ const Q = [
  {id:"q8", t:"Anlatmak istediğinin ne kadarını anlatabiliyorsun?", o:[
   ["Çoğunu anlatamıyorum, vazgeçiyorum",{P:0}],["Anlatıyorum ama basitleştirerek, istediğim gibi değil",{P:1.5,Z:1}],["Kendimi ifade etme sıkıntısı çekmiyorum ama Türkçedeki mizahım, özgüvenim ve doğallığım yok",{M:2,P:2,Z:1.5}],["Neredeyse istediğim gibi",{P:3,Z:3}]]},
  {id:"q9", t:"Rahat hissettiğin biriyle konuşurken nasılsın?", o:[
-  ["Orada da zorlanıyorum",{M:0}],["Orada iyiyim, ama başka ortamlarda kitleniyorum",{P:0}],["Genelde iyiyim, ama belirli kişilerin karşısında donuyorum",{P:2,stage:1}],["Her ortamda aşağı yukarı aynıyım",{P:3}]]},
+  ["Orada da zorlanıyorum",{M:0}],["Orada iyiyim, ama başka ortamlarda kitleniyorum",{P:0}],["Her ortamda aşağı yukarı aynıyım",{P:3}]]},
  {id:"q9b", t:"Belirli kişilerin karşısında başkalarına nazaran donup kaldığın oluyor mu?", o:[
   ["Evet",{stage:1}],["Hayır",{}]]},
  {id:"q10", t:"Konuşurken zamanla daha çok risk alıp daha zor şeyler hakkında konuşuyor musun, yoksa hep aynı kısa cevaplarla rutin mi devam ediyor?", o:[
@@ -257,7 +257,8 @@ function score(){
   const ks=[].concat(k); if (!ks.length) continue;
   const w={};
   for (const j of ks){ const o=q.o[j][1]; for (const ax in o){ if(ax==="stage"){w.stage=1;continue;} w[ax]=Math.max(w[ax]??0,o[ax]); } }
-  for (const ax in sum) if (ax in w){ sum[ax]+=w[ax]; n[ax]+=3; }
+  const wt = q.id==="q7" ? 3 : 1; // profili belirleyen soru çubuklarda da ağır basıyor
+  for (const ax in sum) if (ax in w){ sum[ax]+=w[ax]*wt; n[ax]+=3*wt; }
   if (w.stage) stage=true;
  }
  const pct={}; for (const ax in sum) pct[ax]= n[ax]? Math.round(sum[ax]/n[ax]*100) : 50;
