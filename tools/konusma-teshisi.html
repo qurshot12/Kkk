@@ -118,10 +118,10 @@ const Q = [
   ["Evet, yetersiz kaldığım oluyor",{}],["Hayır, işte rahatım",{}],["İşimde İngilizce gerekmiyor",{}]]}
 ];
 const LADDER = [
- {id:"l1", k:"Prova", t:"Önemli bir görüşmeden önce prova yapıyor musun?"},
- {id:"l2", k:"Senaryo", t:"Hangi senaryoda neler söyleyeceğini zaten biliyor musun?"},
- {id:"l3", k:"Risk", t:"Görüşmede risk alıp yeni kalıpları deniyor musun?"},
- {id:"l4", k:"Düzen", t:"Düzenli öğrenip deniyor musun?"}
+ {id:"l1", k:"Prova", p:"prova yapmak", t:"Önemli bir görüşmeden önce prova yapıyor musun?"},
+ {id:"l2", k:"Senaryo", p:"ne söyleyeceğini bilmek", t:"Hangi senaryoda neler söyleyeceğini zaten biliyor musun?"},
+ {id:"l3", k:"Risk", p:"risk almak", t:"Görüşmede risk alıp yeni kalıpları deniyor musun?"},
+ {id:"l4", k:"Düzen", p:"düzenli denemek", t:"Düzenli öğrenip deniyor musun?"}
 ].map(q=>({...q,o:[["Evet",{}],["Hayır",{}]]}));
 
 const PROFILES = {
@@ -283,7 +283,7 @@ function result(){
  const r=score(), p=PROFILES[r.key];
  const why = r.key==="I" ? LWHY[r.miss] : p.why;
  const axes = Object.keys(r.pct).map(a=>`<div class="ax${r.key!=="OK"&&a===r.low?" low":""}"><span class="t">${AX[a]}</span><span class="v">%${r.pct[a]}</span><div class="tr"><i style="width:${Math.max(r.pct[a],3)}%"></i></div></div>`).join("");
- const steps = r.key==="I" ? `<ul class="steps">${LADDER.map(l=>{const c = l.id===r.miss?"miss":(LADDER.findIndex(x=>x.id===l.id)<LADDER.findIndex(x=>x.id===r.miss)?"ok":"");return `<li class="${c}">${l.k}</li>`;}).join("")}</ul><p>Hepsine evet deseydin zaten yapabiliyor olurdun, çünkü yolculuk bu şekilde. Senin eksik adımın <b>${LADDER.find(l=>l.id===r.miss).k.toLowerCase()}</b>.</p>` : "";
+ const steps = r.key==="I" ? `<ul class="steps">${LADDER.map(l=>{const c = l.id===r.miss?"miss":(LADDER.findIndex(x=>x.id===l.id)<LADDER.findIndex(x=>x.id===r.miss)?"ok":"");return `<li class="${c}">${l.k}</li>`;}).join("")}</ul><p>Hepsine evet deseydin zaten yapabiliyor olurdun, çünkü yolculuk bu şekilde. Senin eksikliğin <b>${LADDER.find(l=>l.id===r.miss).p}</b>.</p>` : "";
  const chans = r.key==="M" ? (CHANNELS.length ? `<ul class="chs">${CHANNELS.map(c=>`<li><b>${esc(c[0])}</b><span>${esc(c[1])}</span></li>`).join("")}</ul>` : `<ul class="chs"><li><b>Kanal listesi</b><span>Kanallar buraya eklenecek.</span></li></ul>`) : "";
  app.innerHTML = `<section class="band dark"><div class="wrap">
   ${prof()}
