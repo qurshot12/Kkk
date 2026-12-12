@@ -136,8 +136,8 @@ const PROFILES = {
   step:"Bildiğin kalıpları gerçek bir konuşmada, batırmayı göze alarak kullan.",
   offer:["Bu refleksi en hızlı, ","hata yapmanın güvenli olduğu bir yerde"," geliştirirsin: birebir derste."]},
  Z:{name:"Konfor Kaptanı",
-  mirror:"İngilizceyle iç içesin, dinliyorsun, konuşuyorsun. Ama bir süredir ilerlemiyorsun; hep aynı kalıplarla, aynı konularda dönüyorsun.",
-  why:"Kendini kademeli olarak zorlamıyorsun. Hep konfor alanından bir tık daha zor dinleme ve konuşma yapmalısın. Derin sohbete girmeden derin sohbet edemezsin.",
+  mirror:"Rahat konuşuyorsun, ama bir süredir ilerlemiyorsun; hep aynı kalıplarla, aynı konularda dönüyorsun.",
+  why:"Kendini kademeli olarak zorlamıyorsun. Hep konfor alanından bir tık daha zor dinleme ve konuşma yapmalısın. Derin sohbete girmeden derin sohbet edemezsin. Zorlamadığın kas gelişmez.",
   step:"Bu hafta bir sohbette alışkın olduğun kısa cevapla yetinme. Hiç konuşmadığın bir konuyu aç.",
   offer:["Seni bilerek ","konfor alanının bir tık dışına"," çıkaran biriyle çalışmak bu duvarı en hızlı aşar."]},
  I:{name:"Provasız Sahneye Çıkan",
@@ -155,9 +155,11 @@ PROFILES.M0 = {...PROFILES.M, name:"Yolun Başında",
   mirror:"İngilizce dinlediğinde altyazıyla bile anlamakta zorlanıyorsun."};
 // Altyazıcı: "Sen" cümlesi q7 cevabına göre (0: hiçbir şey gelmiyor, 1: Türkçe kuruyorum, 2: kelimeler geliyor).
 const M_MIRROR = {
- 0:"Konuşmak istediğinde aklına hiçbir şey gelmiyor, Türkçeden çeviriyorsun.",
- 2:"Konuşmak istediğinde kelimeler aklına geliyor ama birleştiremiyorsun."
+ 0:"Konuşmak istediğinde aklına hiçbir şey gelmiyor, Türkçeden çeviriyorsun."
 };
+PROFILES.PT = {...PROFILES.M, name:"Parça Toplayan",
+  mirror:"Konuşmak istediğinde kelimeler aklına geliyor ama birleştiremiyorsun.",
+  why:"Kelimeleri biliyorsun ama bir araya gelmiyor. Çünkü bu kalıpları yeterince duymadın, o yüzden kafanda cümle halinde canlanmıyor. Çok az dinlediğin bir şarkının sözlerinin veya melodisinin aklına gelmemesi gibi düşünebilirsin."};
 const LWHY = {
  l1:"Önemli görüşmelerden önce prova yapmıyorsun. Yüksek riskli anlarda insan Türkçede bile kitlenir; İngilizce refleksin daha zayıf olduğu için daha çok kitlenir.",
  l2:"Prova yapıyorsun, ama hangi senaryoda ne söyleyeceğin net değil. Neyi prova edeceğini bilmeden prova işe yaramaz.",
@@ -263,13 +265,17 @@ function score(){
   let passed=0; for (const l of LADDER){ if (S.a[l.id]===0) passed++; else { miss=l.id; break; } }
   pct.I=passed*25;
  } else if (S.a.gate===1) pct.I=100;
- // Yolculuk sırası: önce maruz kalma, sonra pratik, sonra iş, sonra kendini zorlama.
- // %50'nin altındaki ilk eksen profili belirler; yoksa en düşük eksen (%70 altıysa).
- const order=["M","P","I","Z"].filter(a=>a in pct);
- let low=order.find(a=>pct[a]<50);
- if (!low){ low=order[0]; for (const a of order) if (pct[a]<pct[low]) low=a; }
- let key = pct[low]>=70 ? "OK" : low;
- if (key==="M" && S.a.q3===0) key="M0";
+ // Profili kişinin belirtisi belirler (q7). Eksenler sadece ayna.
+ // Altyazı da yardımcı olmuyorsa Yolun Başında. İş merdiveninde "hayır" varsa ve
+ // belirti maruz kalma değilse (q7 3–5) Provasız Sahneye Çıkan.
+ const q7=S.a.q7;
+ let key;
+ if (S.a.q3===0) key="M0";
+ else if (q7<=1) key="M";
+ else if (q7===2) key="PT";
+ else if (miss) key="I";
+ else key = q7===3 ? "P" : q7===4 ? "Z" : "OK";
+ const low = {M0:"M",M:"M",PT:"M",P:"P",Z:"Z",I:"I"}[key];
  return {pct,stage,miss,key,low};
 }
 
