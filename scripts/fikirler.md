@@ -183,7 +183,7 @@ Bölüm 2, belirti (asıl teşhis):
 Bölüm 3, iş merdiveni (sadece işinde İngilizce gerekenlere; ilk "hayır" teşhis):
 11. Önemli görüşmeden önce prova yapıyor musun? 12. Hangi senaryoda ne söyleyeceğini biliyor musun? 13. Risk alıp deniyor musun? 14. Düzenli öğrenip deniyor musun?
 
-- **Kendi adresinde yayın (ERTELENDİ):** englishwithkursat.com GoDaddy'de, ana adreste "launching soon" var. Plan: Netlify (netlify.toml hazır) + alt adres (ör. test.englishwithkursat.com); GoDaddy'de CNAME kaydını kullanıcı ekleyecek, Netlify tarafını Claude token ile yapabilir.
+- **Kendi adresinde yayın:** Netlify sitesi `englishwithkursat-quiz` (https://englishwithkursat-quiz.netlify.app), özel adres test.englishwithkursat.com. Claude, Netlify API ile zip yükleyerek yayınlıyor (GitHub bağlı değil); quiz değişince yeniden yüklenmeli. GoDaddy'de CNAME test → englishwithkursat-quiz.netlify.app kaydını kullanıcı ekleyecek. Kullanıcının Netlify'da ayrıca `tikanmadankonusturankaliplarquiz` sitesi var, ona dokunulmayacak.
 - **ManyChat'te kullanım (kullanıcının fikri):** Quiz yetişirse KANAL akışına follow-up olarak eklenecek (ilk kullanım 8. script). Akış: KANAL → kanal listesi → kısa süre sonra quiz linki ("İngilizcedeki asıl sorunun ne?") → sonuçta kişiye özel ders teklifi → form. Önce linkin hesapsız ve Instagram tarayıcısında açıldığı test edilmeli.
 **Sonuç sayfası:** kişinin kendi cümlesi ("bu benim") + tek somut sonraki adım + birebir ders teklifi. Sahne korkusu varsa ek not.
 - **Format (kullanıcının kararı):** 12axes siyasi quiz'i gibi kişinin İngilizcesine ayna tutan bir quiz. Sonuç tek tip değil, eksenlerde bir profil olacak; ana teşhis en zayıf eksen.
