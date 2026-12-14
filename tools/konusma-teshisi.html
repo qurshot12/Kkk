@@ -155,7 +155,7 @@ const PROFILES = {
   mirror:"İngilizce ile aran iyi ama hala bir şeylerin eksik olduğunu düşünüyorsun.",
   why:"Büyük ihtimalle Türkçedeki rahatlığı, doğallığı ve özgüveni kazanmak istiyorsun.",
   step:"Şu an en çok, seni bir üst seviyeye çeken sohbetlere ihtiyacın var.",
-  offer:["Bu açığı ","birebir derslerde kapatalım","."]}
+  offer:null}
 };
 PROFILES.M0 = {...PROFILES.M, name:"Yolun Başında",
   mirror:"İngilizce dinlediğinde altyazıyla bile anlamakta zorlanıyorsun."};
@@ -312,7 +312,7 @@ function result(){
   ${r.stage && !stageMain?`<h3>Sahne korkusu</h3><p>${esc(STAGE)}</p>`:""}
   <div class="cta">
    <div class="who">@englishwithkursat</div>
-   <p class="big">${esc(p.offer[0])}<span class="hl">${esc(p.offer[1])}</span>${esc(p.offer[2])}</p>
+   ${p.offer?`<p class="big">${esc(p.offer[0])}<span class="hl">${esc(p.offer[1])}</span>${esc(p.offer[2])}</p>`:""}
    <a class="btn d" href="${FORM}" target="_blank" rel="noopener">Birebir ders için başvur</a>
    <p class="sub">Formu doldur, sana dönüş yapayım.</p>
   </div>
