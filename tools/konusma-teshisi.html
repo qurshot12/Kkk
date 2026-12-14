@@ -91,6 +91,8 @@ const AVATAR = "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAASABIAAD/6xaJSlACEQAAA
 const FORM = "https://forms.gle/AUxHbCJY2nWgtTdF7?utm_source=quiz";
 
 let busy = false;
+// Büyük harfe çevrilen etiketlerde i → İ olsun (İNGİLİZCE, ı değil).
+document.documentElement.lang = "tr";
 
 const AX = {M:"Maruz kalma", P:"Konuşma pratiği", Z:"Kendini zorlama", I:"İş hazırlığı"};
 
@@ -98,7 +100,7 @@ const Q = [
  {id:"q1", t:"Günde ne sıklıkla İngilizce dinliyorsun?", o:[
   ["Neredeyse hiç",{M:0}],["Haftada birkaç kez",{M:1}],["Her gün biraz, 30 dakikadan az",{M:2}],["Her gün 1 saatten fazla",{M:3}]]},
  {id:"q2", multi:true, t:"Ne dinliyorsun?", o:[
-  ["Çoğunlukla müzik",{M:0}],["Dizi ve film",{M:2}],["Podcast, YouTube, röportaj",{M:3}],["Günlük hayatım ya da işim zaten İngilizce",{M:2}]]},
+  ["Müzik",{M:0}],["Dizi ve film",{M:2}],["Podcast, YouTube, röportaj",{M:3}],["Günlük hayatım ya da işim zaten İngilizce",{M:2}]]},
  {id:"q3", t:"Altyazıyı kapatınca ne oluyor?", o:[
   ["Altyazı da çok yardımcı olmuyor",{M:0}],["Altyazıyla anlıyorum, kapatınca kopuyorum",{M:0.75}],["Konuyu yakalıyorum, ayrıntıyı kaçırıyorum",{M:1.5}],["İki türlü de anlıyorum ama altyazıyla biraz daha rahat ediyorum",{M:2.5}],["Neredeyse fark etmiyor",{M:3}]]},
  {id:"q4", t:"Gittikçe daha karmaşık içerikler mi tüketiyorsun, yoksa hep aynı şeyleri mi?", o:[
