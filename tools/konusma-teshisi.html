@@ -228,7 +228,7 @@ function question(){
   ${q.multi?'<p class="hint">Birden fazla seçebilirsin.</p>':''}
   <div class="opts">${q.o.map((o,k)=>{const on=q.multi?sel.includes(k):S.a[q.id]===k;return `<button class="opt${on?" on":""}" data-k="${k}"${q.multi?` aria-pressed="${on}"`:""}>${esc(o[0])}</button>`;}).join("")}</div>
   ${q.multi?`<button class="btn d next" id="next"${sel.length?"":" disabled"}>Devam</button>`:""}
-  <div class="nav">${S.i>0?'<button class="link" id="back">← Geri</button>':'<span></span>'}<span class="lab" style="margin:0">@englishwithkursat</span></div>
+  <div class="nav">${S.i>0?'<button class="link" id="back">← Geri</button>':'<span></span>'}<span class="lab" lang="en" style="margin:0">@englishwithkursat</span></div>
  </div></section>`;
  const advance=()=>{
   const n = seq();
