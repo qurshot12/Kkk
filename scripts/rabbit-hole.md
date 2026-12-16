@@ -13,10 +13,10 @@ Genel deney tablosu `deneyler.md` dosyasında; bu sayfa sadece bu seriye ait.
 - Ölçüm: skip rate + KANAL yorumu + satış görüşmesi
 
 ## Neden ekran yazısı
-Ekran yazısı kapı. 3. ve 7. video aynıydı, sadece ekran yazısı farklıydı: %51'e karşı %66,7. 8b'de kısa soru kalıbı "birleştirememek" konusuyla tutmadı (ama 1 satış görüşmesi getirdi). Yani hem soru şekli hem "derin sohbet" konusu önemli.
+Ekran yazısı kapı. 3. ve 7. videonun sesli hook'u birebir aynıydı; ekran yazısı farklıydı (soru yerine düz cümle): %51'e karşı %66,7. (Not: 7.'de canlı test cümlesi ve benzetme de farklıydı, müzik benzetmesinde sert düşüş oldu; yani fark tamamen ekran yazısından gelmiyor olabilir.) 8b'de kısa soru kalıbı "birleştirememek" konusuyla tutmadı (ama 1 satış görüşmesi getirdi). Yani hem soru şekli hem "derin sohbet" konusu önemli.
 
 ## Ekran yazısı (text hook) adayları
-**Mesaj aynı, paket farklı, söyleniş farklı** (Gary Vee gibi: her gün aynı şeyi farklı şekilde söyler, izleyici yine dinler). Aynı video üst üste basılmaz; her deneme yeni bir çekim, yeni bir anlatım. Tek istisna kontrol (K): 7. scriptin çekili videosu tutan ekran yazısıyla yeniden yüklenir ki formül doğrulansın.
+**Mesaj aynı, paket farklı, söyleniş farklı** (Gary Vee gibi: her gün aynı şeyi farklı şekilde söyler, izleyici yine dinler). Aynı video üst üste basılmaz; her deneme yeni bir çekim, yeni bir anlatım. Tek istisna kontrol (K): 3. video (kazanan) birebir aynı haliyle main'den tekrar paylaşılır. Bir personal branding uzmanının önerisi: viral olan videoyu birkaç gün sonra tekrar at, izleyenlerin neredeyse hepsi kaydırınca unutuyor (genel öneri 30–60 gün).
 
 Bedel: söyleniş de değiştiği için skip rate farkının hepsi ekran yazısına bağlanamaz. Sorun değil, amaç laboratuvar temizliği değil, satış.
 
@@ -24,7 +24,7 @@ Bedel: söyleniş de değiştiği için skip rate farkının hepsi ekran yazıs�
 
 | # | Ekran yazısı | Paket farkı | Durum | Skip rate | KANAL | Satış görüşmesi | Not |
 |---|---|---|---|---|---|---|---|
-| K | Neden İngilizce derin sohbet edemiyorsun? | Kontrol (kazanan) | Main, önce bu: formülü doğrulama | ? | ? | ? | 3. videoda %51 |
+| K | Neden İngilizce derin sohbet edemiyorsun? | Kontrol: 3. videonun birebir tekrarı | Main, önce bu: formülü doğrulama | ? | ? | ? | 3. videoda %51 |
 | 1 | İngilizce sohbetin neden hep havadan sudan kalıyor? | Sahne | Main | ? | ? | ? | |
 | 2 | İngilizce konuşuyorsun ama derin sohbet edemiyorsun. Neden? | Kontrast | Main | ? | ? | ? | Risk: kimliği baştan daraltıyor (5. script) |
 | 3 | İngilizce sohbetlerin neden hep yüzeysel kalıyor? | Başarısızlığın adı | Main | ? | ? | ? | |
