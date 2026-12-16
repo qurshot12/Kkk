@@ -39,7 +39,11 @@ Bedel: söyleniş de değiştiği için skip rate farkının hepsi ekran yazıs�
 - **Canlı test (seçildi):** "Benle konuşma şeklini sevmedim." → "I didn't like the way he talked to me." Basit hali: "I didn't like him." (İki cümle aynı başlıyor, fark sadece "the way he talked to me".)
 - **Saklanan aday (iş videosu için):** "We need to change this" → "Bu işi yapış şeklimizi değiştirmemiz lazım" → "We need to change the way we do this."
 - **Neden "the way":** Kullanıcının dersteki gözlemi: B1–B2 öğrencilerin aklına gelmesi gerekirken "The way he talks is annoying" gibi cümleler konuşmada gelmiyor.
-- Gerisi (lock-in, benzetme, CTA): 3. scriptteki gibi, kullanıcı onaylayınca işlenecek.
+- **Lock-in:** Bunu sana tek bir cümleyle kanıtlayacağım. (3. scriptteki gibi)
+- **Body 1 kapanışı:** Bu cümlede bilmediğin tek bir kelime yok. Demek ki sorun kelime değil. (3. scriptteki gibi)
+- **Rehook:** Kelimeler kafanda var ama neden birleştiremiyorsun?
+- **Benzetme:** Yemek, aynı kalır ama kısaltılır (kullanıcı yazacak). Sebep: 3. videoda izleyici en çok "İngilizce de aynı, sen de derin sohbeti yeterince görmedin" bağlantısında çıktı; benzetmeyi anlamıştı, açıklama merak bırakmadı.
+- **CTA:** KANAL (3. scriptteki gibi)
 
 ## Video içine denenecekler
 - "Kelimeler kafanda var ama birleştiremiyorsun" acısı videonun içinde (öneri: canlı testin hemen ardından). Ekran yazısında tutmadı ama satış getirdi; A2–B2 herkes yaşıyor.
