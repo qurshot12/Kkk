@@ -142,6 +142,16 @@ Bu örnekteki gibi kanalları senin için derledim, KANAL yaz göndereyim.
 
 ---
 
+## 0b. Derdini anlatabiliyorsun ama sohbette derinleşemiyorsun (satış getiren video)
+
+> Kullanıcının gönderdiği haliyle kaydedildi. Satış getirdi. 0. videoya göre skip rate biraz yüksek, ortalama izlenme ~2 sn kısa.
+
+**Ekran yazısı:** İngilizcede derdini anlatabiliyorsun ama sohbette derinleşemiyorsun (Sebebi ve çözümü)
+
+İngilizcede derdini anlatabiliyorsun ama sohbette derinleşemiyorsun. Bu yüzden daha çok konuşman gerektiğini düşünüyorsun. Konuştukça akıcılaşıyorsun ama yine de yüzeysel kalıyorsun. Mesela tanıştığın birinden bahsederken "I liked him" diyebiliyorsun ama "hemen kaynaştık" demeye gelince tıkanıyorsun. [Ekran: Hemen kaynaştık / We clicked straight away] "The movie was boring" diyebiliyorsun ama "bir türlü bitmek bilmedi" derken tıkanıyorsun. [Ekran: Bir türlü bitmek bilmedi / It just kept going] Tam bu durumda olan bir öğrencim vardı. Derslerde ilgilendiği konular üzerine tartıştık, bir yandan da o konularda kaliteli içerikler tüketti. Haftada 1 ders yapmamıza rağmen 3 ay sonra rahatlıkla politika tartışabiliyorduk. Senin için öğrencilerime önerdiğim kanalları derledim. Yorumlara KANAL yaz, göndereyim.
+
+---
+
 ## 8. Kafamda kelimeler var ama birleştiremiyorum (canlı test + şarkı)
 
 **Ekran yazısı:** İngilizce: "Kafamda kelimeler var ama birleştiremiyorum"

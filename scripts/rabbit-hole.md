@@ -55,8 +55,15 @@ Bedel: söyleniş de değiştiği için skip rate farkının hepsi ekran yazıs�
 
 | Video | Ekran yazısı / hook | Durum | Skip rate | Ort. izlenme | Satış | Not |
 |---|---|---|---|---|---|---|
-| 0. Orta seviyeden çıkamamanın asıl sebebi | "İngilizcede orta seviyeden çıkamamanın asıl sebebi yeterince konuşma pratiği yapmaman değil." | 2 kez trial reel (flip, zoom, font değişti) | Diğerinden biraz düşük | Diğerinden ~2 sn uzun | Getirdi | Script: video-scripts.md, 0. Canlı test kelime tabanlı ("gripping", "caught me off guard") |
-| Derdini anlatabiliyorsun ama sohbette derinleşemiyorsun | ? | Değiştirilip trial reel atılacak | ? | ? | Getirdi | Script dosyada yok, kullanıcıdan istenecek |
+| 0. Orta seviyeden çıkamamanın asıl sebebi | "İngilizcede orta seviyeden çıkamamanın asıl sebebi yeterince konuşma pratiği yapmaman değil." | 2 kez trial reel (flip, zoom, font değişti) | 0b'den biraz düşük | 0b'den ~2 sn uzun | Getirdi | Script: video-scripts.md, 0. Canlı test kelime tabanlı ("gripping", "caught me off guard") |
+| 0b. Derdini anlatabiliyorsun ama sohbette derinleşemiyorsun | "İngilizcede derdini anlatabiliyorsun ama sohbette derinleşemiyorsun (Sebebi ve çözümü)" | Değiştirilip trial reel atılacak | 0.\'dan biraz yüksek | 0.\'dan ~2 sn kısa | Getirdi | Script: video-scripts.md, 0b. Canlı test kalıp tabanlı ("we clicked straight away", "it just kept going"); öğrenci hikayesi var |
+
+**Satış ailesinin ortak formülü (iki videodan):**
+1. İlk cümlede kimlik + acı: "derdini anlatabiliyorsun ama sohbette derinleşemiyorsun" (alıcıyı seçiyor, izlenmeyi azaltıyor).
+2. Yaygın inanç: "daha çok konuşman gerektiğini düşünüyorsun" (ikisinde de var; Kallaway kontrastı).
+3. Canlı test kalıp/kelime tabanlı ve iki örnekli, günlük konular (film, tanıştığın biri).
+4. 0b'de kanıt: gerçek öğrenci sonucu (haftada 1 ders, 3 ayda politika tartışmak). Ders satmadan dersin işe yaradığını gösteriyor.
+5. CTA: KANAL.
 
 ## Video içine denenecekler
 - "Kelimeler kafanda var ama birleştiremiyorsun" acısı videonun içinde (öneri: canlı testin hemen ardından). Ekran yazısında tutmadı ama satış getirdi; A2–B2 herkes yaşıyor.
