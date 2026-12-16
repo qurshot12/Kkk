@@ -45,6 +45,11 @@ Bedel: söyleniş de değiştiği için skip rate farkının hepsi ekran yazıs�
 - **Benzetme:** Yemek yapmayı bilmeyen birine bütün malzemeleri ver, yine yemek yapamaz çünkü nasıl ve ne zaman atacağını yeterince görmedi. (Açıklama cümlesi yok: 3. videoda izleyici en çok "İngilizce de aynı..." bağlantısında çıkmıştı.)
 - **CTA:** Sen de bu eksiğini kapatabil diye kanalları derledim. Yorumlara KANAL yaz, göndereyim. (Onaylandı. Bitmiş hali: video-scripts.md, 9. script.)
 
+### R2. Havadan sudan
+- **Ekran yazısı:** İngilizce sohbetin neden hep havadan sudan kalıyor?
+- **Canlı test (seçildi):** "The weather is bad" diyebiliyorsun. Ama "Bu havada hiçbir şey yapasım gelmiyor" demek istediğinde... → "I don't feel like doing anything in this weather." Mantık: basit cümle havadan sudan (small talk), derin cümle aynı konunun derini; zorluk kelimeden değil yapıdan ("yapasım gelmiyor" → "feel like doing").
+- Gerisi (hook, lock-in, rehook, benzetme, CTA): R1 (9. script) temel alınacak, kullanıcı yazacak.
+
 ## Video içine denenecekler
 - "Kelimeler kafanda var ama birleştiremiyorsun" acısı videonun içinde (öneri: canlı testin hemen ardından). Ekran yazısında tutmadı ama satış getirdi; A2–B2 herkes yaşıyor.
 
