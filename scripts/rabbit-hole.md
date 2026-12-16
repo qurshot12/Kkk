@@ -27,9 +27,17 @@ Bedel: söyleniş de değiştiği için skip rate farkının hepsi ekran yazıs�
 | K | Neden İngilizce derin sohbet edemiyorsun? | Kontrol: 3. videonun birebir tekrarı | Main, önce bu: formülü doğrulama | ? | ? | ? | İlk paylaşım 22 Kasım: skip %51. Tekrar ~24 gün sonra |
 | 1 | İngilizce sohbetin neden hep havadan sudan kalıyor? | Sahne | Main | ? | ? | ? | |
 | 2 | İngilizce konuşuyorsun ama derin sohbet edemiyorsun. Neden? | Kontrast | Main | ? | ? | ? | Risk: kimliği baştan daraltıyor (5. script) |
-| 3 | İngilizce sohbetlerin neden hep yüzeysel kalıyor? | Başarısızlığın adı | Main | ? | ? | ? | |
+| 3 | Neden İngilizce sohbetin yüzeysel kalıyor? | Başarısızlığın adı | Main (R1 ile) | ? | ? | ? | Kullanıcının hali; ilk öneri "İngilizce sohbetlerin neden hep yüzeysel kalıyor?" idi |
 | 4 | İngilizce nasıl derin sohbet edebilirsin? | Arzu | Sadece trial reel | ? | ? | ? | Risk: başarısızlık değil çözüm söylüyor, video ise sebebi gösteriyor |
 | 5 | İngilizce derin sohbet etmene ne engel oluyor? | Soru kelimesi | Aday | ? | ? | ? | Kullanıcının önerisi |
+
+## Yeni videolar (taslak)
+
+### R1. Yüzeysel sohbet
+- **Ekran yazısı (aday):** Neden İngilizce sohbetin yüzeysel kalıyor?
+- **Hook:** İngilizce sohbetin yüzeysel kalıyorsa, sebebi az kelime bilmen değil. Az konuşman da değil.
+- **Canlı test:** "the way" yapısıyla (cümle seçilecek). Kullanıcının dersteki gözlemi: B1–B2 öğrencilerin aklına gelmesi gerekirken "The way he talks is annoying" gibi cümleler konuşmada gelmiyor.
+- Gerisi (lock-in, benzetme, CTA): 3. scriptteki gibi, kullanıcı onaylayınca işlenecek.
 
 ## Video içine denenecekler
 - "Kelimeler kafanda var ama birleştiremiyorsun" acısı videonun içinde (öneri: canlı testin hemen ardından). Ekran yazısında tutmadı ama satış getirdi; A2–B2 herkes yaşıyor.
