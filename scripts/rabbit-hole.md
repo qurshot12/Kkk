@@ -50,6 +50,14 @@ Bedel: söyleniş de değiştiği için skip rate farkının hepsi ekran yazıs�
 - **Canlı test (seçildi):** "The weather is bad" diyebiliyorsun. Ama "Bu havada hiçbir şey yapasım gelmiyor" demek istediğinde... → "I don't feel like doing anything in this weather." Mantık: basit cümle havadan sudan (small talk), derin cümle aynı konunun derini; zorluk kelimeden değil yapıdan ("yapasım gelmiyor" → "feel like doing").
 - Gerisi R1 (9. script) iskeleti. Bitmiş hali: video-scripts.md, 10. script. Sıra: önce R1 yayınlanır, grafiğine bakılır.
 
+## İkinci aile: satış getiren outlier'lar
+İki video da satış getirdi ve birbirine benziyor: ikisi de "derdini anlatabiliyorsun ama sohbette derinleşemiyorsun" kimliğini kullanıyor.
+
+| Video | Ekran yazısı / hook | Durum | Skip rate | Ort. izlenme | Satış | Not |
+|---|---|---|---|---|---|---|
+| 0. Orta seviyeden çıkamamanın asıl sebebi | "İngilizcede orta seviyeden çıkamamanın asıl sebebi yeterince konuşma pratiği yapmaman değil." | 2 kez trial reel (flip, zoom, font değişti) | Diğerinden biraz düşük | Diğerinden ~2 sn uzun | Getirdi | Script: video-scripts.md, 0. Canlı test kelime tabanlı ("gripping", "caught me off guard") |
+| Derdini anlatabiliyorsun ama sohbette derinleşemiyorsun | ? | Değiştirilip trial reel atılacak | ? | ? | Getirdi | Script dosyada yok, kullanıcıdan istenecek |
+
 ## Video içine denenecekler
 - "Kelimeler kafanda var ama birleştiremiyorsun" acısı videonun içinde (öneri: canlı testin hemen ardından). Ekran yazısında tutmadı ama satış getirdi; A2–B2 herkes yaşıyor.
 
