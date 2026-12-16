@@ -37,7 +37,8 @@ Bedel: söyleniş de değiştiği için skip rate farkının hepsi ekran yazıs�
 - **Ekran yazısı (aday):** Neden İngilizce sohbetin yüzeysel kalıyor?
 - **Hook:** İngilizce sohbetin yüzeysel kalıyorsa, sebebi az kelime bilmen değil. Az konuşman da değil.
 - **Canlı test (seçildi):** "Benle konuşma şeklini sevmedim." → "I didn't like the way he talked to me." Basit hali: "I didn't like him." (İki cümle aynı başlıyor, fark sadece "the way he talked to me".)
-- **Saklanan aday (iş videosu için):** "We need to change this" → "Bu işi yapış şeklimizi değiştirmemiz lazım" → "We need to change the way we do this." Kullanıcının dersteki gözlemi: B1–B2 öğrencilerin aklına gelmesi gerekirken "The way he talks is annoying" gibi cümleler konuşmada gelmiyor.
+- **Saklanan aday (iş videosu için):** "We need to change this" → "Bu işi yapış şeklimizi değiştirmemiz lazım" → "We need to change the way we do this."
+- **Neden "the way":** Kullanıcının dersteki gözlemi: B1–B2 öğrencilerin aklına gelmesi gerekirken "The way he talks is annoying" gibi cümleler konuşmada gelmiyor.
 - Gerisi (lock-in, benzetme, CTA): 3. scriptteki gibi, kullanıcı onaylayınca işlenecek.
 
 ## Video içine denenecekler
