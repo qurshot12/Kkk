@@ -12,7 +12,7 @@ Tutan bir videonun özü korunur, her yeni videoda bileşenlerden biri ya da iki
 | 5 | Çok konuşmak neden geliştirmiyor | Hook (mekanizma), erken daraltma | Neden çok konuşmak İngilizceni geliştirmiyor? | ? (yüksek) | ~10 bin izlenme | ? | 1 aday | Entelektüel kaldı |
 | 7 | Derin sohbet (müzik) | Ekran yazısı, canlı test, benzetme | İngilizce derin sohbet edememe sebebin | %66,7 | Canlı testte kimse çıkmadı, benzetmede sert düşüş | ? | ? | Soyut benzetme tutmadı |
 | 8 | Kafamda kelimeler var ama birleştiremiyorum (canlı test + şarkı) | Hook (müşterinin en yaygın acısı), benzetme yerine şarkı | İngilizce: "Kafamda kelimeler var ama birleştiremiyorum" | %70 | İzleyenler izlemiş (ayrıntı bekleniyor) | ? | ? | Kullanıcının teşhisi: ekran yazısı kalabalık, bir bakışta okunamıyor; acı çok yaygın olduğu için izleyici "bildik şey" deyip geçti |
-| 8b | 8. video, deneme reels | Sadece ekran yazısı (kısa soru) | Neden İngilizce kelimeleri birleştiremiyorsun? | ? | ? | ? | ? | Hook testi: geri kalan her şey aynı; kıyas %70 |
+| 8b | 8. video, deneme reels | Sadece ekran yazısı (kısa soru) | Neden İngilizce kelimeleri birleştiremiyorsun? | ? (tutmadı, az izlendi) | ? | ? | 1 satış görüşmesi (henüz almadı, alabilir) | Hook testi: geri kalan her şey aynı; kıyas %70. Sonuç: kısa soru kalıbı tek başına yetmedi; "birleştirememek" açısı ekran yazısında tutmuyor |
 
 ## Sıradaki denemeler (fikirler)
 
