@@ -16,9 +16,11 @@ Genel deney tablosu `deneyler.md` dosyasında; bu sayfa sadece bu seriye ait.
 Ekran yazısı kapı. 3. ve 7. video aynıydı, sadece ekran yazısı farklıydı: %51'e karşı %66,7. 8b'de kısa soru kalıbı "birleştirememek" konusuyla tutmadı (ama 1 satış görüşmesi getirdi). Yani hem soru şekli hem "derin sohbet" konusu önemli.
 
 ## Ekran yazısı (text hook) adayları
-Test yöntemi: 7. scriptin videosu (çekili) aynen kullanılır, sadece ekran yazısı değişir. Video aynı olduğu için skip rate farkı yazıdan gelir.
+**Mesaj aynı, paket farklı, söyleniş farklı** (Gary Vee gibi: her gün aynı şeyi farklı şekilde söyler, izleyici yine dinler). Aynı video üst üste basılmaz; her deneme yeni bir çekim, yeni bir anlatım. Tek istisna kontrol (K): 7. scriptin çekili videosu tutan ekran yazısıyla yeniden yüklenir ki formül doğrulansın.
 
-**Güçlü kurşun main hesaptan atılır.** Kullanıcının gözlemi: main'den atınca hedef kitleyi daha isabetli buluyor (trial reel de buluyor ama fark var). Bu yüzden güçlü adaylar main'den, riskli adaylar (ör. #4) sadece trial reel olarak denenir. Main'de aynı video üst üste gelmesin diye denemeler arasına başka videolar konur.
+Bedel: söyleniş de değiştiği için skip rate farkının hepsi ekran yazısına bağlanamaz. Sorun değil, amaç laboratuvar temizliği değil, satış.
+
+**Güçlü kurşun main hesaptan atılır.** Kullanıcının gözlemi: main'den atınca hedef kitleyi daha isabetli buluyor (trial reel de buluyor ama fark var). Bu yüzden güçlü adaylar main'den, riskli adaylar (ör. #4) sadece trial reel olarak denenir.
 
 | # | Ekran yazısı | Paket farkı | Durum | Skip rate | KANAL | Satış görüşmesi | Not |
 |---|---|---|---|---|---|---|---|
