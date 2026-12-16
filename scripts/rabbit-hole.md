@@ -24,7 +24,7 @@ Bedel: söyleniş de değiştiği için skip rate farkının hepsi ekran yazıs�
 
 | # | Ekran yazısı | Paket farkı | Durum | Skip rate | KANAL | Satış görüşmesi | Not |
 |---|---|---|---|---|---|---|---|
-| K | Neden İngilizce derin sohbet edemiyorsun? | Kontrol: 3. videonun birebir tekrarı | Main, önce bu: formülü doğrulama | ? | ? | ? | 3. videoda %51 |
+| K | Neden İngilizce derin sohbet edemiyorsun? | Kontrol: 3. videonun birebir tekrarı | Main, önce bu: formülü doğrulama | ? | ? | ? | İlk paylaşım 22 Kasım: skip %51. Tekrar ~24 gün sonra |
 | 1 | İngilizce sohbetin neden hep havadan sudan kalıyor? | Sahne | Main | ? | ? | ? | |
 | 2 | İngilizce konuşuyorsun ama derin sohbet edemiyorsun. Neden? | Kontrast | Main | ? | ? | ? | Risk: kimliği baştan daraltıyor (5. script) |
 | 3 | İngilizce sohbetlerin neden hep yüzeysel kalıyor? | Başarısızlığın adı | Main | ? | ? | ? | |
