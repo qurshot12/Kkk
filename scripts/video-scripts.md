@@ -179,3 +179,23 @@ Bu örnekteki gibi kanalları senin için derledim, KANAL yaz göndereyim.
 > Çekim notu: Body 1'de Türkçe cümleyi ekrana yaz, kısa bir duraksama ver, sonra İngilizcesini göster. Main hesaptan paylaşılacak.
 
 ---
+
+## 10. Havadan sudan (rabbit hole R2, "feel like doing" canlı testi)
+
+**Ekran yazısı:** İngilizce sohbetin neden hep havadan sudan kalıyor?
+
+**Hook:** İngilizce sohbetin hep havadan sudan kalıyorsa, sebebi az kelime bilmen değil. Az konuşman da değil.
+
+**Lock-in:** Bunu sana tek bir cümleyle kanıtlayacağım.
+
+**Body 1 (canlı test):** Mesela "The weather is bad" diyebiliyorsun. Ama "Bu havada hiçbir şey yapasım gelmiyor" demek istediğinde tıkanıyorsun. Oysa İngilizcesi şu: "I don't feel like doing anything in this weather." Bu cümlede bilmediğin tek bir kelime yok. Demek ki sorun kelime değil.
+
+**Rehook:** Kelimeler kafanda var ama neden birleştiremiyorsun?
+
+**Body 2 (benzetme):** Yemek yapmayı bilmeyen birine bütün malzemeleri ver, yine yemek yapamaz çünkü nasıl ve ne zaman atacağını yeterince görmedi.
+
+**CTA:** Sen de bu eksiğini kapatabil diye kanalları derledim. Yorumlara KANAL yaz, göndereyim.
+
+> Çekim notu: Body 1'de Türkçe cümleyi ekrana yaz, kısa bir duraksama ver, sonra İngilizcesini göster. Main hesaptan paylaşılacak; 9. scriptten sonra yayınla, 9.'nun izlenme grafiğinde rehook ya da benzetmede düşüş varsa önce o kısmı düzelt.
+
+---
