@@ -16,14 +16,16 @@ Genel deney tablosu `deneyler.md` dosyasında; bu sayfa sadece bu seriye ait.
 Ekran yazısı kapı. 3. ve 7. video aynıydı, sadece ekran yazısı farklıydı: %51'e karşı %66,7. 8b'de kısa soru kalıbı "birleştirememek" konusuyla tutmadı (ama 1 satış görüşmesi getirdi). Yani hem soru şekli hem "derin sohbet" konusu önemli.
 
 ## Ekran yazısı (text hook) adayları
-Test yöntemi: 7. scriptin videosu (çekili) aynen kullanılır, sadece ekran yazısı değişir, trial reel olarak yüklenir. Video aynı olduğu için skip rate farkı yazıdan gelir.
+Test yöntemi: 7. scriptin videosu (çekili) aynen kullanılır, sadece ekran yazısı değişir. Video aynı olduğu için skip rate farkı yazıdan gelir.
+
+**Güçlü kurşun main hesaptan atılır.** Kullanıcının gözlemi: main'den atınca hedef kitleyi daha isabetli buluyor (trial reel de buluyor ama fark var). Bu yüzden güçlü adaylar main'den, riskli adaylar (ör. #4) sadece trial reel olarak denenir. Main'de aynı video üst üste gelmesin diye denemeler arasına başka videolar konur.
 
 | # | Ekran yazısı | Paket farkı | Durum | Skip rate | KANAL | Satış görüşmesi | Not |
 |---|---|---|---|---|---|---|---|
-| K | Neden İngilizce derin sohbet edemiyorsun? | Kontrol (kazanan) | Önce bu: formülü doğrulama | ? | ? | ? | 3. videoda %51 |
-| 1 | İngilizce sohbetin neden hep havadan sudan kalıyor? | Sahne | Denenecek | ? | ? | ? | |
-| 2 | İngilizce konuşuyorsun ama derin sohbet edemiyorsun. Neden? | Kontrast | Denenecek | ? | ? | ? | Risk: kimliği baştan daraltıyor (5. script) |
-| 3 | İngilizce sohbetlerin neden hep yüzeysel kalıyor? | Başarısızlığın adı | Denenecek | ? | ? | ? | |
+| K | Neden İngilizce derin sohbet edemiyorsun? | Kontrol (kazanan) | Main, önce bu: formülü doğrulama | ? | ? | ? | 3. videoda %51 |
+| 1 | İngilizce sohbetin neden hep havadan sudan kalıyor? | Sahne | Main | ? | ? | ? | |
+| 2 | İngilizce konuşuyorsun ama derin sohbet edemiyorsun. Neden? | Kontrast | Main | ? | ? | ? | Risk: kimliği baştan daraltıyor (5. script) |
+| 3 | İngilizce sohbetlerin neden hep yüzeysel kalıyor? | Başarısızlığın adı | Main | ? | ? | ? | |
 | 4 | İngilizce nasıl derin sohbet edebilirsin? | Arzu | Sadece trial reel | ? | ? | ? | Risk: başarısızlık değil çözüm söylüyor, video ise sebebi gösteriyor |
 | 5 | İngilizce derin sohbet etmene ne engel oluyor? | Soru kelimesi | Aday | ? | ? | ? | Kullanıcının önerisi |
 
