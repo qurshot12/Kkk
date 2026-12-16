@@ -36,7 +36,7 @@ Bedel: söyleniş de değiştiği için skip rate farkının hepsi ekran yazıs�
 ### R1. Yüzeysel sohbet
 - **Ekran yazısı (aday):** Neden İngilizce sohbetin yüzeysel kalıyor?
 - **Hook:** İngilizce sohbetin yüzeysel kalıyorsa, sebebi az kelime bilmen değil. Az konuşman da değil.
-- **Canlı test:** "the way" yapısıyla (cümle seçilecek). Kullanıcının dersteki gözlemi: B1–B2 öğrencilerin aklına gelmesi gerekirken "The way he talks is annoying" gibi cümleler konuşmada gelmiyor.
+- **Canlı test:** "the way" yapısıyla (cümle seçilecek). Potansiyel aday: "We need to change this" diyebiliyorsun, ama "Bu işi yapış şeklimizi değiştirmemiz lazım" demek istediğinde... → "We need to change the way we do this." (iş hayatından, ideal müşteriye uygun) Kullanıcının dersteki gözlemi: B1–B2 öğrencilerin aklına gelmesi gerekirken "The way he talks is annoying" gibi cümleler konuşmada gelmiyor.
 - Gerisi (lock-in, benzetme, CTA): 3. scriptteki gibi, kullanıcı onaylayınca işlenecek.
 
 ## Video içine denenecekler
