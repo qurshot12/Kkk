@@ -159,3 +159,23 @@ Bu örnekteki gibi kanalları senin için derledim, KANAL yaz göndereyim.
 **CTA:** Bu eksiğini kapatabilmen için kaliteli kanallar derledim. Yorumlara KANAL yaz, göndereyim.
 
 > Çekim notu: Body 1'de Türkçe cümleyi ekrana yaz, kısa bir duraksama ver, sonra İngilizcesini göster. Şarkı kısmında "We will, we will..." ekranda; kısa duraksama, sonra "rock you". Şarkının kaydını çalma (telif), sözü sen söyle.
+
+## 9. Yüzeysel sohbet (rabbit hole R1, "the way" canlı testi)
+
+**Ekran yazısı:** Neden İngilizce sohbetin yüzeysel kalıyor?
+
+**Hook:** İngilizce sohbetin yüzeysel kalıyorsa, sebebi az kelime bilmen değil. Az konuşman da değil.
+
+**Lock-in:** Bunu sana tek bir cümleyle kanıtlayacağım.
+
+**Body 1 (canlı test):** Mesela "I didn't like him" diyebiliyorsun. Ama "Benle konuşma şeklini sevmedim" demek istediğinde tıkanıyorsun. Oysa İngilizcesi şu: "I didn't like the way he talked to me." Bu cümlede bilmediğin tek bir kelime yok. Demek ki sorun kelime değil.
+
+**Rehook:** Kelimeler kafanda var ama neden birleştiremiyorsun?
+
+**Body 2 (benzetme):** Yemek yapmayı bilmeyen birine bütün malzemeleri ver, yine yemek yapamaz çünkü nasıl ve ne zaman atacağını yeterince görmedi.
+
+**CTA:** Sen de bu eksiğini kapatabil diye kanalları derledim. Yorumlara KANAL yaz, göndereyim.
+
+> Çekim notu: Body 1'de Türkçe cümleyi ekrana yaz, kısa bir duraksama ver, sonra İngilizcesini göster. Main hesaptan paylaşılacak.
+
+---

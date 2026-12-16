@@ -43,7 +43,7 @@ Bedel: söyleniş de değiştiği için skip rate farkının hepsi ekran yazıs�
 - **Body 1 kapanışı:** Bu cümlede bilmediğin tek bir kelime yok. Demek ki sorun kelime değil. (3. scriptteki gibi)
 - **Rehook:** Kelimeler kafanda var ama neden birleştiremiyorsun?
 - **Benzetme:** Yemek yapmayı bilmeyen birine bütün malzemeleri ver, yine yemek yapamaz çünkü nasıl ve ne zaman atacağını yeterince görmedi. (Açıklama cümlesi yok: 3. videoda izleyici en çok "İngilizce de aynı..." bağlantısında çıkmıştı.)
-- **CTA:** Sen de bu eksiğini kapatabil diye kanalları derledim. Yorumlara KANAL yaz, göndereyim. (Kullanıcının cümlesi "Sen de bu eksiğini kapatabil diye kanallar..." yarım kaldı; devamı 3. scriptten, onay bekliyor.)
+- **CTA:** Sen de bu eksiğini kapatabil diye kanalları derledim. Yorumlara KANAL yaz, göndereyim. (Onaylandı. Bitmiş hali: video-scripts.md, 9. script.)
 
 ## Video içine denenecekler
 - "Kelimeler kafanda var ama birleştiremiyorsun" acısı videonun içinde (öneri: canlı testin hemen ardından). Ekran yazısında tutmadı ama satış getirdi; A2–B2 herkes yaşıyor.
