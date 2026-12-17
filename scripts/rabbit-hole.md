@@ -65,6 +65,11 @@ Bedel: söyleniş de değiştiği için skip rate farkının hepsi ekran yazıs�
 4. 0b'de kanıt: gerçek öğrenci sonucu (haftada 1 ders, 3 ayda politika tartışmak). Ders satmadan dersin işe yaradığını gösteriyor.
 5. CTA: KANAL.
 
+## Plan (17 Aralık)
+- Yeni çekim: 9. script (Yüzeysel sohbet) ve 10. script (Havadan sudan). Main'den.
+- Eski videolar (3. video, 0, 0b) değiştirilip trial reel olarak denenecek.
+- Hibrit (daraltma eklenmiş video): şimdilik bırakıldı.
+
 ## Video içine denenecekler
 - "Kelimeler kafanda var ama birleştiremiyorsun" acısı videonun içinde (öneri: canlı testin hemen ardından). Ekran yazısında tutmadı ama satış getirdi; A2–B2 herkes yaşıyor.
 
