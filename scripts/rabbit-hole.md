@@ -24,7 +24,7 @@ Bedel: söyleniş de değiştiği için skip rate farkının hepsi ekran yazıs�
 
 | # | Ekran yazısı | Paket farkı | Durum | Skip rate | KANAL | Satış görüşmesi | Not |
 |---|---|---|---|---|---|---|---|
-| K | Neden İngilizce derin sohbet edemiyorsun? | Kontrol: 3. videonun birebir tekrarı | Main, önce bu: formülü doğrulama | ? | ? | ? | İlk paylaşım 22 Kasım: skip %51. Tekrar ~24 gün sonra |
+| K | Neden İngilizce derin sohbet edemiyorsun? | Kontrol: 3. videonun birebir tekrarı | Trial reel olarak tekrar paylaşıldı: TUTTU (formül doğrulandı) | ? (rakam bekleniyor) | ? | ? | İlk paylaşım 22 Kasım: skip %51. Tekrar ~24 gün sonra |
 | 1 | İngilizce sohbetin neden hep havadan sudan kalıyor? | Sahne | Main | ? | ? | ? | |
 | 2 | İngilizce konuşuyorsun ama derin sohbet edemiyorsun. Neden? | Kontrast | Main | ? | ? | ? | Risk: kimliği baştan daraltıyor (5. script) |
 | 3 | Neden İngilizce sohbetin yüzeysel kalıyor? | Başarısızlığın adı | Main (R1 ile) | ? | ? | ? | Kullanıcının hali; ilk öneri "İngilizce sohbetlerin neden hep yüzeysel kalıyor?" idi |
@@ -67,7 +67,7 @@ Bedel: söyleniş de değiştiği için skip rate farkının hepsi ekran yazıs�
 
 ## Plan (17 Aralık)
 - Yeni çekim: 9. script (Yüzeysel sohbet) ve 10. script (Havadan sudan). Main'den.
-- Eski videolar (3. video, 0, 0b) değiştirilip trial reel olarak denenecek.
+- Eski videolar (0, 0b) değiştirilip trial reel olarak denenecek. 3. video trial reel olarak tekrar paylaşıldı ve orada da tuttu.
 - Hibrit (daraltma eklenmiş video): şimdilik bırakıldı.
 
 ## Video içine denenecekler
