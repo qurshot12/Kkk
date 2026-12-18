@@ -52,7 +52,7 @@ Kullanıcı iki fikri "5" diye numaralamıştı; burada 5a ve 5b oldu.
 > ingilizce bol bol konyşsan da konuşman gelişmicek nasıl spor salonuna gidiyorsun rastgele ağırlık kaldırıyorsun o gün arkadaşlarla antrenmanı bitiyiorsun ama kaslı bi sporcu olman için kademe kademe ağırlıkları arttırıyor olman lazım o yüzden yerinde sayıyorsun yoksa ingilizce bilmediğinden değil.
 
 - **Öz:** Çok konuşmak yetmez, kademeli artırmak lazım (kas benzetmesi).
-- **Not:** Kas benzetmesi satış görüşmelerinde ikna ediyor. Ama 5. script ("Neden çok konuşmak İngilizceni geliştirmiyor?") aynı konuda mekanizma hook'u yüzünden tutmadı; hook yaşanan bir başarısızlıkla açılmalı ("yerinde sayıyorsun" gibi).
+- **Not:** Kullanıcının görüşü: 5. script bir kural gibiydi, bu daha kişisel ("yerinde sayıyorsun", spor salonu sahnesi), o yüzden tutabilir. Kas benzetmesi satış görüşmelerinde ikna ediyor. Dikkat: 5. script ("Neden çok konuşmak İngilizceni geliştirmiyor?") aynı konuda mekanizma hook'u yüzünden tutmadı; hook yaşanan bir başarısızlıkla açılmalı ("yerinde sayıyorsun" gibi).
 
 ## D. İş hayatı
 
@@ -80,7 +80,7 @@ Kullanıcı iki fikri "5" diye numaralamıştı; burada 5a ve 5b oldu.
 > ingilizcede asla istediğin seviyeye gelemiceksin. çünkü beklentilerin saçma. ben basketbol oynuyorum mesela kendimi micheal jordan lebron james ile kıyaslamıyorum. asla gelemeyeceğim o seviyeye mesela. sen de gidiyorsun emma watson videosuna bakıp diyorsun ne güzel feminizm hakkında konuşuyor keşke ben de konuşabilsem o kadın kaç senedir sektörüde feminist ve sinema çekiyor sen nası ona yetişebilirsin ki çok saçma. 30 senedir o dili konuşuyo. sen nası bi numara yapcan da onun gibi olcan sence gerçekçi mi bu.
 
 - **Öz:** Kendini native ünlülerle kıyaslıyorsun, bu yüzden hiç yeterli hissetmiyorsun.
-- **Not:** "Asla istediğin seviyeye gelemeyeceksin" çok güçlü bir kontrast hook. Emma Watson sahnesi somut ve tanıdık. Ama "beklentilerin saçma" kahraman ilkesine ters (yargı); suç izleyiciden alınmalı (ör. kıyas hatası herkesin düştüğü bir tuzak gibi).
+- **Not:** "Asla istediğin seviyeye gelemeyeceksin" çok güçlü bir kontrast hook. Emma Watson sahnesi somut ve tanıdık. Ama "beklentilerin saçma" kahraman ilkesine ters (yargı); suç izleyiciden alınacak (kullanıcıyla anlaşıldı, ham metin bilinç akışıydı).
 
 ## F. Performans kaygısı
 
@@ -88,4 +88,4 @@ Kullanıcı iki fikri "5" diye numaralamıştı; burada 5a ve 5b oldu.
 > aksan muhabbeti bizi neden tribe sokuyor? kendi dilini konuşmak yürümek gibi bir şeyken ikinci bi dil gitar alıp çalmayı öğrenmek gibi o yüzden insan içinde performans sergiliyor gibi hissedip tribe giriyoruz. evde şarkı söylemeye utanmazsın ama insan içinde çekinirsin vs.(çok kabaca oldu bu netleştiremedim)
 
 - **Öz:** İkinci dil konuşmak sahnede performans gibi geliyor, bu yüzden aksan kaygısı.
-- **Not:** "Evde şarkı söylemeye utanmazsın ama insan içinde çekinirsin" herkesin hayatından somut bir sahne, en güçlü parça bu. Quiz'deki Sahne Korkusu metniyle (gitar) aynı dünya. Aksan ESL'de çok işlenen bir konu, özgül bir açı gerekebilir. Kullanıcı netleştiremediğini söyledi.
+- **Not:** "Evde şarkı söylemeye utanmazsın ama insan içinde çekinirsin" herkesin hayatından somut bir sahne, en güçlü parça bu. Quiz'deki Sahne Korkusu metniyle (gitar) aynı dünya. Aksan ESL'de çok işlenen bir konu, özgül bir açı gerekebilir. Kullanıcı netleştiremediğini söyledi. Ortak düşman burada doğal: kötü performansı yargılayan insanlar (aksanla dalga geçenler, videolara bile saldıran yorumcular).
