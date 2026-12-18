@@ -25,11 +25,11 @@ Bedel: söyleniş de değiştiği için skip rate farkının hepsi ekran yazıs�
 | # | Ekran yazısı | Paket farkı | Durum | Skip rate | KANAL | Satış görüşmesi | Not |
 |---|---|---|---|---|---|---|---|
 | K | Neden İngilizce derin sohbet edemiyorsun? | Kontrol: 3. videonun birebir tekrarı | Trial reel olarak tekrar paylaşıldı: TUTTU (formül doğrulandı) | ? (rakam bekleniyor) | ? | ? | İlk paylaşım 22 Kasım: skip %51. Tekrar ~24 gün sonra |
-| 1 | İngilizce sohbetin neden hep havadan sudan kalıyor? | Sahne | Main | ? | ? | ? | |
+| 1 | İngilizce sohbetin neden hep havadan sudan kalıyor? | Sahne | Bırakıldı | ? | ? | ? | "Havadan sudan" da yargılayıcı etiket (9. scriptin dersi) |
 | 2 | İngilizce konuşuyorsun ama derin sohbet edemiyorsun. Neden? | Kontrast | Main | ? | ? | ? | Risk: kimliği baştan daraltıyor (5. script) |
 | 3 | Neden İngilizce sohbetin yüzeysel kalıyor? | Başarısızlığın adı | Main (R1 ile) | %70 | ? | ? | 9. script olarak çekildi: TUTMADI. Olası sebep: "yüzeysel" müşterinin kelimesi değil ve izleyiciye bir yargı gibi geliyor; "derin sohbet" ise bir arzu |
 | 4 | İngilizce nasıl derin sohbet edebilirsin? | Arzu | Sadece trial reel | ? | ? | ? | Risk: başarısızlık değil çözüm söylüyor, video ise sebebi gösteriyor |
-| 5 | İngilizce derin sohbet etmene ne engel oluyor? | Soru kelimesi | Aday | ? | ? | ? | Kullanıcının önerisi |
+| 5 | İngilizce derin sohbet etmene ne engel oluyor? | Soru kelimesi | Güçlü aday | ? | ? | ? | Kullanıcının önerisi. Kahraman çerçevesine en uygun: arzu (derin sohbet) + engel, yargı yok |
 
 ## Yeni videolar (taslak)
 
@@ -45,7 +45,7 @@ Bedel: söyleniş de değiştiği için skip rate farkının hepsi ekran yazıs�
 - **Benzetme:** Yemek yapmayı bilmeyen birine bütün malzemeleri ver, yine yemek yapamaz çünkü nasıl ve ne zaman atacağını yeterince görmedi. (Açıklama cümlesi yok: 3. videoda izleyici en çok "İngilizce de aynı..." bağlantısında çıkmıştı.)
 - **CTA:** Sen de bu eksiğini kapatabil diye kanalları derledim. Yorumlara KANAL yaz, göndereyim. (Onaylandı. Bitmiş hali: video-scripts.md, 9. script.)
 
-**R1 sonucu (9. script): skip %70, tutmadı.** Ayrıntı ve ders: CLAUDE.md, Öğrenilenler.
+**R1 sonucu (9. script): skip %70, tutmadı.** Ayrıntı ve ders: CLAUDE.md, Öğrenilenler. İlke: izleyici kahraman, yargılanmaz; hook arzuyu ve engeli söyler, kusuru değil. R2 (10. script) aynı riskte: ekran yazısı ve hook "derin sohbet"e dönmeli.
 
 ### R2. Havadan sudan
 - **Ekran yazısı:** İngilizce sohbetin neden hep havadan sudan kalıyor?
