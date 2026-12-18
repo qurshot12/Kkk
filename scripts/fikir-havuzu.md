@@ -1,0 +1,91 @@
+# Fikir havuzu (yürüyüş notları, 18 Aralık)
+
+Kullanıcının yürürken ön kameraya kendi kendine anlattığı ham fikirler. Ham metin kelimesi kelimesine korunur; "Öz" ve "Not" satırları Claude'un. Scripti kullanıcı yazar.
+
+Kullanıcı iki fikri "5" diye numaralamıştı; burada 5a ve 5b oldu.
+
+## Genel bakış
+
+| Kategori | Fikirler | Quiz profili | Aile |
+|---|---|---|---|
+| A. Yeterince görmemek (maruz kalma) | 7 | Altyazıcı, Parça Toplayan | Derin sohbet (rabbit hole) |
+| B. Risk almamak, konfor kalıpları | 1, 6 | İçinden Konuşan, Konfor Kaptanı | Derin sohbet (rabbit hole) |
+| C. Kademeli zorlamamak (kas) | 8, 9 | Konfor Kaptanı, Son Düzlükte | Derin sohbet |
+| D. İş hayatı: prova ve hazırlık | 3, 5b | Provasız Sahneye Çıkan | İş (ideal müşteri) |
+| E. Beklenti ve motivasyon | 4, 5a | — | Yeni aile (zihniyet) |
+| F. Performans kaygısı, aksan | 2 | Sahne Korkusu | Yeni aile (kaygı) |
+
+---
+
+## A. Yeterince görmemek
+
+### 7. Uzun cümleler, çırak ve usta
+> ingilzice uzun cümlelerde zorlanıyorsun ama kurmadığın için değil asıl sebebi o cümleleri yeterince görmedin. çırak ustayı yeterince izlemeden işi nası öğrenecek, vahiy mi gelecek. sıra kendisine gelince taklit edecek bir şeyi de kalmıyor. önce anlicak şekilde görmen lazım ondan sonra konuşma geliyor.
+
+- **Öz:** Uzun cümle kuramamanın sebebi kurmamak değil, görmemek.
+- **Not:** "Kısa cümlelerle konuşabiliyorum ama uzun cümle kuramıyorum" müşterinin kendi şikayeti (CLAUDE.md). Çırak-usta somut bir sahne, yemek benzetmesine alternatif. "Vahiy mi gelecek" mizah katıyor. Ana mesajla birebir aynı, sadece paket farklı.
+
+## B. Risk almamak
+
+### 1. Derin sohbet: asıl sebep risk
+> ingilizce derin sohbet edemiyorsan asıl sebebi yeterince kelime bilmemen değil. yeterince risk almıyorsun. riskten kastımız hep konfor alanındaki kalıpları kullanıyor nası olsa kurtarıyor vs vs diye.
+
+- **Öz:** Tutan hook aynen, ama sebep "görmemek" yerine "risk almamak".
+- **Not:** Rabbit hole için ideal: kapı (hook) kanıtlanmış, değişen gövde. Kanıt için canlı test yerine "kurtaran kalıplar" örneği olabilir ("It was good", "I'm fine"). Amerika'daki öğrenci hikayesi tam bu (hep kısa kalıplarla cevap veriyordu).
+
+### 6. "İngilizcen aslında iyi"
+> text hook: ingilizcen aslında iyi
+> ingilizcen aslında iyi sanmasan da iyi ama ona rağmen yine donuyorsun işte arkadaş ortamında sagip olduğun ingilizcenin hakkını veremiyorsun sebebi yeterince przatik yapmaman değil asıl sebebi risk almamak.
+
+- **Öz:** İzleyiciyi övüyor, sonra donma acısı, sebep risk.
+- **Not:** Kahraman ilkesinin tam tersi değil, tam kendisi: yargı yerine takdir. Çoğu kişi İngilizcesini kötü sanıyor, "aslında iyi" merak açar. Kısa ve tek bakışta okunuyor.
+
+## C. Kademeli zorlamamak
+
+### 8. Türkçedeki özgüven ve mizah
+> derin sohbet edemiyorsun türkçedeki özgüven ve mizah kavuşamıyorsun bunun için dersler aldın ama yine gelemedin çünkü bariz sebebi var o da şu gittikçe zorlaştırmıyorsun. özellikle anladığını sandığın şeyleri de anlamıyorsun.
+
+- **Öz:** Ders almış ama Türkçedeki rahatlığa ulaşamamış kişi; sebep zorluğu artırmamak.
+- **Not:** Quiz'deki "Son Düzlükte" profiliyle aynı. "Dersler aldın ama" para harcamış birini çağırıyor (alıcı). Dikkat: "anladığını sandığın şeyleri anlamıyorsun" yargılayıcı gelebilir.
+
+### 9. Çok konuşmak, rastgele ağırlık
+> ingilizce bol bol konyşsan da konuşman gelişmicek nasıl spor salonuna gidiyorsun rastgele ağırlık kaldırıyorsun o gün arkadaşlarla antrenmanı bitiyiorsun ama kaslı bi sporcu olman için kademe kademe ağırlıkları arttırıyor olman lazım o yüzden yerinde sayıyorsun yoksa ingilizce bilmediğinden değil.
+
+- **Öz:** Çok konuşmak yetmez, kademeli artırmak lazım (kas benzetmesi).
+- **Not:** Kas benzetmesi satış görüşmelerinde ikna ediyor. Ama 5. script ("Neden çok konuşmak İngilizceni geliştirmiyor?") aynı konuda mekanizma hook'u yüzünden tutmadı; hook yaşanan bir başarısızlıkla açılmalı ("yerinde sayıyorsun" gibi).
+
+## D. İş hayatı
+
+### 3. Mülakat ve iş: prova yapmamak
+> iş hayatında ingilizce konuşurken zorlanmanın sebebi/ ingilizce mülakattan elenmenin sebebi ingilizcenin yetersiz olması değil. prova ve hazırlık yapmaman. ingilizce testimizde de vardı hatırlarsan o muhabbet.
+
+- **Öz:** Mülakatta elenmenin sebebi İngilizce değil, prova.
+- **Not:** Tutan format ("asıl sebebi X değil"), ideal müşteri. Kullanıcının kendi deneyimi (16 yıl, önemli görüşme öncesi prova) kanıt olur. Saklanan canlı test adayı burada kullanılabilir: "We need to change the way we do this."
+
+### 5b. Senden kötü konuşan arkadaşın
+> ingilizcen iyi ama kendini toplantılarda sunumlarda gösteremiyorsun.bi arkadaşın var senin kadar iyi değil ama bir şekilde hallediyor ama sen kendi potansiyelini türkçedeki gibi yansıtamıyorsun. bu işi çözmezsen geleceğin sıkıntıya düşecek ousaki aranızdaki tek fark onun farkında olmadan hazır olması. prova yapmak ve risk almak yani.
+
+- **Öz:** Senden zayıf İngilizcesi olan iş arkadaşın senden iyi idare ediyor; fark hazırlık.
+- **Not:** Çok somut ve acıtan bir sahne (herkesin bir "o arkadaşı" var). Hem övüyor ("İngilizcen iyi") hem korku veriyor (gelecek). İdeal müşteriye en çok dokunan fikir olabilir.
+
+## E. Beklenti ve motivasyon
+
+### 4. Cılız kaslarla ağır kaldırmak
+> ingilizce öğrenirken çok yüksek hayaller kurmak cılız kaslarla çok yüksek ağırlık kaldırmaya çalışmaya benziyor garanti hüsran. bu seni spordan soğutur sen spora gitsen sürekli nihai kaslı imaja hayal etsen bi süre sonra soğursun ama şuanki haline bak de ki ben bi beş kilo yağlarımdan kurtulim bak bunu yaparsın işte 3 aylık çizelgede yaparsın. çünkü bunu başarabilirsin nbunu başarırsan ingilizce öğreniyorum hissi gelcek sonra bırakmazsın çorap söküğü gibi gelir gözünde büyüklüğü azalır.
+
+- **Öz:** Büyük hedef soğutur, küçük ulaşılabilir hedef seni devam ettirir.
+- **Not:** Kas benzetmesi yine. "Ben bi beş kilo yağlarımdan kurtulayım" çok somut. KANAL CTA'sıyla bağı zayıf; bu ailede başka bir lead magnet gerekebilir.
+
+### 5a. Emma Watson ile kıyaslamak
+> ingilizcede asla istediğin seviyeye gelemiceksin. çünkü beklentilerin saçma. ben basketbol oynuyorum mesela kendimi micheal jordan lebron james ile kıyaslamıyorum. asla gelemeyeceğim o seviyeye mesela. sen de gidiyorsun emma watson videosuna bakıp diyorsun ne güzel feminizm hakkında konuşuyor keşke ben de konuşabilsem o kadın kaç senedir sektörüde feminist ve sinema çekiyor sen nası ona yetişebilirsin ki çok saçma. 30 senedir o dili konuşuyo. sen nası bi numara yapcan da onun gibi olcan sence gerçekçi mi bu.
+
+- **Öz:** Kendini native ünlülerle kıyaslıyorsun, bu yüzden hiç yeterli hissetmiyorsun.
+- **Not:** "Asla istediğin seviyeye gelemeyeceksin" çok güçlü bir kontrast hook. Emma Watson sahnesi somut ve tanıdık. Ama "beklentilerin saçma" kahraman ilkesine ters (yargı); suç izleyiciden alınmalı (ör. kıyas hatası herkesin düştüğü bir tuzak gibi).
+
+## F. Performans kaygısı
+
+### 2. Aksan, gitar, evde şarkı
+> aksan muhabbeti bizi neden tribe sokuyor? kendi dilini konuşmak yürümek gibi bir şeyken ikinci bi dil gitar alıp çalmayı öğrenmek gibi o yüzden insan içinde performans sergiliyor gibi hissedip tribe giriyoruz. evde şarkı söylemeye utanmazsın ama insan içinde çekinirsin vs.(çok kabaca oldu bu netleştiremedim)
+
+- **Öz:** İkinci dil konuşmak sahnede performans gibi geliyor, bu yüzden aksan kaygısı.
+- **Not:** "Evde şarkı söylemeye utanmazsın ama insan içinde çekinirsin" herkesin hayatından somut bir sahne, en güçlü parça bu. Quiz'deki Sahne Korkusu metniyle (gitar) aynı dünya. Aksan ESL'de çok işlenen bir konu, özgül bir açı gerekebilir. Kullanıcı netleştiremediğini söyledi.
