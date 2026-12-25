@@ -103,7 +103,7 @@ Bu örnekteki gibi kanalları senin için derledim, KANAL yaz göndereyim.
 
 **Hook:** İngilizce toplantı ve mülakatlarda kilitleniyorsan sorun sende değil.
 
-**Lock-in:** Önemli durumlarda insan Türkçede bile kitlenir. İngilizce daha zayıf ve daha az reflekse oturduğu için daha da çok kitlenirsin. Ben 16 yıldır aktif İngilizce kullanıyorum, ama önemli bir pazarlıktan ya da müdürle görüşmeden önce hâlâ kafamda ne söyleyeceğimi ana hatlarıyla belirleyip prova yapıyorum.
+**Lock-in:** Önemli durumlarda insan Türkçede bile kitlenir. İngilizce daha zayıf ve daha az reflekse oturduğu için daha da çok kitlenirsin. Ben 16 yıldır aktif İngilizce kullanıyorum, ama önemli bir pazarlıktan ya da müdürle görüşmeden önce hâlâ kafamda ne söyleyeceğimi ana hatlarıyla belirleyip prova yapıyorum. **(Doğru değil, kullanıcı şu an İngilizce toplantıya girmiyor; değiştirilmeli.)**
 
 **Body:** Asıl sorun bu senaryolara hazırlıksız olman. Bir planın yok. Mesela mülakatta soruları nasıl cevaplayacağınla ilgili stratejin var mı? Yaygın sorulara verilecek cevaplara hakim misin? Tıkandığında profesyonel bir şekilde zaman kazanmayı biliyor musun?
 
@@ -228,7 +228,7 @@ Bu örnekteki gibi kanalları senin için derledim, KANAL yaz göndereyim.
 
 **Arkadaş sahnesi:** Bi arkadaşın var, senin kadar iyi değil ama toplantıda bir şekilde hallediyor. Aranızdaki tek fark, onun farkında olmadan hazır olması.
 
-**Kanıt:** 16 yıldır İngilizce konuşuyorum ve önemli bir toplantıdan önce hâlâ prova yapıyorum.
+**Kanıt:** 16 yıldır İngilizce konuşuyorum ve önemli bir toplantıdan önce hâlâ prova yapıyorum. **(Doğru değil, kullanılamaz.)**
 
 **CTA:** (karar bekliyor: KANAL mı, REHBER mi)
 
