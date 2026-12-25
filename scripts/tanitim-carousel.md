@@ -22,6 +22,12 @@ Teşhis ettiğimiz sorunlarına spesifik çözümler buluyoruz. Tek başına der
 **4.** kademe kademe zorlaştırıyoruz. konfor alanında kalırsan, ilerleyemezsin.(hedefine ulaşamazsın.
 Diyelim ki sporda öğrenme tamamen kas geliştirmeye benziyor şu an 10kg kaldırıyorsun diyelim 20kg kaldırabilmen için kademe kademe ağırlık artırıyoruz. Böylelikle hedeflediğin konuşma seviyesine en pratik/hızlı şekilde gelmiş oluyoruz
 
+## Sadeleştirilmiş hal (25 Aralık 2026, kelimesi kelimesine)
+
+**1.** Sorunlarını teşhis ediyoruz. Doktor şikayetlerini dinlemeden ilaç yazamaz. Derin sohbet edemiyorum bir sürü insanın problemi ama herkesin neden yapamadığı farklı. O yüzden önce sana neyin engel olduğunu buluyoruz.
+
+**2.** İlaç yazıyorum sorunlarına spesifik çözümler buluyoruz. daha kısa sürede  daha çok sonuç almak için spesifikleşiyoruz. Bacak antrenmanı da yapmak lazım ama omuz sakatlığın varsa önceliğimiz omzun.
+
 ## İlk notlardan eski bir madde (taslakta yok)
 3. Yoğunluğuna ve hayat tarzına uygun bir çalışma tarzı seçiyoruz. Sürdüremedikten sonra en iyi metot bile anlamsız.
 
