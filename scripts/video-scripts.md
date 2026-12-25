@@ -209,3 +209,27 @@ Bu örnekteki gibi kanalları senin için derledim, KANAL yaz göndereyim.
 > Çekim notu: Body 1'de Türkçe cümleyi ekrana yaz, kısa bir duraksama ver, sonra İngilizcesini göster. Main hesaptan paylaşılacak; 9. scriptten sonra yayınla, 9.'nun izlenme grafiğinde rehook ya da benzetmede düşüş varsa önce o kısmı düzelt.
 
 ---
+
+---
+
+## 11. İş hayatı: senden kötü konuşan arkadaş (taslak, kullanıcı yeniden yazacak)
+
+> Claude'un kullanıcının isteğiyle yaptığı örnek iskelet. Cümlelerin çoğu kullanıcının notlarından (fikir havuzu 5b, hooks.md) ve onaylı kalıplardan; [B] = Claude'un eklediği. Kullanıcı kendi metnini yazacak, sonra birlikte editlenecek.
+
+**Ekran yazısı (seçenek):** A) İngilizcen iyi ama toplantıda neden kendini gösteremiyorsun? (5b) · B) Toplantıda İngilizcen neden yetmiyor? [B]
+
+**Hook:** İş hayatında İngilizcen yetersiz kalıyorsa, sebebi İngilizcenin kötü olması değil.
+(Karar: "iş hayatında" kalır; genel "İngilizcen yetersiz kalıyorsa" soyut, sıradan ve toplantı canlı testiyle kopuk. Geniş tutmak istenirse yeri ekran yazısı. "Özgüven ve provasızlık" hook'tan çıktı: cevabı erken veriyor, "özgüven" etiket gibi ve çok işlenmiş.)
+
+**Canlı test:** Mesela toplantıda "We should change this" [B] diyebiliyorsun. Ama "Bunu yapma şeklimizi değiştirmemiz lazım" demek istediğinde tıkanıyorsun. Oysa İngilizcesi şu: "We need to change the way we do this." Bu cümlede bilmediğin tek bir kelime yok.
+(Alternatif: "Ne demek istediğimi anlatamadım" → "I couldn't explain what I meant.")
+
+**Rehook:** Kelimeler kafanda var ama neden birleştiremiyorsun?
+
+**Arkadaş sahnesi:** Bi arkadaşın var, senin kadar iyi değil ama toplantıda bir şekilde hallediyor. Aranızdaki tek fark, onun farkında olmadan hazır olması.
+
+**Kanıt:** 16 yıldır İngilizce konuşuyorum ve önemli bir toplantıdan önce hâlâ prova yapıyorum.
+
+**CTA:** (karar bekliyor: KANAL mı, REHBER mi)
+
+> Açık sorular: "Bu işi çözmezsen geleceğin sıkıntıya düşecek" eklensin mi (korku tonu, kahraman ilkesi)? "Farkında olmadan hazır" merak mı açar, kafa mı karıştırır? Kanıt ile CTA arası köprü cümlesi (kullanıcı yazacak).
