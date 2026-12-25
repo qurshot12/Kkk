@@ -13,7 +13,7 @@
 - Kısa cümlelerle konuşabiliyorsun ama uzun cümle kuramıyorsun.
 - Kafanda iyi konuşuyorsun ama ağzını açınca konuşamıyorsun.
 - İngilizce toplantıda kitleniyorsan, sebebi İngilizcen değil.
-- 16 yıldır İngilizce konuşuyorum ve önemli bir toplantıdan önce hâlâ prova yapıyorum.
+- 16 yıldır İngilizce konuşuyorum ve önemli bir toplantıdan önce hâlâ prova yapıyorum. **(KULLANMA: doğru değil, kullanıcı şu an İngilizce toplantıya girmiyor.)**
 - İngilizce konuşurken tıkanıyorsan sorun İngilizcende olmayabilir.
 - Neden İngilizce konuşman kafandaki gibi olmuyor?
 
