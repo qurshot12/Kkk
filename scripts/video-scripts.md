@@ -247,12 +247,12 @@ Sunum,toplantı,mülakat gibi senaryolara yeterince hazırlanmadın. Provasız s
 Daha akıcı olmak için toplantıda ve sunumlarda kendini denemen gerekiyor ama prova yapmadığın için deneyemiyorsun. Özgüven kendine inanınca gelmez ancak yapabildiğini gördükçe gelir bu yüzden önce hazırlanıp prova yapmalı sonra risk alıp özgüven kazanmalısın.
 İş hayatındaki senaryolara hazırlanabilmen için veya prova yapabilmen için falan filan hazırladım X yaz göndereyim.
 
-### 11. script: çalışma hali (onaylı değişiklikler işlendi)
+### 11. script: son hal
 
 İngilizcen iş hayatında yetersiz kalıyorsa sebebi İngilizcenin kötü olması değil.
-Kendini istediğin gibi anlatabilmek istiyorsun ama ne söyleyeceğini bulana kadar fırsat kaçıyor. Bu yüzden türkçedeki sen ile ingilizcedeki sen arasında fark iyice açılıyor.
+Kendini Türkçedeki gibi anlatmak istiyorsun ama ne söyleyeceğini bulana kadar fırsat kaçıyor. Bu yüzden Türkçedeki sen ile İngilizcedeki sen arasında fark iyice açılıyor.
 Asıl sebep çok daha basit.
-Sunum,toplantı,mülakat gibi senaryolara yeterince hazırlanmadın. Provasız sahne yapan müzisyenin eli ayağı birbirine dolaşır.
-[CTA]
+Sunum,toplantı,mülakat gibi senaryolara yeterince hazırlanmadın. Provasız sahneye çıkan müzisyenin eli ayağı birbirine dolaşır.
+İş hayatındaki senaryolara hazırlanabilmen için rehber hazırladım. Rehber yaz göndereyim.
 
-> Onaylananlar: "özgüvenin kayboluyor" silindi, arkadaş sahnesi silindi, "senin için de geçerli" silindi, risk bölümü ve özgüven cümlesi tamamen çıktı (özgüven cümlesi fikir havuzunda), "doğru ifadeyi arıyorsun" çıktı, "Bunun 2 sebebi var" → "Asıl sebep çok daha basit." Kanıt cümlesi kaldırıldı (müzisyen benzetmesi yeterli). Açık: CTA takeaway'i.
+> Onaylananlar: "özgüvenin kayboluyor" silindi, arkadaş sahnesi silindi, "senin için de geçerli" silindi, risk bölümü ve özgüven cümlesi tamamen çıktı (özgüven cümlesi fikir havuzunda), "doğru ifadeyi arıyorsun" çıktı, "Bunun 2 sebebi var" → "Asıl sebep çok daha basit." Kanıt cümlesi kaldırıldı (müzisyen benzetmesi yeterli). CTA: REHBER → prova defteri (`tools/prova-defteri.html`). Video yayınlanmadan önce araç Netlify'da yayında, ManyChat'te REHBER anahtar kelimesi kurulu olmalı.
