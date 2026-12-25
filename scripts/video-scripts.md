@@ -234,3 +234,15 @@ Bu örnekteki gibi kanalları senin için derledim, KANAL yaz göndereyim.
 
 > Kararlar (25 Aralık): Canlı test bu videodan çıkıyor, arkadaş sahnesi kalıyor (ikisi birlikte kopuk: canlı test "kalıbı görmedin" diyor, arkadaş sahnesi "prova yapmadın"; iki farklı sebep). Canlı testle birlikte "Kelimeler kafanda var" rehook'u da gider (o da maruz kalma mantığına ait). "Bu işi çözmezsen..." cümlesi konmayacak. "Farkında olmadan hazır" şimdilik duruyor, sonra düzeltilecek. CTA belirsiz.
 > Bu videonun canlı testi arkadaş sahnesi: izleyici kendini iş arkadaşıyla kıyaslıyor. Hook'tan hemen sonra gelir. İzleyiciyi tutma işini o yapmalı ("senden kötü olan neden hallediyor?" merakı, cevap = prova, geciktirilerek).
+
+### 11. script: kullanıcının taslağı (25 Aralık, kelimesi kelimesine)
+
+İngilizcen iş hayatında yetersiz kalıyorsa sebebi İngilizcenin kötü olması değil.
+Kendini istediğin gibi anlatabilmek istiyorsun bu yüzden doğru ifadeyi arıyorsun kafanda ama ne söyleyeceğini bulana kadar fırsat kaçıyor. Bu yüzden özgüvenin kayboluyor, türkçedeki sen ile ingilzcedeki sen arasında fark iyice açılıyor.
+mesela ingilizcesi senden daha zayıf insanlar görüyorsun ama çok daha iyiler.(bu kısmı direkt atlayabiliriz tension düşüyor gibi hissettim)
+Bunun 2 sebebi var:
+1- Prova
+Sunum,toplantı,mülakat gibi senaryolara yeterince hazırlanmadın. Provasız sahne yapan müzisyenin eli ayağı birbirine dolaşır, senin için de geçerli. Çok küçük yaştan beri İngilizce konuşuyorum ama önemli bir mülakata girecek olsam bunun için hazırlanırdım(bunun için hazırlanırdım fazla zayıf kaldı gibi).
+2- Risk
+Daha akıcı olmak için toplantıda ve sunumlarda kendini denemen gerekiyor ama prova yapmadığın için deneyemiyorsun. Özgüven kendine inanınca gelmez ancak yapabildiğini gördükçe gelir bu yüzden önce hazırlanıp prova yapmalı sonra risk alıp özgüven kazanmalısın.
+İş hayatındaki senaryolara hazırlanabilmen için veya prova yapabilmen için falan filan hazırladım X yaz göndereyim.
