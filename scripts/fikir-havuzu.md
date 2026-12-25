@@ -89,3 +89,6 @@ Kullanıcı iki fikri "5" diye numaralamıştı; burada 5a ve 5b oldu.
 
 - **Öz:** İkinci dil konuşmak sahnede performans gibi geliyor, bu yüzden aksan kaygısı.
 - **Not:** "Evde şarkı söylemeye utanmazsın ama insan içinde çekinirsin" herkesin hayatından somut bir sahne, en güçlü parça bu. Quiz'deki Sahne Korkusu metniyle (gitar) aynı dünya. Aksan ESL'de çok işlenen bir konu, özgül bir açı gerekebilir. Kullanıcı netleştiremediğini söyledi. Ortak düşman burada doğal: kötü performansı yargılayan insanlar (aksanla dalga geçenler, videolara bile saldıran yorumcular).
+
+## Başka videoda denenecek parçalar
+- **Satış görüşmesi kanıtı (11. scriptten çıktı):** Kullanıcı Türkçe satış görüşmelerinden önce bile script çalışıyor. "Ana dilinde bile hazırlanıyorsa İngilizcede hiç hazırlanmadan giriyorsun" çıkarımını izleyiciye bıraktırır. Doğru olan tek prova kanıtı bu (kullanıcı şu an İngilizce toplantıya girmiyor).

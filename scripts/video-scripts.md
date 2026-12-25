@@ -252,8 +252,8 @@ Daha akıcı olmak için toplantıda ve sunumlarda kendini denemen gerekiyor ama
 İngilizcen iş hayatında yetersiz kalıyorsa sebebi İngilizcenin kötü olması değil.
 Kendini istediğin gibi anlatabilmek istiyorsun bu yüzden doğru ifadeyi arıyorsun kafanda ama ne söyleyeceğini bulana kadar fırsat kaçıyor. Bu yüzden türkçedeki sen ile ingilizcedeki sen arasında fark iyice açılıyor.
 Asıl sebep çok daha basit.
-Sunum,toplantı,mülakat gibi senaryolara yeterince hazırlanmadın. Provasız sahne yapan müzisyenin eli ayağı birbirine dolaşır. Çok küçük yaştan beri İngilizce konuşuyorum ama önemli bir mülakata girecek olsam bunun için hazırlanırdım.
+Sunum,toplantı,mülakat gibi senaryolara yeterince hazırlanmadın. Provasız sahne yapan müzisyenin eli ayağı birbirine dolaşır.
 Özgüven kendine inanınca gelmez, yapabildiğini gördükçe gelir.
 [CTA]
 
-> Onaylananlar: "özgüvenin kayboluyor" silindi, arkadaş sahnesi silindi, "senin için de geçerli" silindi, risk bölümü tek cümleye indi, "Bunun 2 sebebi var" → "Asıl sebep çok daha basit." Açık: kanıt cümlesi, CTA takeaway'i.
+> Onaylananlar: "özgüvenin kayboluyor" silindi, arkadaş sahnesi silindi, "senin için de geçerli" silindi, risk bölümü tek cümleye indi, "Bunun 2 sebebi var" → "Asıl sebep çok daha basit." Kanıt cümlesi kaldırıldı (müzisyen benzetmesi yeterli). Açık: CTA takeaway'i.
