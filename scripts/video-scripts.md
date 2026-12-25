@@ -232,4 +232,5 @@ Bu örnekteki gibi kanalları senin için derledim, KANAL yaz göndereyim.
 
 **CTA:** (karar bekliyor: KANAL mı, REHBER mi)
 
-> Açık sorular: "Bu işi çözmezsen geleceğin sıkıntıya düşecek" eklensin mi (korku tonu, kahraman ilkesi)? "Farkında olmadan hazır" merak mı açar, kafa mı karıştırır? Kanıt ile CTA arası köprü cümlesi (kullanıcı yazacak).
+> Kararlar (25 Aralık): Canlı test bu videodan çıkıyor, arkadaş sahnesi kalıyor (ikisi birlikte kopuk: canlı test "kalıbı görmedin" diyor, arkadaş sahnesi "prova yapmadın"; iki farklı sebep). Canlı testle birlikte "Kelimeler kafanda var" rehook'u da gider (o da maruz kalma mantığına ait). "Bu işi çözmezsen..." cümlesi konmayacak. "Farkında olmadan hazır" şimdilik duruyor, sonra düzeltilecek. CTA belirsiz.
+> Dikkat: canlı test tutan videoların motoruydu; bu videoda izleyiciyi tutma işini arkadaş sahnesi yapmalı ("senden kötü olan neden hallediyor?" merakı, cevap = prova, geciktirilerek).
