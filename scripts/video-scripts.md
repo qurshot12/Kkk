@@ -252,7 +252,7 @@ Daha akıcı olmak için toplantıda ve sunumlarda kendini denemen gerekiyor ama
 İngilizcen iş hayatında yetersiz kalıyorsa sebebi İngilizcenin kötü olması değil.
 Kendini Türkçedeki gibi anlatmak istiyorsun ama ne söyleyeceğini bulana kadar fırsat kaçıyor. Bu yüzden kendini gösteremiyorsun.
 Asıl sebep çok daha basit.
-Sunum,toplantı,mülakat gibi senaryolara yeterince hazırlanmadın. İyi bir müzisyen de sahneye provasız çıktığında batırır. Çaldığı şarkıları refleks haline getirmesi gerekiyor.
+Sunum,toplantı,mülakat gibi senaryolara yeterince hazırlanmadın. İyi bir müzisyen de sahneye provasız çıktığında batırır. Çaldığı şarkıları refleks haline getirmesi gerekiyor ki sahnede özgüvenli olabilsin.
 İş hayatındaki senaryolara hazırlanabilmen için rehber hazırladım. Rehber yaz göndereyim.
 
 > Onaylananlar: "özgüvenin kayboluyor" silindi, arkadaş sahnesi silindi, "senin için de geçerli" silindi, risk bölümü ve özgüven cümlesi tamamen çıktı (özgüven cümlesi fikir havuzunda), "doğru ifadeyi arıyorsun" çıktı, "Bunun 2 sebebi var" → "Asıl sebep çok daha basit." Kanıt cümlesi kaldırıldı (müzisyen benzetmesi yeterli). CTA: REHBER → prova defteri (`tools/prova-defteri.html`). Video yayınlanmadan önce araç Netlify'da yayında, ManyChat'te REHBER anahtar kelimesi kurulu olmalı.
