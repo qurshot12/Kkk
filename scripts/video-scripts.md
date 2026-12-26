@@ -250,7 +250,7 @@ Daha akıcı olmak için toplantıda ve sunumlarda kendini denemen gerekiyor ama
 ### 11. script: son hal
 
 İngilizcen iş hayatında yetersiz kalıyorsa sebebi İngilizcenin kötü olması değil.
-Kendini Türkçedeki gibi anlatmak istiyorsun ama ne söyleyeceğini bulana kadar fırsat kaçıyor. Bu yüzden Türkçedeki sen ile İngilizcedeki sen arasında fark iyice açılıyor.
+Kendini Türkçedeki gibi anlatmak istiyorsun ama ne söyleyeceğini bulana kadar fırsat kaçıyor. Bu yüzden kendini gösteremiyorsun.
 Asıl sebep çok daha basit.
 Sunum,toplantı,mülakat gibi senaryolara yeterince hazırlanmadın. Provasız sahneye çıkan müzisyenin eli ayağı birbirine dolaşır.
 İş hayatındaki senaryolara hazırlanabilmen için rehber hazırladım. Rehber yaz göndereyim.
