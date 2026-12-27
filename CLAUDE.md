@@ -1,12 +1,13 @@
 # Proje bağlamı
 
-Kullanıcı Türk B1 ve B2 İngilizce öğrencileri için Instagram'da kısa video (ESL) içerik üretiyor. Hedef kitle konuşabiliyor ve temel olarak kendini kurtarabiliyor, ama istediği gibi konuşamıyor ve derin sohbette zorlanıyor. Kimlik çağrısı ve acı noktası buna göre kurulmalı ("hiç konuşamıyorum" değil, "istediğim gibi konuşamıyorum"). Ücretsiz Cuma konuşma kulübü (WhatsApp grubu) ve birebir ders (tek ders 1.500 TL, 8 derslik paket 10.800 TL, yani ders başı 1.350 TL) var. Ana ürün birebir ders. Ücretli grubu bıraktı: ücretsiz kulüp varken talep olmadı, ayrıca grup dersi zahmetli ve daha az kârlı. Kulüp hâlâ var (grupta yaklaşık 110 kişi, her Cuma 10–12 kişi katılıyor) ama kullanıcı kulüp reklamını bıraktı: içeriklerde, DM tekliflerinde ve quiz sonuçlarında yalnızca birebir ders teklif edilir. Kullanıcıyla Türkçe konuş.
+Kullanıcı Türk B1 ve B2 İngilizce öğrencileri için Instagram'da kısa video (ESL) içerik üretiyor. Hedef kitle konuşabiliyor ve temel olarak kendini kurtarabiliyor, ama istediği gibi konuşamıyor ve derin sohbette zorlanıyor. Kimlik çağrısı ve acı noktası buna göre kurulmalı ("hiç konuşamıyorum" değil, "istediğim gibi konuşamıyorum"). Ücretsiz Cuma konuşma kulübü (WhatsApp grubu) ve birebir ders (yeni öğrenciye 8 derslik paket 12.800 TL, yani ders başı 1.600 TL; eski fiyat 10.800 TL idi. Tek ders 1.500 TL idi, yeni tek ders fiyatı henüz kesinleşmedi) var. Ana ürün birebir ders. Ücretli grubu bıraktı: ücretsiz kulüp varken talep olmadı, ayrıca grup dersi zahmetli ve daha az kârlı. Kulüp hâlâ var (grupta yaklaşık 110 kişi, her Cuma 10–12 kişi katılıyor) ama kullanıcı kulüp reklamını bıraktı: içeriklerde, DM tekliflerinde ve quiz sonuçlarında yalnızca birebir ders teklif edilir. Kullanıcıyla Türkçe konuş.
 
 ## İdeal müşteri
 İşi için İngilizce şart olan profesyoneller. Kullanıcı bu kesimi tercih ediyor çünkü hepsi derdini anlatacak kadar İngilizce biliyor, paraya acımıyor ve daha az ders iptali yapıyor. Şimdilik iş İngilizcesi dersi upsell olarak sunuluyor; ileride bir iş İngilizcesi rehberi (ürün) düşünülüyor.
 
 ## Fiyat ve iptal kararları
-- Hedef önce tam doluluk (fully booked), kolay satılan mevcut fiyattan; fiyat artışı sonra.
+- Aralık 2026 zammı: 12.800 TL'lik paket yeni müşterilere sunuldu ve kabul edildi. Eski öğrenciler için düşünülen fiyat ders başı 1.500 TL (8 ders 12.000 TL).
+- Kullanıcının ölçütü program doluluğu değil, aylık satış miktarı.
 - Paket süresi (son kullanma) yok: alıcıya "hayır" dedirtiyor, nakit akışını kesmek istemiyor.
 - İptal: iş insanları esnekliğe çok önem veriyor. 24 saat kuralı abartı; düşünülen kural yaklaşık 4 saat. Şimdilik iptalde ders yanmıyor, kullanıcı boşalan saatte içerik üretiyor ya da dinleniyor. Esneklik teklifte bir avantaj olarak sunulabilir.
 
