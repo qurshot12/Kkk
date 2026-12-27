@@ -7,7 +7,7 @@ Kullanıcı Türk B1 ve B2 İngilizce öğrencileri için Instagram'da kısa vid
 
 ## Fiyat ve iptal kararları
 - Aralık 2026 zammı: 12.800 TL'lik paket yeni müşterilere sunuldu ve kabul edildi. Eski öğrenci fiyatı ders başı 1.500 TL (8 ders 12.000 TL, 16 ders isteyene 24.000 TL).
-- İndirim yok (Hormozi): çok ders alana ya da pazarlık edene fiyat düşürülmez; bonus eklenir (sabit saat, fiyat sabitleme) ya da ödeme şartı değişir (iki taksit).
+- İndirim yok (Hormozi): çok ders alana ya da pazarlık edene fiyat düşürülmez; gerekirse bonus eklenir ya da ödeme şartı değişir (iki taksit). Sabit saat ve kişisel materyal zaten pakete dahil, bonus sayılmaz.
 - Kullanıcının ölçütü program doluluğu değil, aylık satış miktarı.
 - Paket süresi (son kullanma) yok: alıcıya "hayır" dedirtiyor, nakit akışını kesmek istemiyor.
 - İptal: iş insanları esnekliğe çok önem veriyor. 24 saat kuralı abartı; düşünülen kural yaklaşık 4 saat. Şimdilik iptalde ders yanmıyor, kullanıcı boşalan saatte içerik üretiyor ya da dinleniyor. Esneklik teklifte bir avantaj olarak sunulabilir.
