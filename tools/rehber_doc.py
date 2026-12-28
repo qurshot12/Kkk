@@ -61,6 +61,6 @@ for sec,tip,qs in DATA:
           +''.join(f'<p {P}>{lab(l,t)}{e}</p>' for l,t,e,_ in st)+'</td></tr></table>')
         o.append(h(3,"Senin cevabın",12))
         o+= [f'<p {P}>{lab(l,t)}{k}</p>' for l,t,_,k in st]
-o.append(o[2])  # ders CTA'sı en altta da var
+o.append(o[3])  # ders CTA'sı en altta da var
 o.append('</body></html>')
 print('\n'.join(o))
