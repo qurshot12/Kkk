@@ -4,6 +4,9 @@ Kullanıcı Türk B1 ve B2 İngilizce öğrencileri için Instagram'da kısa vid
 
 ## İdeal müşteri
 İşi için İngilizce şart olan profesyoneller. Kullanıcı bu kesimi tercih ediyor çünkü hepsi derdini anlatacak kadar İngilizce biliyor, paraya acımıyor ve daha az ders iptali yapıyor. Şimdilik iş İngilizcesi dersi upsell olarak sunuluyor; ileride bir iş İngilizcesi rehberi (ürün) düşünülüyor.
+- **Öğrencilerin yaklaşık %80'iyle iş İngilizcesi çalışılıyor** (kullanıcının verisi, Aralık 2026). Derse para vermelerinin en büyük sebebi kariyerde lazım olması; günlük İngilizceyi de geliştirmek istiyorlar ama kariyer olmasa bu parayı vermezlerdi. Buna rağmen iş İngilizcesi içeriğinden gelmiyorlar.
+- **İş İngilizcesi içeriği organik ilgi çekmiyor** (kullanıcının gözlemi): role-play videosu ve 11. script tutmadı; bildiği tek iş İngilizcesi kanalı organik izlenmiyor, reklamla satıp büyüyor.
+- İleride iş İngilizcesi kursu satmak ve iş geliştirme koçundan danışmanlık almak istiyor.
 
 ## Fiyat ve iptal kararları
 - Aralık 2026 zammı: 12.800 TL'lik paket yeni müşterilere sunuldu ve kabul edildi. Eski öğrenci fiyatı ders başı 1.500 TL (8 ders 12.000 TL, 16 ders isteyene 24.000 TL).
