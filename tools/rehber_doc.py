@@ -3,17 +3,17 @@ FORM = "https://forms.gle/zCSwwiyneqJRU7QU8"
 B = "______"
 # (soru, ne görmek istiyorlar, [(etiket, türkçe ipucu, örnek, kalıp)])
 DATA = [
-("Mülakat", "İpucu: İş ilanından 3-5 anahtar kelime seç ve cevaplarında kullan. İlk görüşmede genelde bu kelimeleri duymak isterler.", [
+("Mülakat", '<b>Rakam ver:</b> Bir sorunu çözdüysen neyi ne kadar iyileştirdiğini de söyle. "I improved the process" yerine "I cut the delivery time <b>from five days to three</b>" de.', [
  ("Can you tell me about yourself?", "Hayat hikayeni değil, bu işe neden uygun olduğunu bir dakikada duymak istiyorlar.", [
   ("Past","geçmiş","I studied industrial engineering, and I started my career as a business analyst at a logistics company.",f"I studied {B}, and I started my career as {B} at {B}."),
-  ("Present","şimdi","For the last four years, I've been working as a project manager at a software company. I lead a team of six people. What I enjoy most is making clear plans for difficult problems.",f"For the last {B} years, I've been working as {B}. I'm responsible for {B}. What I enjoy most is {B}."),
+  ("Present","şimdi","For the last four years, I've been working as a project manager at a software company. I lead a team of six people. Last year, we cut customer complaints by <b>30 percent</b>. What I enjoy most is making clear plans for difficult problems.",f"For the last {B} years, I've been working as {B}. I'm responsible for {B}. Last year, we {B} by {B} percent. What I enjoy most is {B}."),
   ("Future","gelecek","Now I want to work on bigger, international projects. That's why this role is a great next step for me.",f"Now I want to {B}. That's why this role is a great next step for me."),
  ]),
  ("Tell me about a mistake you made.", "Hatanı kabul edip ondan ders çıkarabiliyor musun? Her adıma 1-2 cümle yeter.", [
   ("Situation","durum","In my first year as a project manager, I promised a client a date without checking with my team.",f"In my first year as {B}, I {B}."),
   ("Task","görevin","When I saw the date was impossible, I had to fix it fast.",f"When I saw {B}, I had to {B}."),
   ("Action","ne yaptın","I told the client the truth the same day, apologized, and gave them a new, realistic plan.",f"I told {B}, and I {B}."),
-  ("Result","sonuç ve ders","They liked that I was honest, and they're still our client. Now I never give a date before I talk to my team.",f"In the end, {B}. Now I never {B} before I {B}."),
+  ("Result","sonuç ve ders","They liked that I was honest, and they're still our client. Now I never give a date before I talk to my team. Since then, we've finished <b>nine out of ten</b> projects on time.",f"In the end, {B}. Now I never {B} before I {B}. Since then, we've {B} (rakam ver)."),
  ]),
 ]),
 ("Toplantı", None, [
@@ -50,11 +50,7 @@ def lab(a,b): return f'<b>{a}</b> <span style="color:#5B6478">({b})</span><br>'
 o=['<html><head><meta charset="utf-8"></head><body>',
  f'<h1 style="{F}font-size:24pt;margin:0 0 8pt 0"><b>İş İngilizcesi Rehberi</b></h1>',
  f'<p {P}>Mülakat, toplantı ve sunumda ne söyleyeceğini önceden hazırla. Her birinden 2 örnek var.</p>',
- f'<p {P}>Birebir çalışmak istiyorsan buradan başvur, tanışalım: <a href="{FORM}">1-1 ders formu</a></p>',
- h(2,"Nasıl kullanılır?",15),
- f'<ol><li {P}>Bu dosyanın bir kopyasını oluştur (Dosya &gt; Kopya oluştur), böylece içine yazabilirsin.</li>'
- f'<li {P}>Örnek cevabı oku, sonra boşlukları kendi işine göre doldur.</li>'
- f'<li {P}>Cevabını en az 3 kez <b>sesli</b> söyle. Sonuncusunda metne bakma.</li></ol>']
+ f'<p {P}>Birebir çalışmak istiyorsan buradan başvur, tanışalım: <a href="{FORM}">1-1 ders formu</a></p>']
 for sec,tip,qs in DATA:
     o.append(h(1,sec,20))
     if tip:o.append(f'<p {P}>{tip}</p>')
@@ -65,5 +61,6 @@ for sec,tip,qs in DATA:
           +''.join(f'<p {P}>{lab(l,t)}{e}</p>' for l,t,e,_ in st)+'</td></tr></table>')
         o.append(h(3,"Senin cevabın",12))
         o+= [f'<p {P}>{lab(l,t)}{k}</p>' for l,t,_,k in st]
+o.append(o[2])  # ders CTA'sı en altta da var
 o.append('</body></html>')
 print('\n'.join(o))
