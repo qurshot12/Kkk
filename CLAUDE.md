@@ -23,6 +23,7 @@ Kullanıcı Türk B1 ve B2 İngilizce öğrencileri için Instagram'da kısa vid
 
 ## Müşterilerin kendi cümleleriyle şikayetleri (hook ve acı noktası için kullan)
 - **EN GÜÇLÜ ACI (satış görüşmelerinden, kritik):** "Kafamda kelimeler var ama birleştiremiyorum." Satış görüşmelerinde en yaygın şikayet bu; alıcıların can damarına en çok bu ve "derin sohbet edebilme arzusu" basıyor. İçerik bu iki damar üzerinden yürünmeli: "Kelimeler kafanda var ama konuşurken birleştiremiyorsun" teması.
+- **ANA ACI: derinleşememek** (kullanıcının tespiti, satış görüşmelerinde defalarca doğrulandı). Kullanıcı görüşmede "Basit cümlelerle konuşabiliyorsunuz ama istediğiniz gibi, Türkçedeki gibi derinleşemiyorsunuz" diye özetleyince müşteriler "heh aynen, tam olarak öyle" diyor. (Cümle kullanıcının, müşteri onaylıyor.)
 - "Kısa cümlelerle konuşabiliyorum ama uzun cümle kuramıyorum."
 - "Kafamda iyi konuşuyorum ama ağzımı açınca konuşamıyorum."
 - "Toplantı, seminer ve mülakatlar için yeterli değilim."
