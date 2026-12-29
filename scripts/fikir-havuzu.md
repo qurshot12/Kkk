@@ -104,5 +104,11 @@ Kullanıcının aradığı fikir: parçaları (kelimeleri) bilmek, birleştirebi
 - Ehliyetin yazılısından 100 aldın diye araba kullanabiliyor musun? (Claude'un önerisi, favori)
 - Annen hamur açarken yüz kere izledin. Oklavayı eline alınca niye yuvarlak olmuyor?
 - Yüzmeyi okuyarak öğrenemezsin.
+- Halayın adımlarını biliyorsun ama halaya girince ayağın karışıyor. (favori)
+- Satrançta taşların nasıl gittiğini biliyorsun diye oyunu kazanamıyorsun.
+- Klavyedeki bütün harfleri tanıyorsun ama bakmadan yazamıyorsun.
+- Yıllardır maç izliyorsun. Sahaya çıkınca niye öyle oynayamıyorsun?
+
+(Ehliyet: kullanıcı beğendi ama konuya hakim değil, beklemede. Resmi adı "teorik sınav", halk arasında "yazılı"; araba kısmı "direksiyon sınavı".)
 
 Dikkat: Bunların sebebi "yeterince denemedin", CTA'sı konuşma pratiği (ÇARK). KANAL videosunda kullanma, "izlemek yetmez" dediği için CTA ile çelişir.
