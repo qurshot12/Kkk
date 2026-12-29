@@ -104,10 +104,15 @@ Kullanıcının aradığı fikir: parçaları (kelimeleri) bilmek, birleştirebi
 - Ehliyetin yazılısından 100 aldın diye araba kullanabiliyor musun? (Claude'un önerisi, favori)
 - Annen hamur açarken yüz kere izledin. Oklavayı eline alınca niye yuvarlak olmuyor?
 - Yüzmeyi okuyarak öğrenemezsin.
-- Halayın adımlarını biliyorsun ama halaya girince ayağın karışıyor. (favori)
+- Halayın adımlarını biliyorsun ama halaya girince ayağın karışıyor. **(kullanıcı beğendi)**
 - Satrançta taşların nasıl gittiğini biliyorsun diye oyunu kazanamıyorsun.
 - Klavyedeki bütün harfleri tanıyorsun ama bakmadan yazamıyorsun.
 - Yıllardır maç izliyorsun. Sahaya çıkınca niye öyle oynayamıyorsun?
+
+- Menemenin malzemelerini biliyorsun ama anneninki gibi olmuyor.
+- Türk kahvesinin malzemesi belli: kahve, su, şeker. İlk yaptığında niye köpüğü tutmadı?
+- Fıkrayı ezbere biliyorsun ama anlatınca kimse gülmüyor.
+- Paralel parkın nasıl yapıldığını biliyorsun. Arkanda araba bekleyince niye giremiyorsun?
 
 (Ehliyet: kullanıcı beğendi ama konuya hakim değil, beklemede. Resmi adı "teorik sınav", halk arasında "yazılı"; araba kısmı "direksiyon sınavı".)
 
