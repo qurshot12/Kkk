@@ -117,3 +117,13 @@ Kullanıcının aradığı fikir: parçaları (kelimeleri) bilmek, birleştirebi
 (Ehliyet: kullanıcı beğendi ama konuya hakim değil, beklemede. Resmi adı "teorik sınav", halk arasında "yazılı"; araba kısmı "direksiyon sınavı".)
 
 Dikkat: Bunların sebebi "yeterince denemedin", CTA'sı konuşma pratiği (ÇARK). KANAL videosunda kullanma, "izlemek yetmez" dediği için CTA ile çelişir.
+
+## 8. videonun yeni çekimi: ekran yazısı iki parçada (kullanıcının fikri, 29 Aralık)
+
+8. videoda ekran yazısı kalabalıktı. Yeni yöntem: ekrana önce "Kelimeler aklına geliyor ama" çıkar, devamı ("birleştiremiyorsun") söylenirken belirir. Öneri: ilk parçada "İngilizce" geçsin, ikinci parça yaklaşık bir saniyede gelsin. Benzetme adayı: halay.
+
+## Kaldığımız yer (29 Aralık)
+
+- 13. script (şaka): canlı testteki cümle ve KANAL CTA'sı kullanıcıda.
+- "Kelimeler kafanda var / ama birleştiremiyorsun" carousel'i paylaşılıyor; iki gün sonra yabancı oranı, gönderme ve kaydetme sayılarına bak.
+- Sonra: "İngilizce sohbet ederken neden aklına Türkçe geliyor?" videosu, 12. script (kademeli artırma), ÇARK (en son).
