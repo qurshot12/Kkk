@@ -97,3 +97,12 @@ Kullanıcı iki fikri "5" diye numaralamıştı; burada 5a ve 5b oldu.
 ## ÇARK lead magnet'i (kullanıcının fikri, 29 Aralık)
 
 CTA: "ÇARK yaz, göndereyim." Konuşma çarkı (speaking wheel): kişi seviyesini seçer, ilgi çekici bir soru gelir, sesli cevaplar ve kendini kaydeder. Günde 5 dakikalık antrenman. Her seviyeden sorular olur. Videoda konuşma pratiğine yönlendirilecekse CTA bu olur; sebebi maruz kalmak olan videolarda KANAL kalır. Videoda özel derse yönlendirmek bayat, çalışmıyor.
+
+## Benzetme: konuşmak yapa yapa gelişir (29 Aralık)
+
+Kullanıcının aradığı fikir: parçaları (kelimeleri) bilmek, birleştirebilmek demek değil; beceri yapa yapa gelişir. Puzzle versiyonu karmaşık, pizza versiyonu kullanıcının önerisi. Adaylar:
+- Ehliyetin yazılısından 100 aldın diye araba kullanabiliyor musun? (Claude'un önerisi, favori)
+- Annen hamur açarken yüz kere izledin. Oklavayı eline alınca niye yuvarlak olmuyor?
+- Yüzmeyi okuyarak öğrenemezsin.
+
+Dikkat: Bunların sebebi "yeterince denemedin", CTA'sı konuşma pratiği (ÇARK). KANAL videosunda kullanma, "izlemek yetmez" dediği için CTA ile çelişir.
