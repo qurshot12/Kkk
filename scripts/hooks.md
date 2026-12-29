@@ -26,6 +26,7 @@
 ## Kullanıcının hook notları (29 Aralık)
 
 **Ekran yazısı:**
+- **Sohbet ederken neden aklına Türkçe geliyor?** (kullanıcı çok beğendi; öneri: başına "İngilizce" ekle, konu kapıda belli olsun)
 - İngilizce nasıl derin sohbet edersin?
 - İngilizcede nasıl derinleşirsin?
 - İngilizce derin sohbet edebilme tüyoları
