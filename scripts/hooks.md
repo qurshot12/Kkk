@@ -22,3 +22,17 @@
 - Kelimeler kafanda var ama konuşurken birleştiremiyorsan...
 - Kelimeleri biliyorsun, peki neden cümle kuramıyorsun?
 - Kafandaki kelimeleri neden cümleye çeviremiyorsun?
+
+## Kullanıcının hook notları (29 Aralık)
+
+**Ekran yazısı:**
+- İngilizce nasıl derin sohbet edersin?
+- İngilizcede nasıl derinleşirsin?
+- İngilizce derin sohbet edebilme tüyoları
+- İngilizce derin sohbet edebilmen için yapman gereken 3 şey
+
+**Sesli hook:**
+- İngilizce derin sohbet edenler bu 3 şeyi yapıyor, büyük ihtimalle sen yapmıyorsun. (ekran yazısı "İngilizce nasıl derin sohbet edersin?" ile)
+- İngilizceye maruz kalıyorsun ama istediğin gibi gelişemiyorsun.
+- İngilizceye maruz kalıyorsun ama sohbette aklına gelmiyor.
+- Sohbet ederken aklına Türkçe geliyor.

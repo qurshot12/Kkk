@@ -93,3 +93,7 @@ Kullanıcı iki fikri "5" diye numaralamıştı; burada 5a ve 5b oldu.
 ## Başka videoda denenecek parçalar
 - **Satış görüşmesi kanıtı (11. scriptten çıktı):** Kullanıcı Türkçe satış görüşmelerinden önce bile script çalışıyor. "Ana dilinde bile hazırlanıyorsa İngilizcede hiç hazırlanmadan giriyorsun" çıkarımını izleyiciye bıraktırır. Doğru olan tek prova kanıtı bu (kullanıcı şu an İngilizce toplantıya girmiyor).
 - **Özgüven cümlesi (11. scriptten çıktı, orada alakasız durdu):** "Özgüven kendine inanınca gelmez, yapabildiğini gördükçe gelir." Risk almak üzerine bir videoda (1. fikir) kullanılabilir.
+
+## ÇARK lead magnet'i (kullanıcının fikri, 29 Aralık)
+
+CTA: "ÇARK yaz, göndereyim." Konuşma çarkı (speaking wheel): kişi seviyesini seçer, ilgi çekici bir soru gelir, sesli cevaplar ve kendini kaydeder. Günde 5 dakikalık antrenman. Her seviyeden sorular olur. Videoda konuşma pratiğine yönlendirilecekse CTA bu olur; sebebi maruz kalmak olan videolarda KANAL kalır. Videoda özel derse yönlendirmek bayat, çalışmıyor.

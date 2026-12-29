@@ -278,3 +278,14 @@ Sunum,toplantı,mülakat gibi senaryolara yeterince hazırlanmadın. İyi bir m�
 **Benzetme (tek cümle, açıklama yok):** Her gün aynı 5 kiloyu kaldırırsan kasın gelişmez.
 
 **CTA (karar bekliyor):** SORU (kolaydan derine giden soru listesi, henüz hazır değil) ya da KANAL (sebep zorlamamak olduğu için kopuk kalabilir).
+
+---
+
+## 13. İngilizce şaka yapamamak (kullanıcının ilk taslağı, 29 Aralık, kelimesi kelimesine)
+
+ingilizcede komik olmamanın(ingilizcede komik değilsen) sebebi yeterince kelime bilmemen değil. sebebi az kelime bilmen değil.
+derdini anlatabiliyorsun ama derinleşemiyorsun. bu yüzden daha çok pratik yapman gerektiğini düşünüyorsun ama asıl sorun nasıl yaptığında.
+İngilizceye maruz kalıyorsun ama istediğin gibi gelişemiyorsun(konuşup mizah yapamıyorsun). çünkü kültürü bilmen lazım. iyi şaka aklına gelmesi için bol bol iyi şakalara maruz kalman lazım. iyi şarkı yazabilmek için iyi şarkılar dinlemiş olmak gerekiyor. onun gibi.
+
+> Kullanıcının notu: "bi tık sıçtım bu scriptte ama fena da değil bazı şeyler, kanala bağlarız yine bu videoyu." CTA: KANAL (listede zaten Don't Tell Comedy var).
+> Sebep maruz kalmak olduğu için 12'den (kademeli artırma) ayrı video. Ekran yazısı adayı: Neden İngilizce şaka yapamıyorsun?
