@@ -256,3 +256,25 @@ Sunum,toplantı,mülakat gibi senaryolara yeterince hazırlanmadın. İyi bir m�
 İş hayatındaki senaryolara hazırlanabilmen için rehber hazırladım. Rehber yaz göndereyim.
 
 > Onaylananlar: "özgüvenin kayboluyor" silindi, arkadaş sahnesi silindi, "senin için de geçerli" silindi, risk bölümü çıktı, özgüven cümlesi müzisyen benzetmesine bağlanarak geri döndü (kurguda uzun gelirse ilk kesilecek yer), "doğru ifadeyi arıyorsun" çıktı, "Bunun 2 sebebi var" → "Asıl sebep çok daha basit." Kanıt cümlesi kaldırıldı (müzisyen benzetmesi yeterli). CTA: REHBER → Google Docs rehberi: https://docs.google.com/document/d/1DVTjQccmVNgY6XvGlMOv4CnXJDlF3IGSeW0cRsRMM4U (6 örnek; kaynak: `tools/rehber_doc.py`). Site versiyonu (`tools/prova-defteri.html`) kullanılmıyor, izleyici Docs'u siteye tercih ediyor. Video yayınlanmadan önce Docs'un link paylaşımı açık, ManyChat'te REHBER anahtar kelimesi kurulu olmalı.
+
+---
+
+## 12. Kademeli artırma (iskelet, scripti kullanıcı yazacak)
+
+> İskelet Claude ile konuşularak çıktı (29 Aralık). Metin değil, yön. Tek sebep: hep aynı ağırlıkla konuşmak (zorlamamak). Canlı test de kademeli olmalı; tek cümle çevirtmek "görmedin" (KANAL) sebebine kayar.
+
+**Ekran yazısı (karar bekliyor):**
+- A) İngilizcede neden orta seviyeden çıkamıyorsun? (kullanıcı "orta seviye" lafını çok sevmiyor, ama alıcı tanıyor ve doğru eliyor)
+- B) Neden İngilizce Türkçedeki gibi şaka yapamıyorsun? (kullanıcının fikri: seviyeyi söylemeden orta seviyedekini hedefler, merak uyandırır)
+
+**İlk cümle:** Kapıdaki sorunu tekrar eder, "sebebi az konuşman değil" sesli olarak burada gelir.
+
+**Canlı test (üç basamak):**
+- A için: "Film güzeldi" → The movie was good. / "Bitiş şeklini sevdim" → I liked the way it ended. / "Beni bu kadar etkileyeceğini düşünmemiştim" → I didn't think it would affect me this much.
+- B için: "Şaka yapıyorum" → I'm joking. / "Şaka yaptığımı anlamadı" → He didn't get that I was joking. / "Yüzünün halini görmeliydin" → You should have seen your face.
+
+**Sebep:** Hep birinci basamakta konuşuyorsun.
+
+**Benzetme (tek cümle, açıklama yok):** Her gün aynı 5 kiloyu kaldırırsan kasın gelişmez.
+
+**CTA (karar bekliyor):** SORU (kolaydan derine giden soru listesi, henüz hazır değil) ya da KANAL (sebep zorlamamak olduğu için kopuk kalabilir).
