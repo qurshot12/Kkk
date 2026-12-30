@@ -281,17 +281,19 @@ Sunum,toplantı,mülakat gibi senaryolara yeterince hazırlanmadın. İyi bir m�
 
 **CTA (karar bekliyor):** SORU (kolaydan derine giden soru listesi, henüz hazır değil) ya da KANAL (sebep zorlamamak olduğu için kopuk kalabilir).
 
-### 12. script: son hal (30 Aralık)
+### 12. script: 2. versiyon (30 Aralık, kullanıcının düzeltmeleriyle)
 
 **Ekran yazısı:** İngilizcede neden orta seviyeden çıkamıyorsun?
 
 İngilizcede orta seviyeden çıkamıyorsan, sebebi az konuşman değil.
-Mesela bir filmden konuşurken "The movie was good" diyebiliyorsun. "Bitiş şeklini sevdim" derken yavaşlıyorsun. [Ekran: I liked the way it ended.] Ama "Beni bu kadar etkileyeceğini düşünmemiştim" demek istediğinde tıkanıyorsun. [Ekran: I didn't think it would affect me this much.]
-Sen hep birinci cümlede kalıyorsun, kendini zorlamıyorsun.
-Spor salonuna gidip her gün 5 kilo kaldırırsan 10 sene sonra yine 5 kilo kaldıran biri olursun.
-Üçüncü cümleyi de rahatça kurabilmen için bir konuşma çarkı hazırladım. Seviyeni seç, gelen soruyu sesli cevapla. Yorumlara ÇARK yaz, göndereyim.
+[Taslak] Mesela "I watched a movie" diyebiliyorsun. Ama "Geçen hafta bahsettiğin filmi izledim" demek istediğinde tıkanıyorsun. [Ekran: I watched the movie you told me about last week.]
+[Taslak] Bütün kelimeleri biliyorsun ama birleştiremiyorsun.
+Spor salonuna git, her gün 5 kilo kaldır, seneye yine 5 kilo kaldırırsın. 20 kilo dene, sakatlanırsın. Ağırlığı kademe kademe artırman lazım.
+Konuşma becerini bu şekilde geliştirebilmen için gittikçe zorlaşan bir konuşma çarkı yaptım. ÇARK yaz, göndereyim.
 
-> Benzetme kullanıcının cümlesi. Canlı testin bağlantı cümleleri ve CTA Claude'un taslağı, kullanıcı kendi ağzına çevirecek. Superhook eklenmedi: canlı test o işi görüyor. Yayınlanmadan önce çark ve ManyChat'te ÇARK + CARK anahtar kelimeleri hazır olmalı.
+> Kullanıcının kararları: üç aşamalı test yok, iki aşama. İkinci cümlede bilinmeyen kalıp olmamalı ("kalıbı bilmiyorum" derse sebep KANAL'a kayar), kelimelerin hepsi bilinmeli ama birleştirilememeli. "Hep birinci cümlede kalıyorsun, kendini zorlamıyorsun" çıktı. Alternatif test: "Bitiş şeklini sevdim" → I liked the way it ended (kullanıcı beğeniyor).
+> Kullanıcının ham benzetmesi: "Spor salonuna git her gün 5 kilo kaldır seneye yine 5 kilo kaldırırsın, 20 kilo dene, hevesin kaçar ya da sakatlanırsın. ağırlığı kademe kademe arttırman lazım. bu da aynı mantık."
+> Çark gittikçe zorlaşmalı (script bunu söylüyor). Yayınlanmadan önce çark ve ManyChat'te ÇARK + CARK hazır olmalı.
 
 ---
 
