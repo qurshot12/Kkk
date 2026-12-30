@@ -275,7 +275,9 @@ Sunum,toplantı,mülakat gibi senaryolara yeterince hazırlanmadın. İyi bir m�
 
 **Sebep:** Hep birinci basamakta konuşuyorsun.
 
-**Benzetme (tek cümle, açıklama yok):** Her gün aynı 5 kiloyu kaldırırsan kasın gelişmez.
+**Benzetme (kullanıcının cümlesi, 30 Aralık):** Spor salonuna gidip her gün 5 kilo kaldırırsan 10 sene sonra yine 5 kilo kaldıran biri olursun.
+
+> Kullanıcının devam cümlesi: "kendini kademeli olarak zorlamıyorsun." Öneri: benzetmeden sonra değil önce gelsin, "kademeli" yerine günlük dil (karar kullanıcıda).
 
 **CTA (karar bekliyor):** SORU (kolaydan derine giden soru listesi, henüz hazır değil) ya da KANAL (sebep zorlamamak olduğu için kopuk kalabilir).
 
