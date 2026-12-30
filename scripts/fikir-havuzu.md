@@ -127,3 +127,9 @@ Dikkat: Bunların sebebi "yeterince denemedin", CTA'sı konuşma pratiği (ÇARK
 - 13. script (şaka): canlı testteki cümle ve KANAL CTA'sı kullanıcıda.
 - "Kelimeler kafanda var / ama birleştiremiyorsun" carousel'i paylaşılıyor; iki gün sonra yabancı oranı, gönderme ve kaydetme sayılarına bak.
 - Sonra: "İngilizce sohbet ederken neden aklına Türkçe geliyor?" videosu, 12. script (kademeli artırma), ÇARK (en son).
+
+## Daha az İngilizce çalış (kullanıcının fikri, 30 Aralık)
+
+Kullanıcının notu: "daha az ingilizce çalış hatta hiç çalışma. deniyorsun ama rutine oturtamıyorsun çünkü çok önemsiyorsun." Fikir: gaza gelip günde 1-2 saat hedeflemek yerine standardı düşük tut, düzenli kal.
+
+Öneriler (Claude): Zamanlama yılbaşı, ilk hafta kaçmadan. Merkez cümle "çünkü çok önemsiyorsun" (suçu izleyiciden alıyor). Canlı test: "Hedefin günde kaç dakikaydı? Dün kaç dakika çalıştın?" CTA: şimdilik KANAL (günde tek video), ÇARK hazır olunca günde 5 dakika. Satıştan çok erişim videosu, trial reel ya da story.
