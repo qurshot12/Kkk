@@ -298,7 +298,7 @@ derdini anlatabiliyorsun ama derinleşemiyorsun. bu yüzden daha çok pratik yap
 
 **Hook / ekran yazısı:** Bu yıl daha az İngilizce çalış.
 
-**Hook stack önerisi (Claude, kullanıcı onaylamadı):** (1) Bu yıl daha az İngilizce çalış. (2) Yoksa şubatta yine bırakmış olacaksın. (3) Az çalışırsan yıl sonunda hâlâ devam ediyor olursun.
+**Hook stack önerisi (Claude; kullanıcı 2. cümleyi gerçekçi buldu, son hali kendisi yazacak):** (1) Bu yıl daha az İngilizce çalış. (2) Yoksa şubatta yine bırakmış olacaksın. (3) Az çalışırsan yıl sonunda hâlâ devam ediyor olursun.
 
 **Canlı test:** Kendine günde kaç dakika hedef koydun? Peki dün kaç dakika çalıştın?
 
