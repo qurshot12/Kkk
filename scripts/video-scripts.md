@@ -281,6 +281,18 @@ Sunum,toplantı,mülakat gibi senaryolara yeterince hazırlanmadın. İyi bir m�
 
 **CTA (karar bekliyor):** SORU (kolaydan derine giden soru listesi, henüz hazır değil) ya da KANAL (sebep zorlamamak olduğu için kopuk kalabilir).
 
+### 12. script: son hal (30 Aralık)
+
+**Ekran yazısı:** İngilizcede neden orta seviyeden çıkamıyorsun?
+
+İngilizcede orta seviyeden çıkamıyorsan, sebebi az konuşman değil.
+Mesela bir filmden konuşurken "The movie was good" diyebiliyorsun. "Bitiş şeklini sevdim" derken yavaşlıyorsun. [Ekran: I liked the way it ended.] Ama "Beni bu kadar etkileyeceğini düşünmemiştim" demek istediğinde tıkanıyorsun. [Ekran: I didn't think it would affect me this much.]
+Sen hep birinci cümlede kalıyorsun, kendini zorlamıyorsun.
+Spor salonuna gidip her gün 5 kilo kaldırırsan 10 sene sonra yine 5 kilo kaldıran biri olursun.
+Üçüncü cümleyi de rahatça kurabilmen için bir konuşma çarkı hazırladım. Seviyeni seç, gelen soruyu sesli cevapla. Yorumlara ÇARK yaz, göndereyim.
+
+> Benzetme kullanıcının cümlesi. Canlı testin bağlantı cümleleri ve CTA Claude'un taslağı, kullanıcı kendi ağzına çevirecek. Superhook eklenmedi: canlı test o işi görüyor. Yayınlanmadan önce çark ve ManyChat'te ÇARK + CARK anahtar kelimeleri hazır olmalı.
+
 ---
 
 ## 13. İngilizce şaka yapamamak (kullanıcının ilk taslağı, 29 Aralık, kelimesi kelimesine)
