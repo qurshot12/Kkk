@@ -126,6 +126,7 @@ Dikkat: Bunların sebebi "yeterince denemedin", CTA'sı konuşma pratiği (ÇARK
 
 - 13. script (şaka): canlı testteki cümle ve KANAL CTA'sı kullanıcıda.
 - "Kelimeler kafanda var / ama birleştiremiyorsun" carousel'i paylaşılıyor; iki gün sonra yabancı oranı, gönderme ve kaydetme sayılarına bak.
+- 14. script (bu yıl daha az İngilizce çalış): kullanıcı yazacak, ocağın ilk haftası geçmeden.
 - Sonra: "İngilizce sohbet ederken neden aklına Türkçe geliyor?" videosu, 12. script (kademeli artırma), ÇARK (en son).
 
 ## Daha az İngilizce çalış (kullanıcının fikri, 30 Aralık)

@@ -289,3 +289,21 @@ derdini anlatabiliyorsun ama derinleşemiyorsun. bu yüzden daha çok pratik yap
 
 > Kullanıcının notu: "bi tık sıçtım bu scriptte ama fena da değil bazı şeyler, kanala bağlarız yine bu videoyu." CTA: KANAL (listede zaten Don't Tell Comedy var).
 > Sebep maruz kalmak olduğu için 12'den (kademeli artırma) ayrı video. Ekran yazısı adayı: Neden İngilizce şaka yapamıyorsun?
+
+---
+
+## 14. Bu yıl daha az İngilizce çalış (iskelet, scripti kullanıcı yazacak)
+
+> Kullanıcının fikri (30 Aralık), iskelet Claude ile çıktı. Metin değil, yön. Yılbaşı videosu: ocağın ilk haftası geçmeden çekilmeli. Trial reel ya da story.
+
+**Hook / ekran yazısı:** Bu yıl daha az İngilizce çalış.
+
+**Canlı test:** Kendine günde kaç dakika hedef koydun? Peki dün kaç dakika çalıştın?
+
+**Sebep (kullanıcının cümlesi):** Deniyorsun ama rutine oturtamıyorsun çünkü çok önemsiyorsun.
+
+**Sahne:** Pazartesi gaza gelip iki saat çalışıyorsun, çarşamba atlıyorsun, cuma bırakmışsın.
+
+**Çözüm:** Standardı aşağı koy ama düzenli kal, mesela günde tek video.
+
+**CTA:** KANAL (ÇARK hazır olursa günde 5 dakika).
