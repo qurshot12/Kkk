@@ -288,13 +288,13 @@ Sunum,toplantı,mülakat gibi senaryolara yeterince hazırlanmadın. İyi bir m�
 İngilizcede orta seviyeden çıkamıyorsan, sebebi az konuşman değil.
 [Taslak] Mesela "I watched a movie" diyebiliyorsun. Ama "Geçen hafta bahsettiğin filmi izledim" demek istediğinde tıkanıyorsun. [Ekran: I watched the movie you told me about last week.]
 [Taslak] Bütün kelimeleri biliyorsun ama birleştiremiyorsun.
-[Taslak, superhook/rehook] Böyle konuşmaya devam edersen seneye de birleştiremeyeceksin.
+[Superhook, kullanıcının fikri + Claude'un birleştirmesi] Bunun basit bir mantığı var, anlamazsan seneye de aynı yerdesin.
 Spor salonuna git, her gün 5 kilo kaldır, seneye yine 5 kilo kaldırırsın. 20 kilo dene, sakatlanırsın. Ağırlığı kademe kademe artırman lazım.
 Konuşma becerini bu şekilde geliştirebilmen için gittikçe zorlaşan bir konuşma çarkı yaptım. ÇARK yaz, göndereyim.
 
 > Kullanıcının kararları: üç aşamalı test yok, iki aşama. İkinci cümlede bilinmeyen kalıp olmamalı ("kalıbı bilmiyorum" derse sebep KANAL'a kayar), kelimelerin hepsi bilinmeli ama birleştirilememeli. "Hep birinci cümlede kalıyorsun, kendini zorlamıyorsun" çıktı. Alternatif test: "Bitiş şeklini sevdim" → I liked the way it ended (kullanıcı beğeniyor).
 > Kullanıcının ham benzetmesi: "Spor salonuna git her gün 5 kilo kaldır seneye yine 5 kilo kaldırırsın, 20 kilo dene, hevesin kaçar ya da sakatlanırsın. ağırlığı kademe kademe arttırman lazım. bu da aynı mantık."
-> Superhook'un yeri (kullanıcının fikri): canlı testin cevabı verilip merak kapandıktan hemen sonra, benzetmeden önce; benzetmeyi dinlemeye değer kılsın. Alternatif: "Daha çok konuşman da bunu çözmüyor."
+> Superhook'un yeri (kullanıcının fikri): canlı testin cevabı verilip merak kapandıktan hemen sonra, benzetmeden önce; benzetmeyi dinlemeye değer kılsın. Kullanıcının ham cümlesi: "basit bir mantığı var anlamazsan çözemezsin." Diğer seçenek: "Böyle konuşmaya devam edersen seneye de birleştiremeyeceksin."
 > Çark gittikçe zorlaşmalı (script bunu söylüyor). Yayınlanmadan önce çark ve ManyChat'te ÇARK + CARK hazır olmalı.
 
 ---
