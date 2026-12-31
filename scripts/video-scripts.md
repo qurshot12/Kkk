@@ -338,9 +338,11 @@ derdini anlatabiliyorsun ama derinleşemiyorsun. bu yüzden daha çok pratik yap
 
 **1. Hook (kullanıcının cümleleri):** 5-6 sene Amerika'da yaşayıp istediği gibi İngilizce konuşamayan öğrencilerim oldu. Her gün İngilizce konuşuyorlardı ama derin sohbet ederken tıkanıyorlardı.
 
-**2. Superhook [taslak]:** Yani Amerika'ya da taşınsan bu kendiliğinden çözülmüyor.
+**2. Superhook (kullanıcı onayladı):** Yani Amerika'ya da taşınsan bu kendiliğinden çözülmüyor.
 
-> 3. adım (sonuç cümlesi) çıktı: "Türkiye'den bile çözebilirsin" kullanıcıya doğal gelmedi. Superhook'tan direkt canlı teste geçiliyor. Superhook alternatifi: "Yani mesele Amerika'da yaşamak değil."
+**3. Sonuç:** Ama sebebini bilirsen çözebilirsin.
+
+> "Türkiye'den bile" çıktı (kullanıcıya saçma geldi), gerisi kaldı.
 
 **Canlı test (kullanıcı onayladı):** Mesela "I don't understand" diyebiliyorsun. Ama "Bana neden söylemediğini hâlâ anlamıyorum" demek istediğinde tıkanıyorsun. [Ekran: I still don't understand why he didn't tell me.]
 
