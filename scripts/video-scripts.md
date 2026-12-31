@@ -281,21 +281,21 @@ Sunum,toplantı,mülakat gibi senaryolara yeterince hazırlanmadın. İyi bir m�
 
 **CTA (karar bekliyor):** SORU (kolaydan derine giden soru listesi, henüz hazır değil) ya da KANAL (sebep zorlamamak olduğu için kopuk kalabilir).
 
-### 12. script: 2. versiyon (30 Aralık, kullanıcının düzeltmeleriyle)
+### 12. script: ÇEKİM VERSİYONU (31 Aralık, kullanıcı onayladı)
 
 **Ekran yazısı:** İngilizcede neden orta seviyeden çıkamıyorsun?
 
 İngilizcede orta seviyeden çıkamıyorsan, sebebi az konuşman değil.
-[Taslak] Mesela "I watched a movie" diyebiliyorsun. Ama "Geçen hafta bahsettiğin filmi izledim" demek istediğinde tıkanıyorsun. [Ekran: I watched the movie you told me about last week.]
-[Taslak] Bütün kelimeleri biliyorsun ama birleştiremiyorsun.
-[Superhook, kullanıcının fikri + Claude'un birleştirmesi] Bunun basit bir mantığı var, anlamazsan seneye de aynı yerdesin.
+Mesela "I watched a movie" diyebiliyorsun. Ama "Geçen hafta bahsettiğin filmi izledim" demek istediğinde tıkanıyorsun. [Ekran: I watched the movie you told me about last week.]
+Buradaki bütün kelimeleri biliyorsun ama birleştiremiyorsun.
+Bunun basit bir mantığı var.
 Spor salonuna git, her gün 5 kilo kaldır, seneye yine 5 kilo kaldırırsın. 20 kilo dene, sakatlanırsın. Ağırlığı kademe kademe artırman lazım.
-Konuşma becerini bu şekilde geliştirebilmen için gittikçe zorlaşan bir konuşma çarkı yaptım. ÇARK yaz, göndereyim.
+Konuşma becerini bu şekilde geliştirebilmen için bir konuşma çarkı yaptım. ÇARK yaz, göndereyim.
 
 > Kullanıcının kararları: üç aşamalı test yok, iki aşama. İkinci cümlede bilinmeyen kalıp olmamalı ("kalıbı bilmiyorum" derse sebep KANAL'a kayar), kelimelerin hepsi bilinmeli ama birleştirilememeli. "Hep birinci cümlede kalıyorsun, kendini zorlamıyorsun" çıktı. Alternatif test: "Bitiş şeklini sevdim" → I liked the way it ended (kullanıcı beğeniyor).
 > Kullanıcının ham benzetmesi: "Spor salonuna git her gün 5 kilo kaldır seneye yine 5 kilo kaldırırsın, 20 kilo dene, hevesin kaçar ya da sakatlanırsın. ağırlığı kademe kademe arttırman lazım. bu da aynı mantık."
 > Superhook'un yeri (kullanıcının fikri): canlı testin cevabı verilip merak kapandıktan hemen sonra, benzetmeden önce; benzetmeyi dinlemeye değer kılsın. Kullanıcının ham cümlesi: "basit bir mantığı var anlamazsan çözemezsin." Diğer seçenek: "Böyle konuşmaya devam edersen seneye de birleştiremeyeceksin."
-> Çark gittikçe zorlaşmalı (script bunu söylüyor). Yayınlanmadan önce çark ve ManyChat'te ÇARK + CARK hazır olmalı.
+> "Anlamazsan seneye de aynı yerdesin" çıktı: kullanıcıya keyifsiz ve yargılayıcı geldi. "Gittikçe zorlaşan" CTA'dan çıktı, benzetme zaten söylüyor; çarkın kendisi yine kademeli olacak. Yayınlanmadan önce çark ve ManyChat'te ÇARK + CARK hazır olmalı.
 
 ---
 
