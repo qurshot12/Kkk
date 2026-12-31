@@ -344,8 +344,9 @@ derdini anlatabiliyorsun ama derinleşemiyorsun. bu yüzden daha çok pratik yap
 
 **Canlı test [taslak]:** Mesela "I don't understand" diyebiliyorsun. Ama "Bana neden söylemediğini hâlâ anlamıyorum" demek istediğinde tıkanıyorsun. [Ekran: I still don't understand why he didn't tell me.]
 
-**Sebep [taslak, kullanıcı doğrulayacak]:** Çünkü günlük hayatta hep aynı kısa cümleler yetiyor. Markette, işte kimse seninle derin sohbet etmiyor.
+**Sebep [taslak, gözlem kullanıcının]:** Bu İngilizcen kötü olduğu için değil. Tam tersi, işini halledecek kadar iyi konuştuğun için kimse seni zorlamıyor. Derin sohbet de bir anda çok zor geliyor, çünkü arada basamak yok.
 
-**CTA [taslak]:** Derin sohbete maruz kalabileceğin kanalların listesini yaptım. Yorumlara KANAL yaz, göndereyim.
+**CTA [taslak]:** O basamakları tek tek çıkabilmen için bir konuşma çarkı yaptım. Yorumlara ÇARK yaz, göndereyim.
 
-> Benzetme yok, hikaye o işi görüyor. Sebep, kullanıcının daha önce anlattığı gözleme dayanıyor (alışkın olduğu kısa kalıplar, günlük hayatta risk gerekmiyor). Şehir, meslek, isim verme.
+> Kullanıcının kararı: KANAL değil ÇARK. Bu kitle yeterince anlıyor, konuşurken yapamıyor. Native biriyle derin sohbet de zor; kademe kademe tırmanma yaşanmadığı için yıllarca aynı yerde kalıyorlar.
+> Benzetme yok, hikaye o işi görüyor. Şehir, meslek, isim verme. Yayınlanmadan önce çark hazır olmalı.
