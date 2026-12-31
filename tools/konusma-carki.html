@@ -88,7 +88,7 @@ footer p{border-radius:32px;padding:32px 40px}
   </div>
   <section id="panel">
     <div aria-live="polite"><p class="q idle" id="q">Spin the wheel.</p></div>
-    <div id="timer"><button data-s="30">30s</button><button data-s="60">60s</button><button data-s="90">90s</button><output id="clock"></output><button id="stop" hidden>Stop</button></div>
+    <div id="timer" hidden><button data-s="30">30s</button><button data-s="60">60s</button><button data-s="90">90s</button><output id="clock"></output><button id="stop" hidden>Stop</button></div>
     <button id="see" aria-expanded="false" aria-controls="answers" hidden>See answer</button>
     <div id="answers" hidden></div>
   </section>
@@ -171,7 +171,7 @@ function paint(win){
   disc.append(el('circle',{r:88,fill:'#fff'}));
 }
 let tick=0;
-function idle(){stop();q.className='q idle';q.lang=lang();q.textContent=TEXT[lang()].idle;see.hidden=ans.hidden=true}
+function idle(){stop();q.className='q idle';q.lang=lang();q.textContent=TEXT[lang()].idle;$('timer').hidden=see.hidden=ans.hidden=true}
 const times=[...document.querySelectorAll('#timer [data-s]')];
 function stop(msg=''){clearInterval(tick);$('clock').textContent=msg;$('timer').className='';$('stop').hidden=true;times.forEach(b=>b.hidden=false)}
 times.forEach(b=>b.addEventListener('click',()=>{stop();const end=Date.now()+b.dataset.s*1000;
@@ -184,7 +184,7 @@ function setLevel(i){run++;lv=i;rot=0;turn(0);paint();idle();spin.disabled=false
   tabs.forEach((b,k)=>{b.setAttribute('aria-selected',k===i);b.tabIndex=k===i?0:-1});slide()}
 const slide=()=>{const b=tabs[lv];$('thumb').style.width=b.offsetWidth+'px';$('thumb').style.transform=`translateX(${b.offsetLeft}px)`};
 function show(i){const x=LEVELS[lv][1][i];paint(i);
-  q.className='q';q.lang='en';q.textContent=x[1];q.classList.add('in');
+  q.className='q';q.lang='en';q.textContent=x[1];$('timer').hidden=false;q.classList.add('in');
   ans.replaceChildren(...x.slice(2).map(t=>{const p=document.createElement('p');p.textContent=t;return p}));
   ans.hidden=true;see.hidden=false;see.textContent='See answer';see.setAttribute('aria-expanded',false);
   if(see.getBoundingClientRect().bottom>innerHeight)see.scrollIntoView({block:'end',behavior:still.matches?'auto':'smooth'})}
