@@ -281,6 +281,8 @@ Sunum,toplantı,mülakat gibi senaryolara yeterince hazırlanmadın. İyi bir m�
 
 **CTA (karar bekliyor):** SORU (kolaydan derine giden soru listesi, henüz hazır değil) ya da KANAL (sebep zorlamamak olduğu için kopuk kalabilir).
 
+> **ÇARK hazır (31 Aralık):** https://test.englishwithkursat.com/cark (kaynak: `tools/konusma-carki.html`). ManyChat'te ÇARK + CARK kelimelerine bu link konacak.
+
 ### 12. script: ÇEKİM VERSİYONU (31 Aralık, kullanıcı onayladı)
 
 **Ekran yazısı:** İngilizcede neden orta seviyeden çıkamıyorsun?
