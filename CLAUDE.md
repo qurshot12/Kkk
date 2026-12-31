@@ -33,6 +33,7 @@ Kullanıcı Türk B1 ve B2 İngilizce öğrencileri için Instagram'da kısa vid
 ## Gerçek öğrenci hikayeleri (kullanıcının kendi anlattığı, videoda kullanılabilir)
 - Amerika'da yaşayan, İngilizcesi çok iyi bir öğrencisi derin sohbette zorlanıyordu. Kullanıcı derste hiç risk almadığını fark etti. Her soruya alışkın olduğu kısa kalıplarla cevap veriyordu. Günlük hayatın koşuşturmasında risk almak gerekmiyor, ama derste derin sorulara bir noktada derin cevap vermek zorunda kaldı (kullanıcının benzetmesi: terapide açılmak gibi). Sonunda kişisel ve zor bir konuyu İngilizce anlatabildi. (Videoda isim ve kimliğini belli edecek ayrıntı verme; kişisel konuyu anlatmadan önce öğrencinin onayını al.)
 
+- 5-6 sene Amerika'da yaşayıp istediği gibi İngilizce konuşamayan öğrencileri oldu (birden fazla). Her gün İngilizce konuşuyorlardı ama derin sohbet ederken tıkanıyorlardı. "Sebebi az konuşman değil" iddiasının gerçek kanıtı. (12. scripte değil, başka bir videoya; kimlik belli edecek ayrıntı verme.)
 - Haftada 1 ders yapan bir öğrencisi, derslerde ilgilendiği konuları tartışıp o konularda kaliteli içerik tüketerek 3 ay sonra rahatlıkla politika tartışabilir hale geldi (0b. videoda kullanıldı).
 
 ## Script yazarken

@@ -134,3 +134,11 @@ Dikkat: Bunların sebebi "yeterince denemedin", CTA'sı konuşma pratiği (ÇARK
 Kullanıcının notu: "daha az ingilizce çalış hatta hiç çalışma. deniyorsun ama rutine oturtamıyorsun çünkü çok önemsiyorsun." Fikir: gaza gelip günde 1-2 saat hedeflemek yerine standardı düşük tut, düzenli kal.
 
 Öneriler (Claude): Zamanlama yılbaşı, ilk hafta kaçmadan. Merkez cümle "çünkü çok önemsiyorsun" (suçu izleyiciden alıyor). Canlı test: "Hedefin günde kaç dakikaydı? Dün kaç dakika çalıştın?" CTA: şimdilik KANAL (günde tek video), ÇARK hazır olunca günde 5 dakika. Satıştan çok erişim videosu, trial reel ya da story.
+
+## Amerika'da yaşayan öğrenciler (31 Aralık, kullanıcının fikri)
+
+Kullanıcının cümlesi: "5-6 sene Amerika'da yaşayıp istediği gibi İngilizce konuşamayan öğrencilerim oldu. Her gün İngilizce konuşuyorlardı ama derin sohbet ederken tıkanıyorlardı."
+
+- Kullanım: "sebebi az konuşman değil" iddiasının kanıtı. 12. scripte girmeyecek.
+- Öneri (Claude, onaylanmadı): ekran yazısı "Neden İngilizce derin sohbet edemiyorsun?", ilk cümle hikaye, sonra canlı test, sebep, KANAL.
+- 5. scriptin ("Neden çok konuşmak İngilizceni geliştirmiyor?") aynı fikri soyut kalmıştı; bu hikaye onu somutlaştırıyor.
