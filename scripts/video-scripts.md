@@ -327,3 +327,25 @@ derdini anlatabiliyorsun ama derinleşemiyorsun. bu yüzden daha çok pratik yap
 **Çözüm:** Standardı aşağı koy ama düzenli kal, mesela günde tek video.
 
 **CTA:** KANAL (ÇARK hazır olursa günde 5 dakika).
+
+---
+
+## 15. Amerika'da yaşayan öğrenciler (Claude'un taslağı, kullanıcı kendi ağzına çevirecek)
+
+**Durum:** 12. script çekildi (31 Aralık), sıradaki bu. İlk hook stacking denemesi.
+
+**Ekran yazısı (öneri):** Amerika'da 5 sene yaşadı / ama derin sohbet edemiyor. Yedek: Neden İngilizce derin sohbet edemiyorsun?
+
+**1. Hook (kullanıcının cümleleri):** 5-6 sene Amerika'da yaşayıp istediği gibi İngilizce konuşamayan öğrencilerim oldu. Her gün İngilizce konuşuyorlardı ama derin sohbet ederken tıkanıyorlardı.
+
+**2. Superhook [taslak]:** Yani Amerika'ya da taşınsan bu kendiliğinden çözülmüyor.
+
+**3. Sonuç [taslak]:** Ama sebebini bilirsen Türkiye'den bile çözebilirsin.
+
+**Canlı test [taslak]:** Mesela "I don't understand" diyebiliyorsun. Ama "Bana neden söylemediğini hâlâ anlamıyorum" demek istediğinde tıkanıyorsun. [Ekran: I still don't understand why he didn't tell me.]
+
+**Sebep [taslak, kullanıcı doğrulayacak]:** Çünkü günlük hayatta hep aynı kısa cümleler yetiyor. Markette, işte kimse seninle derin sohbet etmiyor.
+
+**CTA [taslak]:** Derin sohbete maruz kalabileceğin kanalların listesini yaptım. Yorumlara KANAL yaz, göndereyim.
+
+> Benzetme yok, hikaye o işi görüyor. Sebep, kullanıcının daha önce anlattığı gözleme dayanıyor (alışkın olduğu kısa kalıplar, günlük hayatta risk gerekmiyor). Şehir, meslek, isim verme.
