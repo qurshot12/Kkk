@@ -346,7 +346,7 @@ derdini anlatabiliyorsun ama derinleşemiyorsun. bu yüzden daha çok pratik yap
 
 **Sebep (kullanıcının cümleleri):** Bu İngilizcen kötü olduğu için değil. Tam tersi, kendini idare edecek kadar konuşabildiğin için. Ama derin sohbet de bir anda zor geliyor, çünkü arada basamak yok.
 
-> Öneri (onay bekliyor): "konuşabildiğin için"den sonra "kimse seni zorlamıyor" eklensin, sebep-sonuç bağı kopmasın.
+> "Kimse seni zorlamıyor" eklenmeyecek (kullanıcının kararı): "idare etmek" zaten iyi konuşmak olmadığını söylüyor, izleyici anlıyor.
 
 **CTA [taslak]:** O basamakları tek tek çıkabilmen için bir konuşma çarkı yaptım. Yorumlara ÇARK yaz, göndereyim.
 
