@@ -342,9 +342,11 @@ derdini anlatabiliyorsun ama derinleşemiyorsun. bu yüzden daha çok pratik yap
 
 **3. Sonuç [taslak]:** Ama sebebini bilirsen Türkiye'den bile çözebilirsin.
 
-**Canlı test [taslak]:** Mesela "I don't understand" diyebiliyorsun. Ama "Bana neden söylemediğini hâlâ anlamıyorum" demek istediğinde tıkanıyorsun. [Ekran: I still don't understand why he didn't tell me.]
+**Canlı test (kullanıcı onayladı):** Mesela "I don't understand" diyebiliyorsun. Ama "Bana neden söylemediğini hâlâ anlamıyorum" demek istediğinde tıkanıyorsun. [Ekran: I still don't understand why he didn't tell me.]
 
-**Sebep [taslak, gözlem kullanıcının]:** Bu İngilizcen kötü olduğu için değil. Tam tersi, işini halledecek kadar iyi konuştuğun için kimse seni zorlamıyor. Derin sohbet de bir anda çok zor geliyor, çünkü arada basamak yok.
+**Sebep (kullanıcının cümleleri):** Bu İngilizcen kötü olduğu için değil. Tam tersi, kendini idare edecek kadar konuşabildiğin için. Ama derin sohbet de bir anda zor geliyor, çünkü arada basamak yok.
+
+> Öneri (onay bekliyor): "konuşabildiğin için"den sonra "kimse seni zorlamıyor" eklensin, sebep-sonuç bağı kopmasın.
 
 **CTA [taslak]:** O basamakları tek tek çıkabilmen için bir konuşma çarkı yaptım. Yorumlara ÇARK yaz, göndereyim.
 
