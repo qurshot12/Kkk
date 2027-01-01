@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Speaking Wheel</title>
-<meta name="claude:search" content="A speaking wheel for English learners with four levels, from Beginner 1 to Advanced. Spin it, get a conversational question, start the timer, answer out loud, then tap See answer for two sample answers. Instructions are in Turkish on the beginner levels. White page, navy and cream wheel, yellow spin button. Also: conversation wheel, ESL question spinner.">
+<meta name="claude:search" content="A speaking wheel for English learners with four levels, from Beginner 1 to Advanced. Spin it, get a conversational question, start the timer, answer out loud, then tap See answer for two sample answers. Below the advanced level, three blurred follow-up questions clear up when tapped. Instructions are in Turkish on the beginner levels. White page, navy and cream wheel, yellow spin button. Also: conversation wheel, ESL question spinner.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -44,6 +44,17 @@ main{max-width:1120px;margin:0 auto;padding:56px 32px 40px;display:grid;grid-tem
 #answers p{position:relative;padding:4px 0 4px 20px;line-height:1.6}
 #answers p+p{margin-top:20px}
 #answers p::before{content:"";position:absolute;left:0;top:8px;bottom:8px;width:3px;border-radius:3px;background:var(--yellow)}
+#more{margin-top:30px}
+#more h2{margin:0 0 6px;display:flex;justify-content:space-between;gap:12px;font-size:14px;font-weight:600;letter-spacing:-.012em}
+#more h2 span{font-weight:400;color:var(--soft);transition:opacity .5s}
+#more.done h2 span{opacity:0}
+#list button{display:block;width:100%;text-align:left;background:none;border-top:1px solid var(--line);padding:15px 0;min-height:54px;font-size:17px;font-weight:500;line-height:1.4}
+#list button[aria-expanded=true]{cursor:default}
+#list i{display:inline-block;font-style:normal;white-space:pre;filter:blur(9px);opacity:.5;animation:drift 3.6s ease-in-out infinite alternate;animation-delay:calc(var(--n)*-.7s)}
+#list button:hover i{opacity:.68}
+#list [aria-expanded=true] i{opacity:1;filter:none;animation:clear .9s var(--ease) both;animation-delay:calc(var(--n)*55ms)}
+@keyframes drift{from{transform:translate(-2px,1px)}to{transform:translate(3px,-1px)}}
+@keyframes clear{from{filter:blur(9px);opacity:.5;transform:translateY(5px) scale(1.04)}60%{opacity:1}to{filter:blur(0);opacity:1;transform:none}}
 .in{animation:in .7s var(--ease) both}
 @keyframes in{from{opacity:0;transform:translateY(12px)}}
 footer{max-width:1120px;margin:0 auto;padding:0 32px 48px}
@@ -84,6 +95,7 @@ footer{max-width:1120px;margin:0 auto;padding:0 32px 48px}
     <div id="timer" hidden><button data-s="30">30s</button><button data-s="60">60s</button><button data-s="90">90s</button><output id="clock"></output><button id="stop" hidden>Stop</button></div>
     <button id="see" aria-expanded="false" aria-controls="answers" hidden>See answer</button>
     <div id="answers" hidden></div>
+    <div id="more" hidden><h2>Follow-up questions <span>Tap to reveal</span></h2><div id="list"></div></div>
   </section>
 </main>
 <footer>
@@ -141,6 +153,43 @@ const LEVELS=[
  ['The last day',"If you could find out when you're going to die, would you?","No. Even if it was fifty years away, I'd spend every one of them counting down. Not knowing is what lets me enjoy an ordinary Tuesday.","I think I would. Most of us live like we have forever, and that's exactly why we keep putting things off. A date would force me to be honest about what matters."],
  ['Cancel culture',"Does everyone deserve a second chance after they get canceled?","Not everyone, but most people do. If we never let anyone come back, there's no reason for them to admit they were wrong in the first place.","It depends on what they did and what they've done since. An apology written by a lawyer isn't the same as actually changing."]]]
 ];
+// Follow-up questions, by level and wheel label. Advanced has none.
+const FOLLOW={
+"Beginner 1":{
+ "Name":["Does your name mean something?", "Do you have a nickname?", "Who picked your name?"],
+ "How are you?":["Did you sleep well?", "What are you doing today?", "What makes you feel better on a bad day?"],
+ "Home":["What's it like there?", "What food is it famous for?", "Do you still live there?"],
+ "Work":["Do you like it?", "What time do you start?", "What's the hardest part?"],
+ "Hobbies":["How often do you do it?", "Who do you do it with?", "When did you start?"],
+ "Free time":["Do you like staying home or going out?", "What did you do yesterday?", "Do you have enough free time?"],
+ "Food":["Can you cook it?", "Where can I eat a good one?", "What food do you hate?"],
+ "Family":["Who are you closest to?", "Do you live near your family?", "What do you do together?"],
+ "Music":["Who's your favorite singer?", "When do you listen to music?", "Can you sing?"],
+ "Mornings":["What time do you get up?", "What do you have for breakfast?", "What time do you go to bed?"]},
+"Beginner 2":{
+ "Your day":["What was the best part?", "Did anything funny happen?", "What are you doing tonight?"],
+ "Social media":["Which app do you use the most?", "How long are you on your phone every day?", "Could you stop using it for a month?"],
+ "Dream trip":["Who would you take with you?", "What would you do first?", "Why haven't you gone yet?"],
+ "Last summer":["Who did you spend it with?", "What's your favorite summer memory?", "What do you want to do next summer?"],
+ "$10 million":["Would you tell your friends?", "Would you keep working?", "What's the first thing you'd buy?"],
+ "Weekend":["Did you have a good time?", "Do you like busy weekends or quiet ones?", "What are you doing this weekend?"],
+ "Movies":["What's it about?", "When did you first see it?", "Who do you like to watch movies with?"],
+ "Best friend":["How did you meet?", "What do you two do together?", "Do you ever fight?"],
+ "Cooking":["What's the best thing you can make?", "Who taught you?", "Did you ever make something terrible?"],
+ "Your city":["What would you change about it?", "Where do you take people when they visit?", "Where else would you like to live?"]},
+"Intermediate":{
+ "Best trip":["What went wrong on that trip?", "Would you go back, or would it ruin the memory?", "Is it more about the place or the people?"],
+ "City or town":["What would you miss the most?", "Where would you want to raise kids?", "Do you think you'll feel the same when you're 60?"],
+ "First date":["What if one person makes a lot more money?", "Would it bother you if they let you pay for everything?", "What's something that would end a first date for you right away?"],
+ "AI & jobs":["Is your job safe?", "What's something you'd never want AI to do?", "If nobody had to work, what would people do all day?"],
+ "Your ex":["Would you be OK with your partner being close to their ex?", "Should you unfollow your ex?", "Have you ever seen it actually work?"],
+ "Partner's phone":["Would you give your partner your password?", "What would you do if you found something?", "Is hiding a message the same as lying?"],
+ "College":["If you could start over, would you study the same thing?", "Would you hire someone without a degree?", "Do parents push their kids too hard to go?"],
+ "Kids & phones":["How old were you when you got your first phone?", "Should schools ban them?", "Are adults any better with their phones?"],
+ "Money":["How much would be enough for you?", "Do you know anyone who's rich and unhappy?", "Would you rather have more money or more free time?"],
+ "Office":["Do you think people work less when nobody's watching?", "Can you really make friends with coworkers on a screen?", "What does your perfect workday look like?"],
+ "White lies":["What's the last white lie you told?", "Would you want your friends to tell you the truth about your partner?", "When does a small lie become a big one?"],
+ "Love or money":["How long could you last?", "Have you ever stayed somewhere just for the money?", "Is it OK to just have a job and not love it?"]}};
 const $=i=>document.getElementById(i),disc=$('disc'),q=$('q'),see=$('see'),ans=$('answers'),spin=$('spin');
 const still=matchMedia('(prefers-reduced-motion: reduce)'),R=298;
 const tabs=LEVELS.map(([n],i)=>{const b=document.createElement('button');b.textContent=n;b.setAttribute('role','tab');b.addEventListener('click',()=>setLevel(i));return b});
@@ -167,7 +216,7 @@ function paint(win){
     disc.append(el('text',{x:R-38,y:0,transform:`rotate(${c})`,'text-anchor':'end','dominant-baseline':'central','font-size':20,'font-weight':on?600:500,'letter-spacing':'-.4',fill:on?'#0A1226':'rgba(255,255,255,.88)'},x[0]))});
 }
 let tick=0;
-function idle(){stop();q.className='q idle';q.lang=lang();q.textContent=TEXT[lang()].idle;$('timer').hidden=see.hidden=ans.hidden=true}
+function idle(){stop();q.className='q idle';q.lang=lang();q.textContent=TEXT[lang()].idle;$('timer').hidden=see.hidden=ans.hidden=$('more').hidden=true}
 const times=[...document.querySelectorAll('#timer [data-s]')];
 function stop(msg=''){clearInterval(tick);$('clock').textContent=msg;$('timer').className='';$('stop').hidden=true;times.forEach(b=>b.hidden=false)}
 times.forEach(b=>b.addEventListener('click',()=>{stop();const end=Date.now()+b.dataset.s*1000;
@@ -183,6 +232,12 @@ function show(i){const x=LEVELS[lv][1][i];paint(i);
   q.className='q';q.lang='en';q.textContent=x[1];$('timer').hidden=false;q.classList.add('in');
   ans.replaceChildren(...x.slice(2).map(t=>{const p=document.createElement('p');p.textContent=t;return p}));
   ans.hidden=true;see.hidden=false;see.textContent='See answer';see.setAttribute('aria-expanded',false);
+  const f=(FOLLOW[LEVELS[lv][0]]||{})[x[0]];$('more').hidden=!f;$('more').className='';
+  $('list').replaceChildren(...(f||[]).map((t,k)=>{const b=document.createElement('button');
+    b.setAttribute('aria-expanded',false);b.setAttribute('aria-label',`Reveal follow-up question ${k+1}`);
+    t.split(' ').forEach((w,n,a)=>{const e=document.createElement('i');e.textContent=w;e.style.setProperty('--n',n);b.append(e,n<a.length-1?' ':'')});
+    b.addEventListener('click',()=>{b.setAttribute('aria-expanded',true);b.setAttribute('aria-label',t);
+      if(!$('list').querySelector('[aria-expanded=false]'))$('more').className='done'});return b}));
   if(see.getBoundingClientRect().bottom>innerHeight)see.scrollIntoView({block:'end',behavior:still.matches?'auto':'smooth'})}
 spin.addEventListener('click',()=>{
   const id=++run;if(!left[lv].length)left[lv]=[...LEVELS[lv][1].keys()];
