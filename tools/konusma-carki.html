@@ -215,7 +215,7 @@ try{const o=JSON.parse(localStorage.getItem('cark-used'))||{};LEVELS.forEach(([n
 const save=()=>{$('reset').hidden=!used[lv].size;try{localStorage.setItem('cark-used',JSON.stringify(Object.fromEntries(LEVELS.map(([n],i)=>[n,[...used[i]]]))))}catch(e){}};
 let lv=0,rot=0,run=0;
 const TEXT={
- tr:{idle:'Çarkı çevir.',done:'Hepsi bitti. Baştan başlamak için Reset\'e bas.',how:'Kendini sesli kaydet ve daha sonra dinle. Bunu günde 10 dakika bile kullansan 2 hafta içinde farkı hissedersin. Aktif kullandığın kas güçleniyor.',work:'Birebir çalışmak istiyorum diyorsan',apply:'Buradan başvur'},
+ tr:{idle:'Çarkı çevir.',done:'Hepsi bitti. Baştan başlamak için Reset\'e bas.',how:'Kendini sesli kaydet ve daha sonra dinle. Bunu günde 10 dakika bile kullansan 2 hafta içinde farkı hissedersin. Aktif kullandığın kas güçleniyor.',work:'Birebir çalışmak istiyorsan',apply:'Buradan başvur'},
  en:{idle:'Spin the wheel.',done:'That\'s all of them. Hit Reset to start over.',how:'Record yourself and listen to it later. Even with just 10 minutes a day, you\'ll feel the difference in 2 weeks. The muscle you use is the one that gets stronger.',work:'Want to work with me one-on-one?',apply:'Apply here'}};
 const lang=()=>LEVELS[lv][0].startsWith('Beginner')?'tr':'en',step=()=>360/LEVELS[lv][1].length;
 const pt=(r,d)=>{const a=d*Math.PI/180;return (r*Math.cos(a)).toFixed(2)+' '+(r*Math.sin(a)).toFixed(2)};
