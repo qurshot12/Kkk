@@ -30,6 +30,10 @@ Ayrıntı gerekirse PDF'lere bak, normalde bu özet yeterli.
 
 Çıkış hissi: "Bunu izlemeye devam etmem lazım."
 
+## Ekran yazısı ve sesli hook
+- Ekran yazısı (text hook) ile sesli hook aynı cümle olmak zorunda değil, ama birbirini tamamlamalı. (Kaynak: kullanıcı Kallaway'in bir videosunda kendisinden duydu, PDF'lerden değil.)
+- Bizdeki kontrol (Claude'un uyarlaması, iki soru): (1) Ekran ve ses aynı konuda mı? (2) Ses, ekranda olmayan bir şey ekliyor mu? Örnek, tutan video: ekran "Neden İngilizce derin sohbet edemiyorsun?", ses "...sebebi az kelime bilmen değil".
+
 ## Rehook
 - Ortalama dikkat süresi 20 ile 25 saniye. Ortada bir kez sıfırlanmalı.
 - Bloklar arasında kontrast ve yeni merak yaratır. Zorlama durmamalı.

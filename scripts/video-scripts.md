@@ -294,6 +294,8 @@ Bunun basit bir mantığı var.
 Spor salonuna git, her gün 5 kilo kaldır, seneye yine 5 kilo kaldırırsın. 20 kilo dene, sakatlanırsın. Ağırlığı kademe kademe artırman lazım.
 Konuşma becerini bu şekilde geliştirebilmen için bir konuşma çarkı yaptım. ÇARK yaz, göndereyim.
 
+> **A/B planı (1 Ocak):** A = çekilen bu video, ekran "Neden İngilizcede orta seviyeden çıkamıyorsun?" (kullanıcı bu yazıyı trial reel'da denemişti: çok az izlendi, skip rate %59). B = aynı video baştan çekilecek, ekran "Neden İngilizce uzun cümlelerde donuyorsun?", ilk cümle (Claude'un taslağı): "İngilizce konuşurken iyi gidiyorsun, ama uzun bir cümle kurman gerekince donuyorsun. Sebebi az konuşman değil." Devamı aynı. Karşılaştırılan: hangi acı daha çok durduruyor.
+
 > Kullanıcının kararları: üç aşamalı test yok, iki aşama. İkinci cümlede bilinmeyen kalıp olmamalı ("kalıbı bilmiyorum" derse sebep KANAL'a kayar), kelimelerin hepsi bilinmeli ama birleştirilememeli. "Hep birinci cümlede kalıyorsun, kendini zorlamıyorsun" çıktı. Alternatif test: "Bitiş şeklini sevdim" → I liked the way it ended (kullanıcı beğeniyor).
 > Kullanıcının ham benzetmesi: "Spor salonuna git her gün 5 kilo kaldır seneye yine 5 kilo kaldırırsın, 20 kilo dene, hevesin kaçar ya da sakatlanırsın. ağırlığı kademe kademe arttırman lazım. bu da aynı mantık."
 > Superhook'un yeri (kullanıcının fikri): canlı testin cevabı verilip merak kapandıktan hemen sonra, benzetmeden önce; benzetmeyi dinlemeye değer kılsın. Kullanıcının ham cümlesi: "basit bir mantığı var anlamazsan çözemezsin." Diğer seçenek: "Böyle konuşmaya devam edersen seneye de birleştiremeyeceksin."
