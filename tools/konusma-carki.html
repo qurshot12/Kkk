@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Speaking Wheel</title>
-<meta name="claude:search" content="A speaking wheel for English learners with four levels, from Beginner 1 to Advanced. Spin it, get a conversational question, start the timer, answer out loud, then tap See answer for two sample answers. Below the advanced level, three blurred follow-up questions clear up when tapped. Instructions are in Turkish on the beginner levels. White page, navy and cream wheel, yellow spin button. Also: conversation wheel, ESL question spinner.">
+<meta name="claude:search" content="A speaking wheel for English learners with four levels, from Beginner 1 to Advanced. Spin it, get a conversational question, start the timer, answer out loud, then tap See answer for two sample answers. Below the advanced level, two blurred follow-up questions clear up when tapped. Tapping a topic on the wheel picks it directly. Instructions are in Turkish on the beginner levels. White page, navy and cream wheel, yellow spin button. Also: conversation wheel, ESL question spinner.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -28,6 +28,9 @@ main{max-width:1120px;margin:0 auto;padding:56px 32px 40px;display:grid;grid-tem
 .wheel{position:relative;width:calc(100% - 40px);max-width:460px;aspect-ratio:1;margin-right:auto;border-radius:50%}
 .wheel>svg:first-child{display:block;width:100%;height:100%;overflow:visible}
 #disc{transform-origin:0 0}
+#disc .hit{fill:transparent;cursor:pointer;transition:fill .3s}
+#disc text{pointer-events:none}
+@media(hover:hover){#disc .hit:hover{fill:rgba(255,255,255,.08)}}
 .pin{position:absolute;right:-30px;top:50%;width:18px;height:20px;transform:translateY(-50%)}
 #spin{position:absolute;inset:36.500%;border-radius:50%;background:var(--yellow);font-weight:600;font-size:19px;padding:0;transition:transform .4s var(--ease)}
 #spin:active,#spin:disabled{transform:scale(.95)}#spin:disabled{cursor:default}
@@ -156,40 +159,40 @@ const LEVELS=[
 // Follow-up questions, by level and wheel label. Advanced has none.
 const FOLLOW={
 "Beginner 1":{
- "Name":["Does your name mean something?", "Do you have a nickname?", "Who picked your name?"],
- "How are you?":["Did you sleep well?", "What are you doing today?", "What makes you feel better on a bad day?"],
- "Home":["What's it like there?", "What food is it famous for?", "Do you still live there?"],
- "Work":["Do you like it?", "What time do you start?", "What's the hardest part?"],
- "Hobbies":["How often do you do it?", "Who do you do it with?", "When did you start?"],
- "Free time":["Do you like staying home or going out?", "What did you do yesterday?", "Do you have enough free time?"],
- "Food":["Can you cook it?", "Where can I eat a good one?", "What food do you hate?"],
- "Family":["Who are you closest to?", "Do you live near your family?", "What do you do together?"],
- "Music":["Who's your favorite singer?", "When do you listen to music?", "Can you sing?"],
- "Mornings":["What time do you get up?", "What do you have for breakfast?", "What time do you go to bed?"]},
+ "Name":["Are you named after someone?", "Do you go by anything else?"],
+ "How are you?":["Did you sleep OK?", "What are you up to today?"],
+ "Home":["What's it like there?", "Do you still live there?"],
+ "Work":["Do you like it?", "How did you get into that?"],
+ "Hobbies":["How long have you been doing that?", "Are you any good at it?"],
+ "Free time":["Do you go out a lot?", "What did you do last night?"],
+ "Food":["Can you make it yourself?", "Do you know a good place for it?"],
+ "Family":["Are you close with your family?", "Do they live nearby?"],
+ "Music":["Who do you listen to the most?", "Have you been to any good concerts?"],
+ "Mornings":["What time do you usually get up?", "Coffee or tea?"]},
 "Beginner 2":{
- "Your day":["What was the best part?", "Did anything funny happen?", "What are you doing tonight?"],
- "Social media":["Which app do you use the most?", "How long are you on your phone every day?", "Could you stop using it for a month?"],
- "Dream trip":["Who would you take with you?", "What would you do first?", "Why haven't you gone yet?"],
- "Last summer":["Who did you spend it with?", "What's your favorite summer memory?", "What do you want to do next summer?"],
- "$10 million":["Would you tell your friends?", "Would you keep working?", "What's the first thing you'd buy?"],
- "Weekend":["Did you have a good time?", "Do you like busy weekends or quiet ones?", "What are you doing this weekend?"],
- "Movies":["What's it about?", "When did you first see it?", "Who do you like to watch movies with?"],
- "Best friend":["How did you meet?", "What do you two do together?", "Do you ever fight?"],
- "Cooking":["What's the best thing you can make?", "Who taught you?", "Did you ever make something terrible?"],
- "Your city":["What would you change about it?", "Where do you take people when they visit?", "Where else would you like to live?"]},
+ "Your day":["Were you super busy?", "Any plans for tonight?"],
+ "Social media":["What's your screen time?", "Which app do you waste the most time on?"],
+ "Dream trip":["Who would you go with?", "What's stopping you?"],
+ "Last summer":["Did you go anywhere?", "Any plans for this summer?"],
+ "$10 million":["Would you tell anyone?", "Would you still work?"],
+ "Weekend":["Did you have fun?", "What are you up to this weekend?"],
+ "Movies":["How many times have you seen it?", "Have you seen anything good lately?"],
+ "Best friend":["How did you guys meet?", "Do you guys ever fight?"],
+ "Cooking":["What's your go-to meal?", "Do you order in a lot?"],
+ "Your city":["Is it expensive?", "Would you ever move?"]},
 "Intermediate":{
- "Best trip":["What went wrong on that trip?", "Would you go back, or would it ruin the memory?", "Is it more about the place or the people?"],
- "City or town":["What would you miss the most?", "Where would you want to raise kids?", "Do you think you'll feel the same when you're 60?"],
- "First date":["What if one person makes a lot more money?", "Would it bother you if they let you pay for everything?", "What's something that would end a first date for you right away?"],
- "AI & jobs":["Is your job safe?", "What's something you'd never want AI to do?", "If nobody had to work, what would people do all day?"],
- "Your ex":["Would you be OK with your partner being close to their ex?", "Should you unfollow your ex?", "Have you ever seen it actually work?"],
- "Partner's phone":["Would you give your partner your password?", "What would you do if you found something?", "Is hiding a message the same as lying?"],
- "College":["If you could start over, would you study the same thing?", "Would you hire someone without a degree?", "Do parents push their kids too hard to go?"],
- "Kids & phones":["How old were you when you got your first phone?", "Should schools ban them?", "Are adults any better with their phones?"],
- "Money":["How much would be enough for you?", "Do you know anyone who's rich and unhappy?", "Would you rather have more money or more free time?"],
- "Office":["Do you think people work less when nobody's watching?", "Can you really make friends with coworkers on a screen?", "What does your perfect workday look like?"],
- "White lies":["What's the last white lie you told?", "Would you want your friends to tell you the truth about your partner?", "When does a small lie become a big one?"],
- "Love or money":["How long could you last?", "Have you ever stayed somewhere just for the money?", "Is it OK to just have a job and not love it?"]}};
+ "Best trip":["Who'd you go with?", "Would you go back?"],
+ "City or town":["Where'd you grow up?", "Could you see yourself raising kids there?"],
+ "First date":["What if they don't even offer to split it?", "What's an instant dealbreaker for you?"],
+ "AI & jobs":["Are you worried about your job?", "Do you use it at work?"],
+ "Your ex":["Would you be cool with your partner doing that?", "Do you still talk to any of yours?"],
+ "Partner's phone":["Would you let them go through yours?", "So what would you do if you found something?"],
+ "College":["Do you actually use anything you learned in school?", "Would you want your kids to go?"],
+ "Kids & phones":["How old were you when you got yours?", "What if all their friends have one?"],
+ "Money":["How much would be enough for you?", "What would you do if you never had to work again?"],
+ "Office":["Do you actually get more done at home?", "Do you hang out with your coworkers?"],
+ "White lies":["Would you want to know the truth?", "Are you a good liar?"],
+ "Love or money":["What if it was just for a year?", "Do you like what you do now?"]}};
 const $=i=>document.getElementById(i),disc=$('disc'),q=$('q'),see=$('see'),ans=$('answers'),spin=$('spin');
 const still=matchMedia('(prefers-reduced-motion: reduce)'),R=298;
 const tabs=LEVELS.map(([n],i)=>{const b=document.createElement('button');b.textContent=n;b.setAttribute('role','tab');b.addEventListener('click',()=>setLevel(i));return b});
@@ -213,6 +216,7 @@ function paint(win){
   L.forEach((x,i)=>{const c=i*A,on=i===win;
     disc.append(el('path',{d:`M${pt(110,c-A/2)}L${pt(R-26,c-A/2)}`,stroke:'rgba(255,255,255,.14)','stroke-width':1.5}));
     for(let k=0;k<6;k++){if(!k&&win>=0&&(on||i===(win+1)%L.length))continue;const d=c-A/2+A*k/6;disc.append(el('path',{d:`M${pt(R-(k?17:20),d)}L${pt(R-9,d)}`,stroke:on&&k?'#0A1226':'#fff','stroke-opacity':k?.35:.9,'stroke-width':k?1.5:2.5,'stroke-linecap':'round'}))}
+    const hit=el('path',{d:`M0 0L${pt(R,c-A/2)}A${R} ${R} 0 0 1 ${pt(R,c+A/2)}Z`,class:'hit'});hit.addEventListener('click',()=>pick(i));disc.append(hit);
     disc.append(el('text',{x:R-38,y:0,transform:`rotate(${c})`,'text-anchor':'end','dominant-baseline':'central','font-size':20,'font-weight':on?600:500,'letter-spacing':'-.4',fill:on?'#0A1226':'rgba(255,255,255,.88)'},x[0]))});
 }
 let tick=0;
@@ -239,14 +243,17 @@ function show(i){const x=LEVELS[lv][1][i];paint(i);
     b.addEventListener('click',()=>{b.setAttribute('aria-expanded',true);b.setAttribute('aria-label',t);
       if(!$('list').querySelector('[aria-expanded=false]'))$('more').className='done'});return b}));
   if(see.getBoundingClientRect().bottom>innerHeight)see.scrollIntoView({block:'end',behavior:still.matches?'auto':'smooth'})}
+// Turns the wheel to segment i, then shows its question. A tapped topic takes the short way round.
+function go(i,turns,ms){
+  const id=++run,A=step();paint();idle();spin.disabled=true;
+  const d=(((-i*A+(turns?(Math.random()-.5)*A*.6:0)-rot)%360)+360)%360;
+  rot+=turns?360*turns+d:d>180?d-360:d;
+  if(still.matches)ms=0;turn(ms);
+  setTimeout(()=>{if(id!==run)return;spin.disabled=false;show(i)},ms+80)}
 spin.addEventListener('click',()=>{
-  const id=++run;if(!left[lv].length)left[lv]=[...LEVELS[lv][1].keys()];
-  const i=left[lv].splice(Math.floor(Math.random()*left[lv].length),1)[0];
-  paint();idle();spin.disabled=true;
-  const A=step(),goal=-i*A+(Math.random()-.5)*A*.6;
-  rot+=360*5+(((goal-rot)%360)+360)%360;
-  const ms=still.matches?0:3600;turn(ms);
-  setTimeout(()=>{if(id!==run)return;spin.disabled=false;show(i)},ms+80)});
+  if(!left[lv].length)left[lv]=[...LEVELS[lv][1].keys()];
+  go(left[lv].splice(Math.floor(Math.random()*left[lv].length),1)[0],5,3600)});
+function pick(i){if(spin.disabled)return;left[lv]=left[lv].filter(k=>k!==i);go(i,0,900)}
 see.addEventListener('click',()=>{const open=ans.hidden;ans.hidden=!open;ans.classList.toggle('in',open);
   see.textContent=open?'Hide answer':'See answer';see.setAttribute('aria-expanded',open)});
 $('tabs').addEventListener('keydown',e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(!d)return;const i=(lv+d+LEVELS.length)%LEVELS.length;setLevel(i);tabs[i].focus()});
