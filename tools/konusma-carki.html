@@ -34,6 +34,8 @@ main{max-width:1120px;margin:0 auto;padding:56px 32px 40px;display:grid;grid-tem
 .pin{position:absolute;right:-30px;top:50%;width:18px;height:20px;transform:translateY(-50%)}
 #spin{position:absolute;inset:36.500%;border-radius:50%;background:var(--yellow);font-weight:600;font-size:19px;padding:0;transition:transform .4s var(--ease)}
 #spin:active,#spin:disabled{transform:scale(.95)}#spin:disabled{cursor:default}
+#reset{position:absolute;right:-30px;bottom:-12px;background:#F2F1EE;border-radius:99px;min-height:44px;padding:0 17px;font-size:14px;font-weight:500;transition:transform .4s var(--ease)}
+#reset:active{transform:scale(.97)}
 .q{font-weight:600;font-size:clamp(27px,3vw,38px);line-height:1.18;letter-spacing:-.035em;text-wrap:balance}
 .q.idle{color:#A3A8B4;font-weight:500}
 #timer{display:flex;align-items:center;gap:6px;margin-top:32px;min-height:46px}
@@ -92,6 +94,7 @@ footer{max-width:1120px;margin:0 auto;padding:0 32px 48px}
     <svg viewBox="-300 -300 600 600" aria-hidden="true"><g id="disc"></g></svg>
     <svg class="pin" viewBox="0 0 24 26" aria-hidden="true"><path d="M4 13 20 4v18z" fill="#0A1226" stroke="#0A1226" stroke-width="5" stroke-linejoin="round"/></svg>
     <button id="spin">Spin</button>
+    <button id="reset" hidden>Reset</button>
   </div>
   <section id="panel">
     <div aria-live="polite"><p class="q idle" id="q">Spin the wheel.</p></div>
@@ -198,11 +201,14 @@ const still=matchMedia('(prefers-reduced-motion: reduce)'),R=298;
 const tabs=LEVELS.map(([n],i)=>{const b=document.createElement('button');b.textContent=n;b.setAttribute('role','tab');b.addEventListener('click',()=>setLevel(i));return b});
 $('tabs').append(...tabs);
 const ro=new ResizeObserver(()=>slide());
-const left=LEVELS.map(()=>[]);
+// Topics that already came up, by level. Kept in the visitor's browser until they press Reset.
+const used=LEVELS.map(()=>new Set());
+try{const o=JSON.parse(localStorage.getItem('cark-used'))||{};LEVELS.forEach(([n,L],i)=>L.forEach(x=>{if((o[n]||[]).includes(x[0]))used[i].add(x[0])}))}catch(e){}
+const save=()=>{$('reset').hidden=!used[lv].size;try{localStorage.setItem('cark-used',JSON.stringify(Object.fromEntries(LEVELS.map(([n],i)=>[n,[...used[i]]]))))}catch(e){}};
 let lv=0,rot=0,run=0;
 const TEXT={
- tr:{idle:'Çarkı çevir.',how:'Kendini sesli kaydet ve daha sonra dinle. Bunu günde 10 dakika bile kullansan 2 hafta içinde farkı hissedersin. Aktif kullandığın kas güçleniyor.',work:'Birebir çalışmak istiyorum diyorsan',apply:'Buradan başvur'},
- en:{idle:'Spin the wheel.',how:'Record yourself and listen to it later. Even with just 10 minutes a day, you\'ll feel the difference in 2 weeks. The muscle you use is the one that gets stronger.',work:'Want to work with me one-on-one?',apply:'Apply here'}};
+ tr:{idle:'Çarkı çevir.',done:'Hepsi bitti. Baştan başlamak için Reset\'e bas.',how:'Kendini sesli kaydet ve daha sonra dinle. Bunu günde 10 dakika bile kullansan 2 hafta içinde farkı hissedersin. Aktif kullandığın kas güçleniyor.',work:'Birebir çalışmak istiyorum diyorsan',apply:'Buradan başvur'},
+ en:{idle:'Spin the wheel.',done:'That\'s all of them. Hit Reset to start over.',how:'Record yourself and listen to it later. Even with just 10 minutes a day, you\'ll feel the difference in 2 weeks. The muscle you use is the one that gets stronger.',work:'Want to work with me one-on-one?',apply:'Apply here'}};
 const lang=()=>LEVELS[lv][0].startsWith('Beginner')?'tr':'en',step=()=>360/LEVELS[lv][1].length;
 const pt=(r,d)=>{const a=d*Math.PI/180;return (r*Math.cos(a)).toFixed(2)+' '+(r*Math.sin(a)).toFixed(2)};
 const el=(t,p,txt)=>{const e=document.createElementNS('http://www.w3.org/2000/svg',t);for(const k in p)e.setAttribute(k,p[k]);if(txt)e.textContent=txt;return e};
@@ -217,10 +223,10 @@ function paint(win){
     disc.append(el('path',{d:`M${pt(110,c-A/2)}L${pt(R-26,c-A/2)}`,stroke:'rgba(255,255,255,.14)','stroke-width':1.5}));
     for(let k=0;k<6;k++){if(!k&&win>=0&&(on||i===(win+1)%L.length))continue;const d=c-A/2+A*k/6;disc.append(el('path',{d:`M${pt(R-(k?17:20),d)}L${pt(R-9,d)}`,stroke:on&&k?'#0A1226':'#fff','stroke-opacity':k?.35:.9,'stroke-width':k?1.5:2.5,'stroke-linecap':'round'}))}
     const hit=el('path',{d:`M0 0L${pt(R,c-A/2)}A${R} ${R} 0 0 1 ${pt(R,c+A/2)}Z`,class:'hit'});hit.addEventListener('click',()=>pick(i));disc.append(hit);
-    disc.append(el('text',{x:R-38,y:0,transform:`rotate(${c})`,'text-anchor':'end','dominant-baseline':'central','font-size':20,'font-weight':on?600:500,'letter-spacing':'-.4',fill:on?'#0A1226':'rgba(255,255,255,.88)'},x[0]))});
+    disc.append(el('text',{x:R-38,y:0,transform:`rotate(${c})`,'text-anchor':'end','dominant-baseline':'central','font-size':20,'font-weight':on?600:500,'letter-spacing':'-.4',fill:on?'#0A1226':used[lv].has(x[0])?'rgba(255,255,255,.28)':'rgba(255,255,255,.88)'},x[0]))});
 }
 let tick=0;
-function idle(){stop();q.className='q idle';q.lang=lang();q.textContent=TEXT[lang()].idle;$('timer').hidden=see.hidden=ans.hidden=$('more').hidden=true}
+function idle(){stop();q.className='q idle';q.lang=lang();q.textContent=TEXT[lang()][used[lv].size<LEVELS[lv][1].length?'idle':'done'];$('timer').hidden=see.hidden=ans.hidden=$('more').hidden=true}
 const times=[...document.querySelectorAll('#timer [data-s]')];
 function stop(msg=''){clearInterval(tick);$('clock').textContent=msg;$('timer').className='';$('stop').hidden=true;times.forEach(b=>b.hidden=false)}
 times.forEach(b=>b.addEventListener('click',()=>{stop();const end=Date.now()+b.dataset.s*1000;
@@ -228,11 +234,11 @@ times.forEach(b=>b.addEventListener('click',()=>{stop();const end=Date.now()+b.d
   const go=()=>{const t=Math.max(0,Math.ceil((end-Date.now())/1000));if(t)$('clock').textContent=Math.floor(t/60)+':'+String(t%60).padStart(2,'0');else stop("Time's up!")};
   go();tick=setInterval(go,200)}));
 $('stop').addEventListener('click',()=>stop());
-function setLevel(i){run++;lv=i;rot=0;turn(0);paint();idle();spin.disabled=false;
+function setLevel(i){run++;lv=i;rot=0;turn(0);paint();idle();save();spin.disabled=false;
   const t=TEXT[lang()],f=document.querySelector('footer');f.lang=lang();$('how').textContent=t.how;$('work').children[0].textContent=t.work;$('work').children[1].textContent=t.apply;
   tabs.forEach((b,k)=>{b.setAttribute('aria-selected',k===i);b.tabIndex=k===i?0:-1});slide()}
 const slide=()=>{const b=tabs[lv];$('thumb').style.width=b.offsetWidth+'px';$('thumb').style.transform=`translateX(${b.offsetLeft}px)`};
-function show(i){const x=LEVELS[lv][1][i];paint(i);
+function show(i){const x=LEVELS[lv][1][i];used[lv].add(x[0]);save();paint(i);
   q.className='q';q.lang='en';q.textContent=x[1];$('timer').hidden=false;q.classList.add('in');
   ans.replaceChildren(...x.slice(2).map(t=>{const p=document.createElement('p');p.textContent=t;return p}));
   ans.hidden=true;see.hidden=false;see.textContent='See answer';see.setAttribute('aria-expanded',false);
@@ -251,9 +257,11 @@ function go(i,turns,ms){
   if(still.matches)ms=0;turn(ms);
   setTimeout(()=>{if(id!==run)return;spin.disabled=false;show(i)},ms+80)}
 spin.addEventListener('click',()=>{
-  if(!left[lv].length)left[lv]=[...LEVELS[lv][1].keys()];
-  go(left[lv].splice(Math.floor(Math.random()*left[lv].length),1)[0],5,3600)});
-function pick(i){if(spin.disabled)return;left[lv]=left[lv].filter(k=>k!==i);go(i,0,900)}
+  const left=[...LEVELS[lv][1].keys()].filter(i=>!used[lv].has(LEVELS[lv][1][i][0]));
+  if(!left.length){paint();idle();return}
+  go(left[Math.floor(Math.random()*left.length)],5,3600)});
+function pick(i){if(!spin.disabled)go(i,0,900)}
+$('reset').addEventListener('click',()=>{if(spin.disabled)return;used[lv].clear();save();paint();idle();spin.focus({preventScroll:true})});
 see.addEventListener('click',()=>{const open=ans.hidden;ans.hidden=!open;ans.classList.toggle('in',open);
   see.textContent=open?'Hide answer':'See answer';see.setAttribute('aria-expanded',open)});
 $('tabs').addEventListener('keydown',e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(!d)return;const i=(lv+d+LEVELS.length)%LEVELS.length;setLevel(i);tabs[i].focus()});
