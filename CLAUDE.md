@@ -42,6 +42,10 @@ Kullanıcı Türk B1 ve B2 İngilizce öğrencileri için Instagram'da kısa vid
 - Kallaway'in genel felsefesi (kime viral olunur, satışın dört parçası, güven merdiveni, arzu hook'u) `references/kallaway/felsefe.md` dosyasında. Kendi verimizle çelişirse kendi verimiz kazanır.
 - Hikaye akışında "ama / bu yüzden" (South Park) bağlantılarını kullan.
 - Bitmiş scriptleri `scripts/video-scripts.md` dosyasına ekle.
+- **Her scriptte şu üç şeye bak** (kullanıcının isteği, 2 Ocak; zorla sokma, eksikse kullanıcıya göster):
+  1. **İkinci şaşırtma:** canlı test birinci "aha", ondan sonra ikinci bir beklenmedik şey var mı? İlki dinletir, ikincisi güven kazandırır (Kallaway). 3. ve 7. videoda düşüş canlı testten sonra başladı; kullanıcı da buna şimdiye kadar yeterince bakılmadığını düşünüyor. Benzetme ya da açıklama ikinci aha sayılmaz, izleyicinin bilmediği ya da beklemediği bir şey olmalı.
+  2. **İzleyiciyi övmek:** sebep izleyiciyi onurlandıran ve gerçekten doğru bir yerden kuruluyor mu? (Ayrıntı aşağıda, "Sebebi izleyiciyi onurlandıran doğru bir yerden kur".)
+  3. **Superhook:** hook'tan sonra acıyı çeviren bir cümle ya da canlı test var mı? (Ayrıntı hemen aşağıda, hook stacking.)
 - **Hook stacking** (briarcochran'ın reel'inden, kullanıcı beğendi; yalnızca ihtiyacı olan scriptlerde): asıl değere geçmeden art arda üç kısa hook. (1) Hook: durdurur. (2) Superhook: acıyı çevirir, "yapmazsan ne olur". (3) Hayal edilen sonuç: "yaparsan ne olur". Gerekirse ileride rehook. Kendi verimize uyarlaması: hook'tan hemen sonra güçlü bir canlı test varsa superhook odur, araya cümle ekleme; videodaki örnekler bilerek ekstrem, adam genel mantığı anlatıyor; bizim dilimiz o kadar sert olmak zorunda değil (kullanıcının notu). Gerçekçi ve tanıdık bir sonuç yeterli; kullanıcının gerçekçi bulduğu ton: "Yoksa şubatta yine bırakmış olacaksın." Ama "anlamazsan seneye de aynı yerdesin" kullanıcıya keyifsiz ve yargılayıcı geldi, "benlik değil" dedi (12. script): izleyiciye doğrudan "olduğun yerde kalacaksın" deme, merak açan nötr cümle yeter ("Bunun basit bir mantığı var"). Sonuç abartılı vaat olmasın. Bizde henüz denenmedi.
 
 ## Öğrenilenler (kullanıcının kendi verisinden)
