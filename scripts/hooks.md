@@ -9,6 +9,10 @@
 - İngilizce derin sohbet edememenin asıl sebebi
 - **İngilizce derdini anlatabiliyorsun / ama derin sohbet edemiyorsun** (kullanıcı, 2 Ocak; henüz denenmedi. Kanıtlı iki kapının birleşimi: 42 binlik carousel'in çatışması + %51'lik videonun "derin sohbet edemiyorsun"u. Carousel kapağı ya da ekran yazısı.)
 
+- **İngilizce kelime eksiğin yok** (kullanıcı, 2 Ocak; KANAL ya da ÇARK için, henüz denenmedi)
+  - Sesli devamı (kullanıcının cümlesi): "İngilizce konuşurken doğru kelimeyi bulamadığın için takılıyorsun ama asıl sorun kelime değil."
+  - Not (Claude): ÇARK'a daha yakın; canlı testte izleyicinin bildiği kelimeler kullanılmalı ki "kelime eksiğin yok" doğru çıksın.
+
 ## Müşteri cümlelerinden (acı noktası)
 
 - Kısa cümlelerle konuşabiliyorsun ama uzun cümle kuramıyorsun.
