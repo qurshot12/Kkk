@@ -142,3 +142,12 @@ Kullanıcının cümlesi: "5-6 sene Amerika'da yaşayıp istediği gibi İngiliz
 - Kullanım: "sebebi az konuşman değil" iddiasının kanıtı. 12. scripte girmeyecek.
 - Öneri (Claude, onaylanmadı): ekran yazısı "Neden İngilizce derin sohbet edemiyorsun?", ilk cümle hikaye, sonra canlı test, sebep, KANAL.
 - 5. scriptin ("Neden çok konuşmak İngilizceni geliştirmiyor?") aynı fikri soyut kalmıştı; bu hikaye onu somutlaştırıyor.
+
+## Buraya nasıl geldiğini bilmiyorsun (ses kaydı, 19 Aralık)
+
+Ses kaydından otomatik yazıya döküldü, küçük duyma hataları olabilir:
+
+> İngilizce öğrenmişsin bir yere kadar hani, nasıl öğrendiğini bilmiyorsun. Çünkü sistematik olmadan bir şekilde mesela buraya kadar gelmişsin. Bir sonraki seviyeye nasıl geçeceğini bilmiyorsun. Çünkü buraya nasıl geldiğini bilmiyorsun. Aslında muazzam bir formülü aramak yerine, ne yapacağım sorusu, hangi metot çalışıyor sorusu. Aslında farkında olmadan neyi yaptığını bunca zamandır bul. Mesela farkında olmadan ne yapıyorsundur? İş arkadaşlarınla small talk yapıyorsundur. O mesela farkında olmadan seni akıcılaştırmıştır. Ama sen onu gerçek bir antrenman gibi, gerçek bir konuşma gibi görmediğin için, küçümsediğin için etkisini fark etmedin. O yüzden bir sonraki adımı yoktan var etmeye çalışma. Bugüne geldiğin şeyin aynısını üstüne koymaya çalış.
+
+- **Öz:** Sonraki adım yeni bir yöntem değil, seni buraya getiren şeyin biraz daha ağırı.
+- **Not (Claude):** Kademeli artırma fikrinin (12. script, ÇARK) izleyiciyi onurlandıran hali. En güçlü cümle: "Bir sonraki seviyeye nasıl geçeceğini bilmiyorsun, çünkü buraya nasıl geldiğini bilmiyorsun."
