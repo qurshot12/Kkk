@@ -151,3 +151,11 @@ Ses kaydından otomatik yazıya döküldü, küçük duyma hataları olabilir:
 
 - **Öz:** Sonraki adım yeni bir yöntem değil, seni buraya getiren şeyin biraz daha ağırı.
 - **Not (Claude):** Kademeli artırma fikrinin (12. script, ÇARK) izleyiciyi onurlandıran hali. En güçlü cümle: "Bir sonraki seviyeye nasıl geçeceğini bilmiyorsun, çünkü buraya nasıl geldiğini bilmiyorsun."
+
+## Story: İngilizcen sandığından iyi, ya hep ya hiç (kullanıcının fikri, 2 Ocak)
+
+Ön kamera, yolda yürürken. Text hook: "İngilizcen sandığından iyi". Kullanıcı aynı fikri e-posta olarak da atmayı düşünüyor.
+
+> ingilizce yetersizime odaklanıyolar mesela 10kg kaldırıyorlar hedefi 100kg koyuyolar bu kötü bir şey değil ama 20 kg kaldırınca sevinemiyorlar farkedemiyorlar çünkü gözlerinde tek kriter 100kg kaldırıp kaldıramamak. ya hep ya hiç. paso kendilerine zulüm ediyorlar yani sonuç almayı ve başarmayı 12 ay sonra gelebilecekleri noktaya koymak yerine 10 kg kaldırıyorlarsa 20 kilo hedef olsa hem çok mutlu olacaklar hem de heveslenip yolu sürdürecekler. böylelikle doğru metotla başarılı ilerlerken de öğrenci 'olmuyor yapamıyorum' diyor. hatta bir öğrencim kürşat yapamicakmışım gibi geliyor dedi ama o ders ciddi gelişim gösterdiğini gördüğümüz bir dersti. aynı hatayı ben de yapıyorum. basket maçı bitiyor tanımadığım adam gelip çok iyi şut atıyorsun diyor ama bana saçma geliyor çünkü benim aklım atamadıklarımda. benim zaten atabildiğimi atmam lazımdı gözüyle bakıyorum uğraştım çalıştım yaptım olarak bakmadığım için kronik başarısızım kendi gözümde.
+
+- **Gerçek hikayeler (kullanıcının):** basket maçındaki yabancı; gelişim gösterdiği derste "yapamayacakmışım gibi geliyor" diyen öğrenci (kimlik belli etme).
