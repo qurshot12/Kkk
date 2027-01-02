@@ -1,7 +1,6 @@
 # Kallaway Script Kuralları (özet)
 
-Kaynak: aynı klasördeki iki PDF (Writing Guide + Storytelling Principles).
-Ayrıntı gerekirse PDF'lere bak, normalde bu özet yeterli.
+Kaynak: iki PDF (Writing Guide + Storytelling Principles). PDF'ler GitHub'a gönderilmedi, yeni oturumda klasörde olmayabilir; ayrıntı gerekirse kullanıcıdan iste. Storytelling Principles 2 Ocak'ta baştan okundu.
 
 ## Yapı
 1. **Hook** (1 ile 2 cümle): konuyu netleştirir, ilk merakı kurar
@@ -38,12 +37,19 @@ Ayrıntı gerekirse PDF'lere bak, normalde bu özet yeterli.
 - Ortalama dikkat süresi 20 ile 25 saniye. Ortada bir kez sıfırlanmalı.
 - Bloklar arasında kontrast ve yeni merak yaratır. Zorlama durmamalı.
 
+## Soru zinciri (en önemli kontrol)
+Kallaway'e göre hikaye anlatmak şu: izleyicinin aklında tek bir soru uyandır, cevapla, hemen yenisini uyandır, sona kadar böyle git.
+- Script bitince her cümlenin yanına izleyicinin aklındaki soruyu yaz. Soru yoksa izleyici orada gider: ya cümleyi kes ya da yeni soru açtır.
+- Sabır payı: izleyici konuyu ne kadar önemsiyorsa ve kendi inancından ne kadar az eminse, seni o kadar uzun dinler. İddia ne kadar uçuksa kanıt o kadar çabuk gelmeli.
+- Beklenmedik iddia sayısı arttıkça izleyici daha çok bağlanır (ikinci aha kuralıyla aynı yer).
+- Bizde (Claude'un yorumu): 3. ve 7. videodaki düşüş buna uyuyor. Canlı testin cevabı soruyu kapattı, benzetme yenisini açmadı.
+
 ## 8 temel ilke
 1. **Merak ve kontrast:** Merak, beklenti ile gerçek arasındaki farktan doğar. Fark büyüdükçe merak artar. İddia gerçekten inanılan ve savunulabilir olmalı. Akış: acı noktası → yaygın inanç → ters gerçek → neden daha iyi → hızlı bir örnek.
 2. **Değere hız:** İlk 5 saniyede değer sinyali verilmeli. Dolgu kesilir.
 3. **Değer yoğunluğu:** Değerli kısım / toplam oranı yüksek olmalı. İzleyici videodan çıkınca bir şey uygulayabilmeli ("walkaway value").
-4. **Netlik:** 6. sınıf seviyesinde kelimeler, etken çatı, net telaffuz. En değerli fikri iki kez söyle: önce normal, sonra benzetme ya da örnekle çok basit. Mesajı en küçük haline indir.
-5. **Özümseme:** Bilinen bir şeyi yeni bir açıdan gösteren örnekler ve çerçeveler en etkili olanlar.
+4. **Netlik:** 6. sınıf seviyesinde kelimeler, etken çatı, net telaffuz. En değerli fikri iki kez söyle: önce normal, sonra benzetme ya da örnekle çok basit. (Bizde dikkat: 3. videoda benzetmeyi açıklamak izleyiciyi kaçırdı. Tekrar yeni bir şey göstermiyorsa koyma.) Mesajı en küçük haline indir.
+5. **Özümseme:** Bilinen bir şeyi yeni bir açıdan gösteren örnekler ve çerçeveler en etkili olanlar. İzleyicinin anladığı şeyle yapacağı şey arasındaki mesafe kısa olmalı.
 6. **Beklenti:** Bir sonraki şeyi merak ettiren detaylar ver. Şaşırtıcı bir sonuçla birleşince en güçlü taktik.
 7. **Duygu:** Aktarılacak duyguyu seç, ona uygun kelime ve görsel kullan. Korku ve şok en çok paylaşılanlar.
 8. **Ritim:** Kısa, orta ve uzun cümleleri karıştır. Çoğunlukla kısa cümleler. Uzun cümlede beyin başını unutur.
