@@ -358,3 +358,15 @@ derdini anlatabiliyorsun ama derinleşemiyorsun. bu yüzden daha çok pratik yap
 
 > Kullanıcının kararı: KANAL değil ÇARK. Bu kitle yeterince anlıyor, konuşurken yapamıyor. Native biriyle derin sohbet de zor; kademe kademe tırmanma yaşanmadığı için yıllarca aynı yerde kalıyorlar.
 > Benzetme yok, hikaye o işi görüyor. Şehir, meslek, isim verme. Yayınlanmadan önce çark hazır olmalı.
+
+### Yedek iskelet: Amerika ikinci şaşırtma olarak (2 Ocak, kullanıcı: "fena bir iskelet değil, dursun bu")
+
+- **Hook:** derin sohbet edemiyorsun
+- **Superhook:** canlı test
+- **İkinci şaşırtma:** Amerika'da yaşayanlar da edemiyordu
+- **Övgü (sebep):** İngilizcen kötü olduğu için değil, işini halledecek kadar iyi olduğu için kimse seni zorlamıyor
+- **CTA:** ÇARK
+
+> Yukarıdaki 15. scriptten farkı: orada Amerika hikayesi hook, burada canlı testten sonra geliyor. Başka bir derin sohbet videosunda da kullanılabilir, ama iki video aynı hikayeyi peş peşe anlatmasın.
+> Kullanıcı 15. scriptte "kimse seni zorlamıyor" kısmını çıkarmıştı; bu iskelet yazıya dökülürken tekrar sorulacak.
+
