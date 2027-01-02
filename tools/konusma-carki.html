@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Speaking Wheel</title>
-<meta name="claude:search" content="A speaking wheel for English learners with four levels, from Beginner 1 to Advanced. Spin it, get a conversational question, start the timer, answer out loud, then tap See answer for two sample answers. Below the advanced level, two blurred follow-up questions clear up when tapped. Tapping a topic on the wheel picks it directly. Instructions are in Turkish on the beginner levels. White page, navy and cream wheel, yellow spin button. Also: conversation wheel, ESL question spinner.">
+<meta name="claude:search" content="A speaking wheel for English learners with four levels, from Beginner 1 to Advanced. Spin it, get a conversational question, start the timer or record yourself, answer out loud, play it back, then tap See answer for two sample answers. Below the advanced level, two blurred follow-up questions clear up when tapped. Tapping a topic on the wheel picks it directly. Instructions are in Turkish on the beginner levels. White page, navy and cream wheel, yellow spin button. Also: conversation wheel, ESL question spinner.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -56,7 +56,26 @@ main{max-width:1120px;margin:0 auto;padding:56px 32px 40px;display:grid;grid-tem
 #timer{display:flex;align-items:center;gap:6px;margin-top:32px;min-height:46px}
 #timer button{background:#F2F1EE;border-radius:99px;min-height:44px;padding:0 17px;font-size:14px;font-weight:500;transition:transform .4s var(--ease)}
 #timer button:active,#see:active{transform:scale(.97)}
-#timer #stop{padding:0 24px;margin-left:auto}
+#timer #stop{padding:0 24px}
+#timer #rec{display:inline-flex;align-items:center;gap:7px;margin-left:auto;padding:0 17px 0 13px}
+#timer #rec[hidden]{display:none}
+#clock:not(:empty)+#rec{margin-left:6px}
+#rec svg{width:18px;height:18px}
+#timer.on #clock{margin-right:auto!important}
+#timer.live #clock::before{content:"";display:inline-block;width:11px;height:11px;margin-right:11px;border-radius:50%;background:#E5352B;vertical-align:.18em;animation:live 1.4s ease-in-out infinite}
+@keyframes live{50%{opacity:.25}}
+#nomic{margin:10px 0 0;font-size:14px;color:var(--soft)}
+#tape{display:flex;align-items:center;gap:14px;margin-top:12px;padding:8px 18px 8px 8px;border-radius:99px;background:#F2F1EE}
+#tape[hidden]{display:none}
+#play{flex:none;width:44px;height:44px;padding:0;display:grid;place-items:center;border-radius:50%;background:var(--yellow);transition:transform .4s var(--ease)}
+#play:active{transform:scale(.95)}
+#play svg{width:18px;height:18px}#play .b,#tape.going #play .a{display:none}#tape.going #play .b{display:inline}
+#len{font-size:14px;font-weight:500;font-variant-numeric:tabular-nums;color:var(--soft);min-width:2.3em;text-align:right}
+#seek{flex:1;min-width:0;height:44px;margin:0;appearance:none;-webkit-appearance:none;background:none;cursor:pointer;--p:0%}
+#seek::-webkit-slider-runnable-track{height:4px;border-radius:4px;background:linear-gradient(90deg,var(--ink) var(--p),rgba(10,18,38,.14) 0)}
+#seek::-moz-range-track{height:4px;border-radius:4px;background:linear-gradient(90deg,var(--ink) var(--p),rgba(10,18,38,.14) 0)}
+#seek::-webkit-slider-thumb{-webkit-appearance:none;width:14px;height:14px;margin-top:-5px;border-radius:50%;background:var(--ink)}
+#seek::-moz-range-thumb{width:14px;height:14px;border:0;border-radius:50%;background:var(--ink)}
 #clock{margin-left:auto;font-size:16px;font-weight:500;color:var(--soft);font-variant-numeric:tabular-nums;white-space:nowrap}
 #timer.on #clock{margin:0;color:var(--ink);font-size:36px;line-height:44px;letter-spacing:-.04em}
 #see{margin-top:14px;width:100%;background:var(--ink);color:#fff;font-weight:500;border-radius:99px;min-height:52px;transition:transform .4s var(--ease)}
@@ -82,6 +101,8 @@ footer{max-width:1120px;margin:0 auto;padding:0 32px 48px}
 .wheel{box-shadow:0 24px 60px rgba(10,18,38,.2)}
 #spin{box-shadow:0 0 0 6px #0A1226}
 @media(max-width:900px){
+ #clock:not(:empty)+#rec{padding:0 13px}
+ #clock:not(:empty)+#rec span{display:none}
  #top{margin:0 -6px}
  header{flex-direction:column;align-items:stretch;padding:18px 16px 0;gap:16px}
  .tabs button{flex:1 1 auto;padding:0 4px;font-size:13px;letter-spacing:-.02em}
@@ -113,7 +134,9 @@ footer{max-width:1120px;margin:0 auto;padding:0 32px 48px}
   </div>
   <section id="panel">
     <div aria-live="polite"><p class="q idle" id="q">Spin the wheel.</p></div>
-    <div id="timer" hidden><button data-s="30">30s</button><button data-s="60">60s</button><button data-s="90">90s</button><output id="clock"></output><button id="stop" hidden>Stop</button></div>
+    <div id="timer" hidden><button data-s="30">30s</button><button data-s="60">60s</button><button data-s="90">90s</button><output id="clock"></output><button id="rec"><svg viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="7" y="2" width="6" height="10" rx="3" fill="currentColor" stroke="none"/><path d="M4 9.500a6 6 0 0 0 12 0M10 15.500V18"/></svg><span>Record</span></button><button id="stop" hidden>Stop</button></div>
+    <p id="nomic" role="status" hidden></p>
+    <div id="tape" hidden><button id="play" aria-label="Play your recording"><svg viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><path class="a" d="M6 3.500v13l11-6.500z"/><path class="b" d="M5 3.500h3.500v13H5zM11.500 3.500H15v13h-3.500z"/></svg></button><input type="range" id="seek" min="0" max="1000" value="0" aria-label="Position in your recording"><output id="len"></output></div>
     <button id="see" aria-expanded="false" aria-controls="answers" hidden>See answer</button>
     <div id="answers" hidden></div>
     <div id="more" hidden><h2>Follow-up questions <span>Tap to reveal</span></h2><div id="list"></div></div>
@@ -221,8 +244,8 @@ try{const o=JSON.parse(localStorage.getItem('cark-used'))||{};LEVELS.forEach(([n
 const save=()=>{$('reset').hidden=!used[lv].size;try{localStorage.setItem('cark-used',JSON.stringify(Object.fromEntries(LEVELS.map(([n],i)=>[n,[...used[i]]]))))}catch(e){}};
 let lv=0,rot=0,run=0;
 const TEXT={
- tr:{idle:'Çarkı çevir.',done:'Hepsi bitti. Baştan başlamak için Reset\'e bas.',how:'Kendini sesli kaydet ve daha sonra dinle. Bunu günde 10 dakika bile kullansan 2 hafta içinde farkı hissedersin. Aktif kullandığın kas güçleniyor.',say:'Birebir çalışmak istiyorsan',go:'Başvur'},
- en:{idle:'Spin the wheel.',done:'That\'s all of them. Hit Reset to start over.',how:'Record yourself and listen to it later. Even with just 10 minutes a day, you\'ll feel the difference in 2 weeks. The muscle you use is the one that gets stronger.',say:'Want to work one-on-one?',go:'Apply'}};
+ tr:{idle:'Çarkı çevir.',done:'Hepsi bitti. Baştan başlamak için Reset\'e bas.',nomic:'Mikrofona ulaşamadım. Mikrofon iznini aç ya da sayfayı Safari veya Chrome\'da açıp tekrar dene.',how:'Kendini sesli kaydet ve daha sonra dinle. Bunu günde 10 dakika bile kullansan 2 hafta içinde farkı hissedersin. Aktif kullandığın kas güçleniyor.',say:'Birebir çalışmak istiyorsan',go:'Başvur'},
+ en:{idle:'Spin the wheel.',done:'That\'s all of them. Hit Reset to start over.',nomic:'I can\'t reach your microphone. Allow access, or open this page in Safari or Chrome and try again.',how:'Record yourself and listen to it later. Even with just 10 minutes a day, you\'ll feel the difference in 2 weeks. The muscle you use is the one that gets stronger.',say:'Want to work one-on-one?',go:'Apply'}};
 const lang=()=>LEVELS[lv][0].startsWith('Beginner')?'tr':'en',step=()=>360/LEVELS[lv][1].length;
 const pt=(r,d)=>{const a=d*Math.PI/180;return (r*Math.cos(a)).toFixed(2)+' '+(r*Math.sin(a)).toFixed(2)};
 const el=(t,p,txt)=>{const e=document.createElementNS('http://www.w3.org/2000/svg',t);for(const k in p)e.setAttribute(k,p[k]);if(txt)e.textContent=txt;return e};
@@ -240,14 +263,39 @@ function paint(win){
     disc.append(el('text',{x:R-38,y:0,transform:`rotate(${c})`,'text-anchor':'end','dominant-baseline':'central','font-size':20,'font-weight':on?600:500,'letter-spacing':'-.4',fill:on?'#0A1226':used[lv].has(x[0])?'rgba(255,255,255,.28)':'rgba(255,255,255,.88)'},x[0]))});
 }
 let tick=0;
-function idle(){stop();q.className='q idle';q.lang=lang();q.textContent=TEXT[lang()][used[lv].size<LEVELS[lv][1].length?'idle':'done'];$('timer').hidden=see.hidden=ans.hidden=$('more').hidden=true}
+function idle(){stop();erase();q.className='q idle';q.lang=lang();q.textContent=TEXT[lang()][used[lv].size<LEVELS[lv][1].length?'idle':'done'];$('timer').hidden=see.hidden=ans.hidden=$('more').hidden=true}
 const times=[...document.querySelectorAll('#timer [data-s]')];
-function stop(msg=''){clearInterval(tick);$('clock').textContent=msg;$('timer').className='';$('stop').hidden=true;times.forEach(b=>b.hidden=false)}
-times.forEach(b=>b.addEventListener('click',()=>{stop();const end=Date.now()+b.dataset.s*1000;
-  $('timer').className='on';$('stop').hidden=false;times.forEach(x=>x.hidden=true);$('stop').focus({preventScroll:true});
-  const go=()=>{const t=Math.max(0,Math.ceil((end-Date.now())/1000));if(t)$('clock').textContent=Math.floor(t/60)+':'+String(t%60).padStart(2,'0');else stop("Time's up!")};
-  go();tick=setInterval(go,200)}));
+const mmss=t=>Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0');
+let limit=0,rec=null;
+function stop(msg=''){clearInterval(tick);limit=0;if(rec){if(rec.state!=='inactive')rec.stop();rec=null;msg=''}
+  $('clock').textContent=msg;$('timer').className='';$('stop').hidden=true;$('rec').hidden=false;times.forEach(b=>b.hidden=false)}
+// Counts down from sec, or counts up when sec is 0.
+function start(sec,live){limit=sec;const t0=Date.now();
+  $('timer').className=live?'on live':'on';$('stop').hidden=false;$('rec').hidden=live;times.forEach(x=>x.hidden=true);$('stop').focus({preventScroll:true});
+  const go=()=>{const t=(Date.now()-t0)/1000;if(!sec)$('clock').textContent=mmss(t);else if(t<sec)$('clock').textContent=mmss(Math.ceil(sec-t));else stop("Time's up!")};
+  go();tick=setInterval(go,200)}
+times.forEach(b=>b.addEventListener('click',()=>{stop();pause();start(+b.dataset.s,false)}));
 $('stop').addEventListener('click',()=>stop());
+// Recording: the sound stays in the visitor's browser and is gone with the next question.
+const audio=new Audio();let secs=0;
+function pause(){audio.pause();$('tape').className=''}
+function erase(){pause();if(audio.src){URL.revokeObjectURL(audio.src);audio.removeAttribute('src')}$('tape').hidden=$('nomic').hidden=true}
+const draw=()=>{const p=secs?Math.min(1,audio.currentTime/secs):0;$('seek').value=p*1000;$('seek').style.setProperty('--p',p*100+'%');$('len').textContent=mmss(audio.currentTime||secs)};
+$('rec').addEventListener('click',async()=>{
+  const id=run,sec=limit;$('rec').disabled=true;pause();$('nomic').hidden=true;let mic;
+  try{mic=await navigator.mediaDevices.getUserMedia({audio:true});
+    const r=new MediaRecorder(mic),parts=[];let t0;
+    if(id!==run||$('timer').hidden){mic.getTracks().forEach(t=>t.stop());return}
+    r.ondataavailable=e=>{if(e.data.size)parts.push(e.data)};
+    r.onstop=()=>{mic.getTracks().forEach(t=>t.stop());if(id!==run||!parts.length)return;
+      erase();secs=(Date.now()-t0)/1000;audio.src=URL.createObjectURL(new Blob(parts,{type:r.mimeType}));$('tape').hidden=false;$('tape').className='in';draw()};
+    stop();erase();r.start();t0=Date.now();rec=r;start(sec,true);
+  }catch(e){if(mic)mic.getTracks().forEach(t=>t.stop());stop();$('nomic').lang=lang();$('nomic').textContent=TEXT[lang()].nomic;$('nomic').hidden=false}
+  finally{$('rec').disabled=false}});
+$('play').addEventListener('click',()=>{if(!audio.paused)return pause();audio.play().then(()=>{$('tape').className='going';
+  const f=()=>{if(audio.paused)return;draw();requestAnimationFrame(f)};f()}).catch(()=>{})});
+audio.addEventListener('ended',()=>{pause();audio.currentTime=0;draw()});
+$('seek').addEventListener('input',()=>{audio.currentTime=$('seek').value/1000*secs;draw()});
 function setLevel(i){run++;lv=i;rot=0;turn(0);paint();idle();save();spin.disabled=false;
   const t=TEXT[lang()],f=document.querySelector('footer');f.lang=lang();$('how').textContent=t.how;$('top').lang=lang();$('top').querySelector('.say').textContent=t.say;$('top').lastElementChild.textContent=t.go;
   tabs.forEach((b,k)=>{b.setAttribute('aria-selected',k===i);b.tabIndex=k===i?0:-1});slide()}
