@@ -41,6 +41,8 @@ Kullanıcı Türk B1 ve B2 İngilizce öğrencileri için Instagram'da kısa vid
 - CTA, lead magnet ve satış tarafında `references/kallaway/lead-machine-ozet.md` dosyasındaki 10 ilkeyi de göz önünde bulundur.
 - Kallaway'in genel felsefesi (kime viral olunur, satışın dört parçası, güven merdiveni, arzu hook'u) `references/kallaway/felsefe.md` dosyasında. Kendi verimizle çelişirse kendi verimiz kazanır.
 - Hikaye akışında "ama / bu yüzden" (South Park) bağlantılarını kullan.
+- Hikaye anlatan içeriklerde `references/hikaye-yapilari.md` dosyasındaki üç yapıya bak (Kahramanın yolculuğu, Çukurdaki adam, Ben kimim).
+- **Soru zinciri** (kullanıcı beğendi): script bitince her cümlenin yanına izleyicinin aklındaki soruyu yaz, tablo olarak göster. Karşısı boş kalan cümle ya kesilir ya değişir.
 - Bitmiş scriptleri `scripts/video-scripts.md` dosyasına ekle.
 - **Her scriptte şu üç şeye bak** (kullanıcının isteği, 2 Ocak; zorla sokma, eksikse kullanıcıya göster):
   1. **İkinci şaşırtma:** canlı test birinci "aha", ondan sonra ikinci bir beklenmedik şey var mı? İlki dinletir, ikincisi güven kazandırır (Kallaway). 3. ve 7. videoda düşüş canlı testten sonra başladı; kullanıcı da buna şimdiye kadar yeterince bakılmadığını düşünüyor. Benzetme ya da açıklama ikinci aha sayılmaz, izleyicinin bilmediği ya da beklemediği bir şey olmalı.
