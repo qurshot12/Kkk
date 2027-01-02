@@ -370,3 +370,11 @@ derdini anlatabiliyorsun ama derinleşemiyorsun. bu yüzden daha çok pratik yap
 > Yukarıdaki 15. scriptten farkı: orada Amerika hikayesi hook, burada canlı testten sonra geliyor. Başka bir derin sohbet videosunda da kullanılabilir, ama iki video aynı hikayeyi peş peşe anlatmasın.
 > Kullanıcı 15. scriptte "kimse seni zorlamıyor" kısmını çıkarmıştı; bu iskelet yazıya dökülürken tekrar sorulacak.
 
+## 16. Tahmin edeyim (trial reel, Claude'un taslağı, kullanıcı kendi ağzına çevirecek)
+
+**Durum:** Kullanıcı 2 Ocak'ta "trial reel olarak çekerim" dedi. Format Briar Cochran'ın videosundaki örnekten (`references/fikir-bulma-briar-cochran.md`).
+
+**Ses [taslak]:** Tahmin edeyim. Kafanda çok iyi konuşuyorsun, ağzını açınca olmuyor. Kısa cümleler tamam, uzun cümle kuramıyorsun. Kelimeler kafanda var, birleştiremiyorsun. Derdini anlatıyorsun ama derin sohbet edemiyorsun. Doğru yerdesin.
+
+> Cümleler müşterilerin kendi şikayetlerinden. Genelden özele gidiyor, en dar olan (derin sohbet) sonda.
+> Açık: ilk cümlede "İngilizce" geçmiyor, konu ekran yazısında belli olmalı. Ekran yazısı ve CTA henüz seçilmedi.
