@@ -8,6 +8,8 @@ def call(m, u, d=None, ct='application/json'):
     return json.load(urllib.request.urlopen(urllib.request.Request(B + u, data=d, method=m, headers={'Content-Type': ct})))
 cur = {f['path']: f['sha'] for f in call('GET', f'sites/{SITE}/files')}
 assert '/index.html' in cur
+if YOL == 'cark':
+    cur.pop('/cark-deneme/index.html', None)  # asıl sayfa güncellenince deneme kopyası kalkar
 b = (pathlib.Path(__file__).parent / 'konusma-carki.html').read_bytes()
 h = hashlib.sha1(b).hexdigest()
 d = call('POST', f'sites/{SITE}/deploys', json.dumps({'files': {**cur, f'/{YOL}/index.html': h}}).encode())
