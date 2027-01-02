@@ -7,6 +7,7 @@
 - Neden İngilizcede hep basit cümlelerle idare ediyorsun?
 - İngilizce konuşurken neden aklındakini söyleyemiyorsun?
 - İngilizce derin sohbet edememenin asıl sebebi
+- **İngilizce derdini anlatabiliyorsun / ama derin sohbet edemiyorsun** (kullanıcı, 2 Ocak; henüz denenmedi. Kanıtlı iki kapının birleşimi: 42 binlik carousel'in çatışması + %51'lik videonun "derin sohbet edemiyorsun"u. Carousel kapağı ya da ekran yazısı.)
 
 ## Müşteri cümlelerinden (acı noktası)
 
